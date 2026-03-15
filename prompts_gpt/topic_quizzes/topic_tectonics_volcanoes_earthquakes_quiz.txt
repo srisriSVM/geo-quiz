@@ -1,0 +1,88 @@
+{
+  "title": "Topic Quiz: Tectonics, Volcanoes & Earthquakes",
+  "description": "Plate boundaries, seismic zones, and volcanic regions.",
+  "questions": [
+    {
+      "id": "ttv-q01",
+      "type": "multiple-choice",
+      "prompt": "Which region is part of the Pacific Ring of Fire?",
+      "options": [
+        "Japan",
+        "Sahara",
+        "Scandinavia interior",
+        "Amazon lowlands"
+      ],
+      "correctAnswer": "Japan",
+      "hint": "Frequent earthquakes.",
+      "explanation": "Japan lies on active plate boundaries in the Ring of Fire."
+    },
+    {
+      "id": "ttv-q02",
+      "type": "multiple-choice",
+      "prompt": "The East African Rift is associated with:",
+      "options": [
+        "Plate divergence",
+        "Plate collision only",
+        "No tectonic activity",
+        "Ocean tides only"
+      ],
+      "correctAnswer": "Plate divergence",
+      "hint": "Crust pulling apart.",
+      "explanation": "The East African Rift is a continental rift zone."
+    },
+    {
+      "id": "ttv-q03",
+      "type": "multiple-choice",
+      "prompt": "Which country is famous for frequent volcanic and seismic activity in the North Atlantic?",
+      "options": [
+        "Iceland",
+        "Belgium",
+        "Paraguay",
+        "Botswana"
+      ],
+      "correctAnswer": "Iceland",
+      "hint": "Mid-Atlantic Ridge.",
+      "explanation": "Iceland sits on an active plate boundary zone."
+    },
+    {
+      "id": "ttv-q04",
+      "type": "true-false",
+      "prompt": "Subduction zones can generate powerful earthquakes and volcanoes.",
+      "correctAnswer": true,
+      "hint": "Pacific margins.",
+      "explanation": "Subduction is linked to strong seismic and volcanic activity."
+    },
+    {
+      "id": "ttv-q05",
+      "type": "true-false",
+      "prompt": "All earthquakes occur far from plate boundaries.",
+      "correctAnswer": false,
+      "hint": "Most cluster near boundaries.",
+      "explanation": "Many earthquakes occur along plate boundaries."
+    },
+    {
+      "id": "ttv-q06",
+      "type": "short-answer",
+      "prompt": "Name one country in the Andes with significant earthquake risk.",
+      "correctAnswer": "Chile",
+      "hint": "Peru is also valid in real life.",
+      "explanation": "Chile is on an active tectonic margin."
+    },
+    {
+      "id": "ttv-q07",
+      "type": "short-answer",
+      "prompt": "Which Indonesian volcano is commonly shown in geography examples?",
+      "correctAnswer": "Mount Bromo",
+      "hint": "Java island.",
+      "explanation": "Mount Bromo is a well-known Indonesian volcano."
+    },
+    {
+      "id": "ttv-q08",
+      "type": "short-answer",
+      "prompt": "What is the name of the active tectonic belt around much of the Pacific Ocean?",
+      "correctAnswer": "Ring of Fire",
+      "hint": "Volcano-earthquake belt.",
+      "explanation": "It is known as the Pacific Ring of Fire."
+    }
+  ]
+}

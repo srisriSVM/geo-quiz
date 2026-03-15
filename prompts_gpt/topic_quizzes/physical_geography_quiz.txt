@@ -1,0 +1,176 @@
+{
+  "title": "Physical Geography: Rivers, Mountains, Deserts, Lakes",
+  "description": "Landforms and physical systems for Geo Bee preparation.",
+  "questions": [
+    {
+      "id": "phys-q01",
+      "type": "multiple-choice",
+      "prompt": "Which is the world's highest mountain above sea level?",
+      "options": [
+        "K2",
+        "Kangchenjunga",
+        "Mount Everest",
+        "Denali"
+      ],
+      "correctAnswer": "Mount Everest",
+      "hint": "In the Himalayas.",
+      "explanation": "Mount Everest is the highest mountain above sea level."
+    },
+    {
+      "id": "phys-q02",
+      "type": "multiple-choice",
+      "prompt": "Which desert is the largest hot desert?",
+      "options": [
+        "Gobi",
+        "Arabian",
+        "Sahara",
+        "Kalahari"
+      ],
+      "correctAnswer": "Sahara",
+      "hint": "North Africa.",
+      "explanation": "The Sahara is the largest hot desert."
+    },
+    {
+      "id": "phys-q03",
+      "type": "multiple-choice",
+      "prompt": "The Amazon River is located on which continent?",
+      "options": [
+        "Africa",
+        "Asia",
+        "South America",
+        "Europe"
+      ],
+      "correctAnswer": "South America",
+      "hint": "Brazil and neighbors.",
+      "explanation": "The Amazon flows across South America."
+    },
+    {
+      "id": "phys-q04",
+      "type": "multiple-choice",
+      "prompt": "Lake Baikal is famous for being very what?",
+      "options": [
+        "Salty",
+        "Deep",
+        "Warm",
+        "Shallow"
+      ],
+      "correctAnswer": "Deep",
+      "hint": "Siberia clue.",
+      "explanation": "Lake Baikal is the deepest freshwater lake by maximum depth."
+    },
+    {
+      "id": "phys-q05",
+      "type": "true-false",
+      "prompt": "The Nile flows through northeastern Africa.",
+      "correctAnswer": true,
+      "hint": "Egypt and Sudan are key.",
+      "explanation": "The Nile runs through northeastern Africa."
+    },
+    {
+      "id": "phys-q06",
+      "type": "true-false",
+      "prompt": "The Andes are in Europe.",
+      "correctAnswer": false,
+      "hint": "They run along western South America.",
+      "explanation": "The Andes are in South America."
+    },
+    {
+      "id": "phys-q07",
+      "type": "true-false",
+      "prompt": "The Himalayas include Mount Everest.",
+      "correctAnswer": true,
+      "hint": "Nepal/Tibet border region.",
+      "explanation": "Everest is part of the Himalaya range."
+    },
+    {
+      "id": "phys-q08",
+      "type": "short-answer",
+      "prompt": "Name the world's largest ocean.",
+      "correctAnswer": "Pacific Ocean",
+      "hint": "Covers huge area west of the Americas.",
+      "explanation": "The Pacific is the largest ocean."
+    },
+    {
+      "id": "phys-q09",
+      "type": "short-answer",
+      "prompt": "Which river is strongly associated with Egypt?",
+      "correctAnswer": "Nile",
+      "hint": "Ancient civilization river.",
+      "explanation": "Egypt's core river is the Nile."
+    },
+    {
+      "id": "phys-q10",
+      "type": "short-answer",
+      "prompt": "Name the mountain range between France and Spain.",
+      "correctAnswer": "Pyrenees",
+      "hint": "Western Europe boundary range.",
+      "explanation": "The Pyrenees separate much of France and Spain."
+    },
+    {
+      "id": "phys-q11",
+      "type": "multiple-choice",
+      "prompt": "Which river is associated with London?",
+      "options": [
+        "Danube",
+        "Seine",
+        "Thames",
+        "Volga"
+      ],
+      "correctAnswer": "Thames",
+      "hint": "UK capital river.",
+      "explanation": "London is located on the River Thames."
+    },
+    {
+      "id": "phys-q12",
+      "type": "multiple-choice",
+      "prompt": "Which mountain range runs along western South America?",
+      "options": [
+        "Alps",
+        "Andes",
+        "Urals",
+        "Atlas"
+      ],
+      "correctAnswer": "Andes",
+      "hint": "Chile and Peru side.",
+      "explanation": "The Andes run along the western edge of South America."
+    },
+    {
+      "id": "phys-q13",
+      "type": "multiple-choice",
+      "prompt": "Which is the deepest freshwater lake by maximum depth?",
+      "options": [
+        "Lake Victoria",
+        "Lake Superior",
+        "Lake Baikal",
+        "Lake Titicaca"
+      ],
+      "correctAnswer": "Lake Baikal",
+      "hint": "In Siberia.",
+      "explanation": "Lake Baikal is the deepest freshwater lake by maximum depth."
+    },
+    {
+      "id": "phys-q14",
+      "type": "true-false",
+      "prompt": "The Gobi Desert is mainly in Mongolia and China.",
+      "correctAnswer": true,
+      "hint": "Asia interior dryland.",
+      "explanation": "The Gobi spans parts of Mongolia and northern China."
+    },
+    {
+      "id": "phys-q15",
+      "type": "short-answer",
+      "prompt": "Name the major plateau often called the Roof of the World.",
+      "correctAnswer": "Tibetan Plateau",
+      "hint": "North of the Himalaya.",
+      "explanation": "The Tibetan Plateau is often called the Roof of the World."
+    },
+    {
+      "id": "phys-q16",
+      "type": "short-answer",
+      "prompt": "Which strait links the Atlantic Ocean and Mediterranean Sea?",
+      "correctAnswer": "Strait of Gibraltar",
+      "hint": "Between Spain and Morocco.",
+      "explanation": "The Strait of Gibraltar connects the Atlantic and Mediterranean."
+    }
+  ]
+}

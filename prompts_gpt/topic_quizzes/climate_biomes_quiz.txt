@@ -1,0 +1,176 @@
+{
+  "title": "Climate & Biomes Quiz",
+  "description": "Climate zones and major biome patterns across the world.",
+  "questions": [
+    {
+      "id": "clim-q01",
+      "type": "multiple-choice",
+      "prompt": "Which biome is known for very low rainfall and sparse vegetation?",
+      "options": [
+        "Tundra",
+        "Desert",
+        "Rainforest",
+        "Taiga"
+      ],
+      "correctAnswer": "Desert",
+      "hint": "Think arid conditions.",
+      "explanation": "Deserts receive very little precipitation."
+    },
+    {
+      "id": "clim-q02",
+      "type": "multiple-choice",
+      "prompt": "The Amazon region is best known for which biome?",
+      "options": [
+        "Temperate grassland",
+        "Tropical rainforest",
+        "Mediterranean shrubland",
+        "Tundra"
+      ],
+      "correctAnswer": "Tropical rainforest",
+      "hint": "Hot, wet, dense forest.",
+      "explanation": "The Amazon is a tropical rainforest biome."
+    },
+    {
+      "id": "clim-q03",
+      "type": "multiple-choice",
+      "prompt": "A Mediterranean climate usually has which pattern?",
+      "options": [
+        "Wet summers, dry winters",
+        "Dry summers, wet winters",
+        "Snow all year",
+        "No seasonal change"
+      ],
+      "correctAnswer": "Dry summers, wet winters",
+      "hint": "Think southern Europe coasts.",
+      "explanation": "Mediterranean climates typically have dry summers and wetter winters."
+    },
+    {
+      "id": "clim-q04",
+      "type": "multiple-choice",
+      "prompt": "Monsoon climates are strongly linked to seasonal what?",
+      "options": [
+        "Wind reversal and rainfall shifts",
+        "Volcanic ash",
+        "Ocean tides only",
+        "Earthquakes"
+      ],
+      "correctAnswer": "Wind reversal and rainfall shifts",
+      "hint": "Summer monsoon vs winter monsoon.",
+      "explanation": "Monsoon systems involve seasonal wind reversals and rainfall changes."
+    },
+    {
+      "id": "clim-q05",
+      "type": "true-false",
+      "prompt": "The Sahel is a transition zone between the Sahara and wetter savanna lands.",
+      "correctAnswer": true,
+      "hint": "Semi-arid belt south of Sahara.",
+      "explanation": "The Sahel is a semi-arid transition region."
+    },
+    {
+      "id": "clim-q06",
+      "type": "true-false",
+      "prompt": "Tundra biomes are common near the equator.",
+      "correctAnswer": false,
+      "hint": "They are high-latitude or high-altitude.",
+      "explanation": "Tundra is generally found in cold high-latitude zones."
+    },
+    {
+      "id": "clim-q07",
+      "type": "true-false",
+      "prompt": "Savannas often have grasslands with scattered trees.",
+      "correctAnswer": true,
+      "hint": "Classic tropical grassland look.",
+      "explanation": "Savannas are grass-dominated with scattered trees."
+    },
+    {
+      "id": "clim-q08",
+      "type": "short-answer",
+      "prompt": "Name a continent that contains large areas of tropical rainforest.",
+      "correctAnswer": "South America",
+      "hint": "Africa is another valid real-world case.",
+      "explanation": "South America contains vast rainforest areas in the Amazon Basin."
+    },
+    {
+      "id": "clim-q09",
+      "type": "short-answer",
+      "prompt": "Which climate is associated with long dry summers around the Mediterranean Sea?",
+      "correctAnswer": "Mediterranean climate",
+      "hint": "Named after the sea itself.",
+      "explanation": "It is called the Mediterranean climate."
+    },
+    {
+      "id": "clim-q10",
+      "type": "short-answer",
+      "prompt": "What is the broad biome type of the Sahara?",
+      "correctAnswer": "Desert",
+      "hint": "Very low rainfall.",
+      "explanation": "The Sahara is a hot desert biome."
+    },
+    {
+      "id": "clim-q11",
+      "type": "multiple-choice",
+      "prompt": "Taiga (boreal forest) is strongly associated with which region?",
+      "options": [
+        "Siberia and northern Canada",
+        "Sahara and Arabian Peninsula",
+        "Amazon Basin only",
+        "Mediterranean coastlines"
+      ],
+      "correctAnswer": "Siberia and northern Canada",
+      "hint": "Cold conifer forests in high latitudes.",
+      "explanation": "Taiga dominates high-latitude interiors of Eurasia and North America."
+    },
+    {
+      "id": "clim-q12",
+      "type": "multiple-choice",
+      "prompt": "Which region is most strongly linked to monsoon climate patterns?",
+      "options": [
+        "South Asia",
+        "Antarctica",
+        "Scandinavia",
+        "Patagonia"
+      ],
+      "correctAnswer": "South Asia",
+      "hint": "India-Bangladesh seasonal rains.",
+      "explanation": "South Asia is strongly influenced by monsoon wind and rainfall cycles."
+    },
+    {
+      "id": "clim-q13",
+      "type": "multiple-choice",
+      "prompt": "Which biome is common around the Equator with high rainfall year-round?",
+      "options": [
+        "Tropical rainforest",
+        "Tundra",
+        "Steppe",
+        "Hot desert"
+      ],
+      "correctAnswer": "Tropical rainforest",
+      "hint": "Amazon/Congo clue.",
+      "explanation": "Equatorial zones commonly support tropical rainforest biomes."
+    },
+    {
+      "id": "clim-q14",
+      "type": "true-false",
+      "prompt": "Mediterranean climate appears in parts of southern Europe and coastal California.",
+      "correctAnswer": true,
+      "hint": "Dry summer, wetter winter pattern.",
+      "explanation": "This climate type appears in several west-coast mid-latitude regions."
+    },
+    {
+      "id": "clim-q15",
+      "type": "short-answer",
+      "prompt": "Name one continent with large taiga areas.",
+      "correctAnswer": "Asia",
+      "hint": "North America is also valid in real life.",
+      "explanation": "Asia has vast taiga zones, especially in Siberia."
+    },
+    {
+      "id": "clim-q16",
+      "type": "short-answer",
+      "prompt": "Which climate phenomenon is linked to seasonal wind reversal in South and Southeast Asia?",
+      "correctAnswer": "Monsoon",
+      "hint": "Summer and winter pattern.",
+      "explanation": "Monsoon systems are defined by seasonal wind reversal and rainfall shifts."
+    }
+  ]
+}

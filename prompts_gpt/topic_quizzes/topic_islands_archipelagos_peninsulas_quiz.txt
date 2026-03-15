@@ -1,0 +1,88 @@
+{
+  "title": "Topic Quiz: Islands, Archipelagos & Peninsulas",
+  "description": "Island geography and peninsula identification.",
+  "questions": [
+    {
+      "id": "tia-q01",
+      "type": "multiple-choice",
+      "prompt": "Which country is a large archipelago between the Indian and Pacific Oceans?",
+      "options": [
+        "Indonesia",
+        "Nepal",
+        "Mongolia",
+        "Kazakhstan"
+      ],
+      "correctAnswer": "Indonesia",
+      "hint": "Many major islands.",
+      "explanation": "Indonesia is a major archipelagic country."
+    },
+    {
+      "id": "tia-q02",
+      "type": "multiple-choice",
+      "prompt": "Which peninsula includes Spain and Portugal?",
+      "options": [
+        "Scandinavian Peninsula",
+        "Iberian Peninsula",
+        "Balkan Peninsula",
+        "Arabian Peninsula"
+      ],
+      "correctAnswer": "Iberian Peninsula",
+      "hint": "Southwest Europe.",
+      "explanation": "Spain and Portugal are on the Iberian Peninsula."
+    },
+    {
+      "id": "tia-q03",
+      "type": "multiple-choice",
+      "prompt": "Madagascar is an island off the coast of which continent?",
+      "options": [
+        "Asia",
+        "Europe",
+        "Africa",
+        "South America"
+      ],
+      "correctAnswer": "Africa",
+      "hint": "Indian Ocean side.",
+      "explanation": "Madagascar lies off southeast Africa."
+    },
+    {
+      "id": "tia-q04",
+      "type": "true-false",
+      "prompt": "Japan is an island country.",
+      "correctAnswer": true,
+      "hint": "Pacific island arc.",
+      "explanation": "Japan is an island nation."
+    },
+    {
+      "id": "tia-q05",
+      "type": "true-false",
+      "prompt": "The Korean Peninsula is in South America.",
+      "correctAnswer": false,
+      "hint": "East Asia.",
+      "explanation": "The Korean Peninsula is in East Asia."
+    },
+    {
+      "id": "tia-q06",
+      "type": "short-answer",
+      "prompt": "Name one major island of Indonesia.",
+      "correctAnswer": "Java",
+      "hint": "Sumatra, Borneo, Sulawesi are also valid in real life.",
+      "explanation": "Java is one of Indonesia's major islands."
+    },
+    {
+      "id": "tia-q07",
+      "type": "short-answer",
+      "prompt": "Which peninsula is associated with Saudi Arabia?",
+      "correctAnswer": "Arabian Peninsula",
+      "hint": "West Asia region.",
+      "explanation": "Saudi Arabia occupies most of the Arabian Peninsula."
+    },
+    {
+      "id": "tia-q08",
+      "type": "short-answer",
+      "prompt": "Name the large island country southeast of Australia.",
+      "correctAnswer": "New Zealand",
+      "hint": "Two main islands.",
+      "explanation": "New Zealand is a major island country southeast of Australia."
+    }
+  ]
+}

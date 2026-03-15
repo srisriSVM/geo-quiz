@@ -1,0 +1,264 @@
+{
+  "title": "Africa Geo Bee Drill Set 1",
+  "description": "Geo Bee preparation quiz focused on Africa geography, capitals, physical features, economy, and history anchors.",
+  "questions": [
+    {
+      "id": "africa-q01",
+      "type": "multiple-choice",
+      "prompt": "Which country is the most populous in Africa?",
+      "options": ["Nigeria", "Egypt", "South Africa", "Morocco"],
+      "correctAnswer": "Nigeria",
+      "hint": "Think of Lagos and a very large population.",
+      "explanation": "Nigeria is Africa's most populous country and a major economic center."
+    },
+    {
+      "id": "africa-q02",
+      "type": "multiple-choice",
+      "prompt": "What is the capital city of Nigeria?",
+      "options": ["Lagos", "Abuja", "Kano", "Port Harcourt"],
+      "correctAnswer": "Abuja",
+      "hint": "It is not Lagos.",
+      "explanation": "Abuja is Nigeria's capital, while Lagos is its largest city."
+    },
+    {
+      "id": "africa-q03",
+      "type": "multiple-choice",
+      "prompt": "Which country is the largest in Africa by area?",
+      "options": ["Algeria", "Sudan", "Democratic Republic of the Congo", "Libya"],
+      "correctAnswer": "Algeria",
+      "hint": "Much of it lies in the Sahara.",
+      "explanation": "Algeria is the largest African country by land area."
+    },
+    {
+      "id": "africa-q04",
+      "type": "multiple-choice",
+      "prompt": "Which major canal in Egypt connects Mediterranean and Red Sea shipping routes?",
+      "options": ["Panama Canal", "Suez Canal", "Kiel Canal", "Corinth Canal"],
+      "correctAnswer": "Suez Canal",
+      "hint": "It is one of the world's busiest trade shortcuts.",
+      "explanation": "The Suez Canal in Egypt links the Mediterranean Sea to the Red Sea."
+    },
+    {
+      "id": "africa-q05",
+      "type": "multiple-choice",
+      "prompt": "The Great Migration is best known for movement between which two countries?",
+      "options": ["Kenya and Tanzania", "Kenya and Uganda", "Botswana and Namibia", "Egypt and Sudan"],
+      "correctAnswer": "Kenya and Tanzania",
+      "hint": "Think Serengeti and Masai Mara.",
+      "explanation": "The Great Migration moves between Tanzania's Serengeti and Kenya's Masai Mara."
+    },
+    {
+      "id": "africa-q06",
+      "type": "multiple-choice",
+      "prompt": "Which river creates a delta in Botswana instead of reaching the sea?",
+      "options": ["Nile", "Congo", "Okavango", "Limpopo"],
+      "correctAnswer": "Okavango",
+      "hint": "It ends in the Kalahari region.",
+      "explanation": "The Okavango River spreads into the Okavango Delta inside Botswana."
+    },
+    {
+      "id": "africa-q07",
+      "type": "multiple-choice",
+      "prompt": "Which city is the capital of Egypt?",
+      "options": ["Alexandria", "Giza", "Cairo", "Luxor"],
+      "correctAnswer": "Cairo",
+      "hint": "It is one of Africa's largest cities.",
+      "explanation": "Cairo is Egypt's capital and a major city on the Nile."
+    },
+    {
+      "id": "africa-q08",
+      "type": "multiple-choice",
+      "prompt": "Which country has three capitals: Pretoria, Cape Town, and Bloemfontein?",
+      "options": ["South Africa", "Ethiopia", "Kenya", "Ghana"],
+      "correctAnswer": "South Africa",
+      "hint": "It has Atlantic and Indian Ocean coasts.",
+      "explanation": "South Africa has three capitals for executive, legislative, and judicial branches."
+    },
+    {
+      "id": "africa-q09",
+      "type": "multiple-choice",
+      "prompt": "Which major rainforest region is centered in central Africa?",
+      "options": ["Amazon Basin", "Congo Basin", "Sundarbans", "Taiga Belt"],
+      "correctAnswer": "Congo Basin",
+      "hint": "It shares its name with a major river.",
+      "explanation": "The Congo Basin contains one of the world's largest tropical rainforests."
+    },
+    {
+      "id": "africa-q10",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Morocco?",
+      "options": ["Casablanca", "Rabat", "Marrakesh", "Tangier"],
+      "correctAnswer": "Rabat",
+      "hint": "Casablanca is larger, but not the capital.",
+      "explanation": "Rabat is Morocco's capital city."
+    },
+    {
+      "id": "africa-q11",
+      "type": "multiple-choice",
+      "prompt": "Which mountain system runs across parts of North Africa including Morocco?",
+      "options": ["Andes", "Atlas Mountains", "Alps", "Drakensberg"],
+      "correctAnswer": "Atlas Mountains",
+      "hint": "This range is a North Africa classic.",
+      "explanation": "The Atlas Mountains are a major North African mountain system."
+    },
+    {
+      "id": "africa-q12",
+      "type": "multiple-choice",
+      "prompt": "Which is the capital of Ethiopia?",
+      "options": ["Addis Ababa", "Asmara", "Nairobi", "Lusaka"],
+      "correctAnswer": "Addis Ababa",
+      "hint": "It hosts African Union headquarters.",
+      "explanation": "Addis Ababa is Ethiopia's capital and a key diplomatic city."
+    },
+    {
+      "id": "africa-q13",
+      "type": "multiple-choice",
+      "prompt": "Which country is known for being founded by formerly enslaved and free Black settlers from the U.S.?",
+      "options": ["Liberia", "Sierra Leone", "Ghana", "Namibia"],
+      "correctAnswer": "Liberia",
+      "hint": "Its capital is Monrovia.",
+      "explanation": "Liberia has historical roots linked to settlers arriving from the United States in the 1800s."
+    },
+    {
+      "id": "africa-q14",
+      "type": "multiple-choice",
+      "prompt": "Which city is the capital of Ghana?",
+      "options": ["Accra", "Kumasi", "Tamale", "Tema"],
+      "correctAnswer": "Accra",
+      "hint": "This city is on the Gulf of Guinea coast.",
+      "explanation": "Accra is Ghana's capital city."
+    },
+    {
+      "id": "africa-q15",
+      "type": "multiple-choice",
+      "prompt": "Which country is well known as a major cocoa producer in Africa?",
+      "options": ["Ghana", "Algeria", "Egypt", "Botswana"],
+      "correctAnswer": "Ghana",
+      "hint": "Think West Africa and chocolate ingredients.",
+      "explanation": "Ghana is one of the world's leading cocoa producers."
+    },
+    {
+      "id": "africa-q16",
+      "type": "multiple-choice",
+      "prompt": "The Nile River has helped support dense settlement in which country?",
+      "options": ["Egypt", "Namibia", "Mauritania", "Lesotho"],
+      "correctAnswer": "Egypt",
+      "hint": "Most people there live near a narrow green river corridor.",
+      "explanation": "Most of Egypt's population is concentrated near the Nile Valley and Delta."
+    },
+    {
+      "id": "africa-q17",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Algeria?",
+      "options": ["Algiers", "Oran", "Constantine", "Annaba"],
+      "correctAnswer": "Algiers",
+      "hint": "Its name is similar to the country's name.",
+      "explanation": "Algiers is the capital city of Algeria."
+    },
+    {
+      "id": "africa-q18",
+      "type": "multiple-choice",
+      "prompt": "Which statement best describes the Sahara?",
+      "options": ["It is the largest rainforest in Africa", "It is the world's largest hot desert", "It lies mostly in southern Africa", "It is a river delta"],
+      "correctAnswer": "It is the world's largest hot desert",
+      "hint": "Think North Africa and vast dry landscapes.",
+      "explanation": "The Sahara stretches across much of North Africa and is the world's largest hot desert."
+    },
+    {
+      "id": "africa-q19",
+      "type": "true-false",
+      "prompt": "Lagos is the capital city of Nigeria.",
+      "correctAnswer": false,
+      "hint": "Nigeria's capital was moved to a planned city.",
+      "explanation": "Abuja is the capital of Nigeria; Lagos is its largest city."
+    },
+    {
+      "id": "africa-q20",
+      "type": "true-false",
+      "prompt": "The Great Migration includes huge herds of wildebeest crossing between Tanzania and Kenya.",
+      "correctAnswer": true,
+      "hint": "Serengeti and Masai Mara are key names.",
+      "explanation": "The migration involves massive herds moving between Tanzania and Kenya."
+    },
+    {
+      "id": "africa-q21",
+      "type": "true-false",
+      "prompt": "The Okavango River ends in the Atlantic Ocean.",
+      "correctAnswer": false,
+      "hint": "It spreads into wetlands in Botswana.",
+      "explanation": "The Okavango River forms an inland delta rather than reaching the sea."
+    },
+    {
+      "id": "africa-q22",
+      "type": "true-false",
+      "prompt": "South Africa has only one capital city.",
+      "correctAnswer": false,
+      "hint": "Think three branches of government.",
+      "explanation": "South Africa has three capitals: Pretoria, Cape Town, and Bloemfontein."
+    },
+    {
+      "id": "africa-q23",
+      "type": "true-false",
+      "prompt": "Most countries in North Africa have Muslim-majority populations.",
+      "correctAnswer": true,
+      "hint": "Consider Morocco, Algeria, Tunisia, Libya, and Egypt.",
+      "explanation": "North African countries are generally Muslim-majority, though populations are still diverse."
+    },
+    {
+      "id": "africa-q24",
+      "type": "true-false",
+      "prompt": "The Congo Basin is known for one of the largest tropical rainforests on Earth.",
+      "correctAnswer": true,
+      "hint": "It is in central Africa.",
+      "explanation": "The Congo Basin is a major global rainforest region."
+    },
+    {
+      "id": "africa-q25",
+      "type": "true-false",
+      "prompt": "Morocco's capital is Casablanca.",
+      "correctAnswer": false,
+      "hint": "Casablanca is the largest city, not the capital.",
+      "explanation": "Rabat is Morocco's capital."
+    },
+    {
+      "id": "africa-q26",
+      "type": "true-false",
+      "prompt": "Ghana became independent in 1957.",
+      "correctAnswer": true,
+      "hint": "It was a key milestone in African decolonization.",
+      "explanation": "Ghana gained independence in 1957 and inspired other movements across Africa."
+    },
+    {
+      "id": "africa-q27",
+      "type": "short-answer",
+      "prompt": "Name the capital of Liberia.",
+      "correctAnswer": "Monrovia",
+      "hint": "Named after U.S. President James Monroe.",
+      "explanation": "Monrovia is Liberia's capital city."
+    },
+    {
+      "id": "africa-q28",
+      "type": "short-answer",
+      "prompt": "Which desert covers much of North Africa?",
+      "correctAnswer": "Sahara",
+      "hint": "It is the world's largest hot desert.",
+      "explanation": "The Sahara Desert stretches across much of North Africa."
+    },
+    {
+      "id": "africa-q29",
+      "type": "short-answer",
+      "prompt": "What is the capital of Rwanda?",
+      "correctAnswer": "Kigali",
+      "hint": "Rwanda is known as the land of a thousand hills.",
+      "explanation": "Kigali is the capital and largest city of Rwanda."
+    },
+    {
+      "id": "africa-q30",
+      "type": "short-answer",
+      "prompt": "Which river begins in Angola and forms an inland delta in Botswana?",
+      "correctAnswer": "Okavango",
+      "hint": "It disappears into wetlands instead of reaching the sea.",
+      "explanation": "The Okavango River forms the Okavango Delta in Botswana."
+    }
+  ]
+}

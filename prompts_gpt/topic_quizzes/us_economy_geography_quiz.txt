@@ -1,0 +1,230 @@
+{
+  "title": "U.S. Economy Geography Quiz",
+  "description": "Agriculture belts, energy regions, ports, and economic spatial patterns.",
+  "questions": [
+    {
+      "id": "useco-q01",
+      "type": "multiple-choice",
+      "prompt": "Corn Belt is mainly associated with which U.S. region?",
+      "options": [
+        "Midwest",
+        "New England",
+        "Pacific Northwest",
+        "Southwest deserts"
+      ],
+      "correctAnswer": "Midwest",
+      "hint": "Iowa-Illinois zone clue.",
+      "explanation": "The Corn Belt is primarily in the Midwest."
+    },
+    {
+      "id": "useco-q02",
+      "type": "multiple-choice",
+      "prompt": "Which state is commonly associated with major U.S. oil production?",
+      "options": [
+        "Vermont",
+        "Texas",
+        "Maine",
+        "Delaware"
+      ],
+      "correctAnswer": "Texas",
+      "hint": "Energy geography clue.",
+      "explanation": "Texas is a major U.S. oil-producing state."
+    },
+    {
+      "id": "useco-q03",
+      "type": "multiple-choice",
+      "prompt": "Silicon Valley is in which state?",
+      "options": [
+        "Washington",
+        "California",
+        "Texas",
+        "Colorado"
+      ],
+      "correctAnswer": "California",
+      "hint": "Tech corridor clue.",
+      "explanation": "Silicon Valley is in California."
+    },
+    {
+      "id": "useco-q04",
+      "type": "multiple-choice",
+      "prompt": "Which port complex is among the busiest in the U.S.?",
+      "options": [
+        "Los Angeles-Long Beach",
+        "Duluth-Superior only",
+        "Albany Inland Port",
+        "Fargo River Port"
+      ],
+      "correctAnswer": "Los Angeles-Long Beach",
+      "hint": "Pacific trade gateway.",
+      "explanation": "LA-Long Beach is among the busiest U.S. ports."
+    },
+    {
+      "id": "useco-q05",
+      "type": "multiple-choice",
+      "prompt": "Which region is strongly associated with U.S. auto manufacturing history?",
+      "options": [
+        "Great Lakes/Midwest",
+        "New England coast",
+        "Deep South delta only",
+        "Mountain West"
+      ],
+      "correctAnswer": "Great Lakes/Midwest",
+      "hint": "Detroit clue.",
+      "explanation": "The Great Lakes/Midwest is central to U.S. auto manufacturing history."
+    },
+    {
+      "id": "useco-q06",
+      "type": "multiple-choice",
+      "prompt": "Cattle ranching is widely associated with which broad region?",
+      "options": [
+        "Great Plains/West",
+        "Northeast coast",
+        "New England forests",
+        "Mid-Atlantic corridor only"
+      ],
+      "correctAnswer": "Great Plains/West",
+      "hint": "Rangeland geography clue.",
+      "explanation": "Cattle ranching is common in Great Plains and western regions."
+    },
+    {
+      "id": "useco-q07",
+      "type": "multiple-choice",
+      "prompt": "Which state is known for large U.S. soybean production?",
+      "options": [
+        "Iowa",
+        "Nevada",
+        "Alaska",
+        "Maine"
+      ],
+      "correctAnswer": "Iowa",
+      "hint": "Midwest crop belt.",
+      "explanation": "Iowa is a leading soybean-producing state."
+    },
+    {
+      "id": "useco-q08",
+      "type": "multiple-choice",
+      "prompt": "Major petrochemical corridor near Gulf Coast is strongly linked to which state?",
+      "options": [
+        "New Mexico",
+        "Louisiana",
+        "Vermont",
+        "Oregon"
+      ],
+      "correctAnswer": "Louisiana",
+      "hint": "Mississippi delta industrial belt.",
+      "explanation": "Louisiana has major Gulf Coast petrochemical infrastructure."
+    },
+    {
+      "id": "useco-q09",
+      "type": "multiple-choice",
+      "prompt": "Which city is a major U.S. financial hub?",
+      "options": [
+        "New York City",
+        "Boise",
+        "Helena",
+        "Lubbock"
+      ],
+      "correctAnswer": "New York City",
+      "hint": "Wall Street clue.",
+      "explanation": "New York City is a major U.S. financial center."
+    },
+    {
+      "id": "useco-q10",
+      "type": "multiple-choice",
+      "prompt": "Which U.S. region is famous for citrus production?",
+      "options": [
+        "Florida and parts of California",
+        "Alaska and Maine",
+        "Montana and Wyoming",
+        "North Dakota and Minnesota"
+      ],
+      "correctAnswer": "Florida and parts of California",
+      "hint": "Warm climate agriculture.",
+      "explanation": "Florida and California are major citrus regions."
+    },
+    {
+      "id": "useco-q11",
+      "type": "multiple-choice",
+      "prompt": "The inland waterway system supporting grain export is strongly linked to:",
+      "options": [
+        "Mississippi River system",
+        "Colorado headwaters only",
+        "Great Basin playas",
+        "Appalachian ridges"
+      ],
+      "correctAnswer": "Mississippi River system",
+      "hint": "Barge transport clue.",
+      "explanation": "Mississippi waterways are central for U.S. grain transport."
+    },
+    {
+      "id": "useco-q12",
+      "type": "multiple-choice",
+      "prompt": "Which state is a leading producer of potatoes in the U.S.?",
+      "options": [
+        "Idaho",
+        "Georgia",
+        "Rhode Island",
+        "Hawaii"
+      ],
+      "correctAnswer": "Idaho",
+      "hint": "Crop-state association.",
+      "explanation": "Idaho is famously associated with potato production."
+    },
+    {
+      "id": "useco-q13",
+      "type": "multiple-choice",
+      "prompt": "Aerospace concentration around Seattle is linked to which state?",
+      "options": [
+        "Oregon",
+        "Washington",
+        "Nevada",
+        "Utah"
+      ],
+      "correctAnswer": "Washington",
+      "hint": "Pacific NW industry.",
+      "explanation": "Seattle aerospace is in Washington state."
+    },
+    {
+      "id": "useco-q14",
+      "type": "multiple-choice",
+      "prompt": "Which city is a major energy hub in Texas?",
+      "options": [
+        "El Paso",
+        "Houston",
+        "Lubbock",
+        "Amarillo"
+      ],
+      "correctAnswer": "Houston",
+      "hint": "Oil and gas business center.",
+      "explanation": "Houston is a major energy industry hub."
+    },
+    {
+      "id": "useco-q15",
+      "type": "multiple-choice",
+      "prompt": "What belt is associated with rusting old industrial centers in the Northeast/Midwest?",
+      "options": [
+        "Sun Belt",
+        "Rust Belt",
+        "Corn Belt",
+        "Snow Belt"
+      ],
+      "correctAnswer": "Rust Belt",
+      "hint": "Industrial history term.",
+      "explanation": "Rust Belt refers to older industrial zones in Northeast/Midwest."
+    },
+    {
+      "id": "useco-q16",
+      "type": "multiple-choice",
+      "prompt": "Sun Belt growth is generally associated with which broad U.S. zone?",
+      "options": [
+        "Southern and southwestern states",
+        "Upper Midwest only",
+        "New England only",
+        "Pacific Northwest only"
+      ],
+      "correctAnswer": "Southern and southwestern states",
+      "hint": "Population/economy shift clue.",
+      "explanation": "Sun Belt growth is concentrated in southern and southwestern states."
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "title": "U.S. Climate & Natural Hazards Quiz",
+  "description": "Regional climate patterns and common hazard geography in the U.S.",
+  "questions": [
+    {
+      "id": "ushaz-q01",
+      "type": "multiple-choice",
+      "prompt": "Hurricanes most often affect which U.S. areas?",
+      "options": [
+        "Great Plains interior only",
+        "Gulf and Atlantic coasts",
+        "Rocky Mountains",
+        "Great Basin"
+      ],
+      "correctAnswer": "Gulf and Atlantic coasts",
+      "hint": "Warm ocean storm tracks.",
+      "explanation": "Hurricanes most often impact Gulf and Atlantic coasts."
+    },
+    {
+      "id": "ushaz-q02",
+      "type": "multiple-choice",
+      "prompt": "Tornado Alley is commonly associated with which broad U.S. region?",
+      "options": [
+        "Great Plains",
+        "New England",
+        "Pacific Northwest",
+        "Southeast coast only"
+      ],
+      "correctAnswer": "Great Plains",
+      "hint": "Central U.S. hazard belt.",
+      "explanation": "Tornado Alley is commonly associated with the Great Plains."
+    },
+    {
+      "id": "ushaz-q03",
+      "type": "multiple-choice",
+      "prompt": "Wildfire risk is often high in which U.S. region?",
+      "options": [
+        "Pacific West",
+        "Upper Midwest lakes",
+        "Northeast coast",
+        "Florida Keys only"
+      ],
+      "correctAnswer": "Pacific West",
+      "hint": "Dry summer + vegetation fuel clue.",
+      "explanation": "Wildfire risk is often high in western states."
+    },
+    {
+      "id": "ushaz-q04",
+      "type": "multiple-choice",
+      "prompt": "Blizzards are most common in which climate context?",
+      "options": [
+        "Warm tropical coasts",
+        "Cold northern/interior winter regions",
+        "Desert Southwest summer",
+        "Hawaii lowlands"
+      ],
+      "correctAnswer": "Cold northern/interior winter regions",
+      "hint": "Snow + wind conditions.",
+      "explanation": "Blizzards are associated with cold winter storm regions."
+    },
+    {
+      "id": "ushaz-q05",
+      "type": "multiple-choice",
+      "prompt": "Drought risk is often significant in:",
+      "options": [
+        "Arid and semi-arid western/interior regions",
+        "Only New England",
+        "Only Gulf Coast",
+        "Only Alaska coast"
+      ],
+      "correctAnswer": "Arid and semi-arid western/interior regions",
+      "hint": "Water-limited climates clue.",
+      "explanation": "Drought is common in drier western/interior areas."
+    },
+    {
+      "id": "ushaz-q06",
+      "type": "multiple-choice",
+      "prompt": "Nor'easters are most associated with:",
+      "options": [
+        "Northeast U.S. coast",
+        "Southwest deserts",
+        "Great Basin",
+        "Hawaii"
+      ],
+      "correctAnswer": "Northeast U.S. coast",
+      "hint": "Atlantic storm track.",
+      "explanation": "Nor'easters affect the Northeast U.S. coast."
+    },
+    {
+      "id": "ushaz-q07",
+      "type": "multiple-choice",
+      "prompt": "Which state is especially known for hurricane exposure?",
+      "options": [
+        "Kansas",
+        "Florida",
+        "Utah",
+        "Idaho"
+      ],
+      "correctAnswer": "Florida",
+      "hint": "Peninsula in warm waters.",
+      "explanation": "Florida is highly exposed to hurricane impacts."
+    },
+    {
+      "id": "ushaz-q08",
+      "type": "multiple-choice",
+      "prompt": "Which hazard is strongly linked to California's San Andreas system?",
+      "options": [
+        "Tsunami only",
+        "Earthquakes",
+        "Blizzards",
+        "Monsoons"
+      ],
+      "correctAnswer": "Earthquakes",
+      "hint": "Transform fault clue.",
+      "explanation": "California is strongly associated with earthquake risk."
+    },
+    {
+      "id": "ushaz-q09",
+      "type": "multiple-choice",
+      "prompt": "Heat waves are often severe in:",
+      "options": [
+        "Desert Southwest",
+        "Pacific Northwest coast only",
+        "Alaska interior only",
+        "New England mountains only"
+      ],
+      "correctAnswer": "Desert Southwest",
+      "hint": "Hot, arid region clue.",
+      "explanation": "The Desert Southwest often experiences severe heat waves."
+    },
+    {
+      "id": "ushaz-q10",
+      "type": "multiple-choice",
+      "prompt": "Flood risk increases in river valleys during:",
+      "options": [
+        "Extended drought only",
+        "Heavy rainfall or rapid snowmelt",
+        "Clear dry weather",
+        "Stable high pressure only"
+      ],
+      "correctAnswer": "Heavy rainfall or rapid snowmelt",
+      "hint": "Hydrology clue.",
+      "explanation": "Heavy rain and snowmelt raise flood risk in river basins."
+    },
+    {
+      "id": "ushaz-q11",
+      "type": "multiple-choice",
+      "prompt": "Which region is known for lake-effect snow?",
+      "options": [
+        "Great Lakes region",
+        "Gulf Coast",
+        "Sonoran Desert",
+        "Hawaii"
+      ],
+      "correctAnswer": "Great Lakes region",
+      "hint": "Cold air over warmer lake waters.",
+      "explanation": "Lake-effect snow is common around the Great Lakes."
+    },
+    {
+      "id": "ushaz-q12",
+      "type": "multiple-choice",
+      "prompt": "Which hazard is common in Alaska coastal-subduction settings?",
+      "options": [
+        "Dust storms only",
+        "Earthquakes and tsunamis",
+        "Monsoon floods only",
+        "Tornadoes only"
+      ],
+      "correctAnswer": "Earthquakes and tsunamis",
+      "hint": "Pacific margin clue.",
+      "explanation": "Alaska has significant earthquake and tsunami risk."
+    },
+    {
+      "id": "ushaz-q13",
+      "type": "multiple-choice",
+      "prompt": "Which U.S. region often has humid subtropical climate?",
+      "options": [
+        "Southeast",
+        "Intermountain West",
+        "Alaska North Slope",
+        "Northern Rockies only"
+      ],
+      "correctAnswer": "Southeast",
+      "hint": "Warm humid summer clue.",
+      "explanation": "The Southeast is commonly humid subtropical."
+    },
+    {
+      "id": "ushaz-q14",
+      "type": "multiple-choice",
+      "prompt": "Which event category is closely monitored from June to November in Atlantic basin?",
+      "options": [
+        "Snowpack season",
+        "Hurricane season",
+        "Monsoon retreat only",
+        "Tornado winter peak"
+      ],
+      "correctAnswer": "Hurricane season",
+      "hint": "Atlantic tropical cyclone calendar.",
+      "explanation": "Atlantic hurricane season runs June through November."
+    },
+    {
+      "id": "ushaz-q15",
+      "type": "multiple-choice",
+      "prompt": "Which region is known for Santa Ana wind-driven fire conditions?",
+      "options": [
+        "Southern California",
+        "New England",
+        "Great Plains",
+        "Upper Midwest"
+      ],
+      "correctAnswer": "Southern California",
+      "hint": "Dry wind fire-weather clue.",
+      "explanation": "Southern California is known for Santa Ana fire-weather episodes."
+    },
+    {
+      "id": "ushaz-q16",
+      "type": "multiple-choice",
+      "prompt": "Which climate type dominates much of Alaska's far north?",
+      "options": [
+        "Tropical rainforest",
+        "Polar/tundra",
+        "Mediterranean",
+        "Humid subtropical"
+      ],
+      "correctAnswer": "Polar/tundra",
+      "hint": "Arctic latitude clue.",
+      "explanation": "Far northern Alaska is predominantly polar/tundra climate."
+    }
+  ]
+}

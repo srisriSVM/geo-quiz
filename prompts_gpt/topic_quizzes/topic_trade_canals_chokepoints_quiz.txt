@@ -1,0 +1,88 @@
+{
+  "title": "Topic Quiz: Trade Routes, Canals & Chokepoints",
+  "description": "Strategic maritime passages and global trade corridors.",
+  "questions": [
+    {
+      "id": "ttc-q01",
+      "type": "multiple-choice",
+      "prompt": "Which canal links the Mediterranean Sea and the Red Sea?",
+      "options": [
+        "Panama Canal",
+        "Suez Canal",
+        "Kiel Canal",
+        "Corinth Canal"
+      ],
+      "correctAnswer": "Suez Canal",
+      "hint": "Egypt.",
+      "explanation": "The Suez Canal links Mediterranean and Red Sea routes."
+    },
+    {
+      "id": "ttc-q02",
+      "type": "multiple-choice",
+      "prompt": "Which canal links Atlantic and Pacific shipping via Central America?",
+      "options": [
+        "Suez Canal",
+        "Panama Canal",
+        "Erie Canal",
+        "Welland Canal"
+      ],
+      "correctAnswer": "Panama Canal",
+      "hint": "Isthmus crossing.",
+      "explanation": "The Panama Canal links Atlantic and Pacific shipping."
+    },
+    {
+      "id": "ttc-q03",
+      "type": "multiple-choice",
+      "prompt": "Which strait is a major chokepoint between Indian Ocean and Pacific routes?",
+      "options": [
+        "Strait of Malacca",
+        "Strait of Dover",
+        "Bosphorus",
+        "Bering Strait"
+      ],
+      "correctAnswer": "Strait of Malacca",
+      "hint": "Southeast Asia.",
+      "explanation": "The Strait of Malacca is a key Indo-Pacific chokepoint."
+    },
+    {
+      "id": "ttc-q04",
+      "type": "true-false",
+      "prompt": "The Strait of Hormuz is important for global oil transport.",
+      "correctAnswer": true,
+      "hint": "Persian Gulf exit.",
+      "explanation": "A major share of seaborne oil passes through Hormuz."
+    },
+    {
+      "id": "ttc-q05",
+      "type": "true-false",
+      "prompt": "Chokepoints usually have no impact on shipping costs.",
+      "correctAnswer": false,
+      "hint": "Disruptions matter.",
+      "explanation": "Chokepoint disruptions can strongly affect costs and trade flows."
+    },
+    {
+      "id": "ttc-q06",
+      "type": "short-answer",
+      "prompt": "Name the narrow passage between Spain and Morocco.",
+      "correctAnswer": "Strait of Gibraltar",
+      "hint": "Atlantic-Mediterranean gateway.",
+      "explanation": "The Strait of Gibraltar is a major Europe-Africa maritime gateway."
+    },
+    {
+      "id": "ttc-q07",
+      "type": "short-answer",
+      "prompt": "Which sea is one of the busiest shipping regions in East/Southeast Asia?",
+      "correctAnswer": "South China Sea",
+      "hint": "Major trade corridor.",
+      "explanation": "The South China Sea is a major shipping region."
+    },
+    {
+      "id": "ttc-q08",
+      "type": "short-answer",
+      "prompt": "Name one major global canal used in geography quizzes.",
+      "correctAnswer": "Suez Canal",
+      "hint": "Panama Canal is also valid in real life.",
+      "explanation": "The Suez Canal is one of the world's most important shipping canals."
+    }
+  ]
+}

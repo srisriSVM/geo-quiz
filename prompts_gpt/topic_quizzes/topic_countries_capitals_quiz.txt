@@ -1,0 +1,88 @@
+{
+  "title": "Topic Quiz: Countries & Capitals",
+  "description": "Country-capital recall across all continents.",
+  "questions": [
+    {
+      "id": "tcc-q01",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Australia?",
+      "options": [
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Perth"
+      ],
+      "correctAnswer": "Canberra",
+      "hint": "Not Sydney.",
+      "explanation": "Canberra is Australia's capital."
+    },
+    {
+      "id": "tcc-q02",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Argentina?",
+      "options": [
+        "Lima",
+        "Santiago",
+        "Buenos Aires",
+        "Bogota"
+      ],
+      "correctAnswer": "Buenos Aires",
+      "hint": "Rio de la Plata region.",
+      "explanation": "Buenos Aires is the capital of Argentina."
+    },
+    {
+      "id": "tcc-q03",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Morocco?",
+      "options": [
+        "Casablanca",
+        "Rabat",
+        "Marrakesh",
+        "Fez"
+      ],
+      "correctAnswer": "Rabat",
+      "hint": "Atlantic coast capital.",
+      "explanation": "Rabat is Morocco's capital."
+    },
+    {
+      "id": "tcc-q04",
+      "type": "true-false",
+      "prompt": "Tokyo is the capital of Japan.",
+      "correctAnswer": true,
+      "hint": "Largest Japanese city.",
+      "explanation": "Tokyo is the capital of Japan."
+    },
+    {
+      "id": "tcc-q05",
+      "type": "true-false",
+      "prompt": "Ottawa is the capital of the United States.",
+      "correctAnswer": false,
+      "hint": "Ottawa is in Canada.",
+      "explanation": "Washington, D.C. is the U.S. capital."
+    },
+    {
+      "id": "tcc-q06",
+      "type": "short-answer",
+      "prompt": "What is the capital of Brazil?",
+      "correctAnswer": "Brasilia",
+      "hint": "Planned inland capital city.",
+      "explanation": "Brasilia is Brazil's capital."
+    },
+    {
+      "id": "tcc-q07",
+      "type": "short-answer",
+      "prompt": "What is the capital of Egypt?",
+      "correctAnswer": "Cairo",
+      "hint": "Nile city.",
+      "explanation": "Cairo is Egypt's capital."
+    },
+    {
+      "id": "tcc-q08",
+      "type": "short-answer",
+      "prompt": "What is the capital of New Zealand?",
+      "correctAnswer": "Wellington",
+      "hint": "Not Auckland.",
+      "explanation": "Wellington is New Zealand's capital."
+    }
+  ]
+}

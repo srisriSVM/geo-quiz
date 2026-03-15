@@ -1,0 +1,88 @@
+{
+  "title": "Topic Quiz: Landmarks, UNESCO & Cultural Geography",
+  "description": "Famous cultural and natural heritage landmarks across continents.",
+  "questions": [
+    {
+      "id": "tlu-q01",
+      "type": "multiple-choice",
+      "prompt": "Angkor Wat is in which country?",
+      "options": [
+        "Cambodia",
+        "Thailand",
+        "Vietnam",
+        "Laos"
+      ],
+      "correctAnswer": "Cambodia",
+      "hint": "Khmer heritage.",
+      "explanation": "Angkor Wat is in Cambodia."
+    },
+    {
+      "id": "tlu-q02",
+      "type": "multiple-choice",
+      "prompt": "The Taj Mahal is located in which city?",
+      "options": [
+        "Mumbai",
+        "Agra",
+        "Delhi",
+        "Jaipur"
+      ],
+      "correctAnswer": "Agra",
+      "hint": "North India landmark.",
+      "explanation": "The Taj Mahal is in Agra."
+    },
+    {
+      "id": "tlu-q03",
+      "type": "multiple-choice",
+      "prompt": "Machu Picchu is in which country?",
+      "options": [
+        "Peru",
+        "Bolivia",
+        "Chile",
+        "Ecuador"
+      ],
+      "correctAnswer": "Peru",
+      "hint": "Andes Inca site.",
+      "explanation": "Machu Picchu is in Peru."
+    },
+    {
+      "id": "tlu-q04",
+      "type": "true-false",
+      "prompt": "The Great Wall is in China.",
+      "correctAnswer": true,
+      "hint": "East Asia icon.",
+      "explanation": "The Great Wall is in China."
+    },
+    {
+      "id": "tlu-q05",
+      "type": "true-false",
+      "prompt": "The Pyramids of Giza are in South America.",
+      "correctAnswer": false,
+      "hint": "Egypt clue.",
+      "explanation": "The Pyramids of Giza are in Egypt."
+    },
+    {
+      "id": "tlu-q06",
+      "type": "short-answer",
+      "prompt": "Name the famous reef system off northeastern Australia.",
+      "correctAnswer": "Great Barrier Reef",
+      "hint": "Queensland coast.",
+      "explanation": "The Great Barrier Reef is off Australia's northeast coast."
+    },
+    {
+      "id": "tlu-q07",
+      "type": "short-answer",
+      "prompt": "Which city is known for the Acropolis?",
+      "correctAnswer": "Athens",
+      "hint": "Greece capital.",
+      "explanation": "Athens is home to the Acropolis."
+    },
+    {
+      "id": "tlu-q08",
+      "type": "short-answer",
+      "prompt": "Name one UNESCO landmark in Egypt.",
+      "correctAnswer": "Pyramids of Giza",
+      "hint": "Ancient royal tomb complex.",
+      "explanation": "The Pyramids of Giza are a globally recognized heritage landmark."
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "title": "Landmarks & Natural Wonders Geo Bee Quiz",
+  "description": "Famous places: national parks, waterfalls, volcanoes, and world landmarks.",
+  "questions": [
+    {
+      "id": "land-q01",
+      "type": "multiple-choice",
+      "prompt": "The Serengeti National Park is in which country?",
+      "options": [
+        "Kenya",
+        "Tanzania",
+        "Uganda",
+        "South Africa"
+      ],
+      "correctAnswer": "Tanzania",
+      "hint": "Masai Mara is in Kenya; Serengeti is across the border.",
+      "explanation": "Serengeti National Park is in Tanzania."
+    },
+    {
+      "id": "land-q02",
+      "type": "multiple-choice",
+      "prompt": "Which waterfall lies on the border of Zambia and Zimbabwe?",
+      "options": [
+        "Niagara Falls",
+        "Angel Falls",
+        "Victoria Falls",
+        "Iguazu Falls"
+      ],
+      "correctAnswer": "Victoria Falls",
+      "hint": "Zambezi River landmark.",
+      "explanation": "Victoria Falls is on the Zambia-Zimbabwe border."
+    },
+    {
+      "id": "land-q03",
+      "type": "multiple-choice",
+      "prompt": "Mount Kilimanjaro is in which country?",
+      "options": [
+        "Kenya",
+        "Ethiopia",
+        "Tanzania",
+        "Rwanda"
+      ],
+      "correctAnswer": "Tanzania",
+      "hint": "Africa's tallest peak.",
+      "explanation": "Kilimanjaro is in Tanzania."
+    },
+    {
+      "id": "land-q04",
+      "type": "multiple-choice",
+      "prompt": "Which North African landmark complex includes giant pyramids?",
+      "options": [
+        "Giza",
+        "Petra",
+        "Machu Picchu",
+        "Angkor"
+      ],
+      "correctAnswer": "Giza",
+      "hint": "Near Cairo.",
+      "explanation": "The Pyramids of Giza are in Egypt."
+    },
+    {
+      "id": "land-q05",
+      "type": "true-false",
+      "prompt": "The Okavango Delta is known for rich wildlife habitats.",
+      "correctAnswer": true,
+      "hint": "Wetland in Botswana.",
+      "explanation": "Okavango Delta is a biodiversity hotspot."
+    },
+    {
+      "id": "land-q06",
+      "type": "true-false",
+      "prompt": "The Atlas Mountains are in South America.",
+      "correctAnswer": false,
+      "hint": "Think Morocco and Algeria.",
+      "explanation": "The Atlas Mountains are in North Africa."
+    },
+    {
+      "id": "land-q07",
+      "type": "true-false",
+      "prompt": "The Masai Mara Reserve is in Kenya.",
+      "correctAnswer": true,
+      "hint": "Pair with Serengeti migration story.",
+      "explanation": "Masai Mara is in Kenya."
+    },
+    {
+      "id": "land-q08",
+      "type": "short-answer",
+      "prompt": "Name the famous ancient structures near Cairo built as royal tombs.",
+      "correctAnswer": "Pyramids",
+      "hint": "Giza complex clue.",
+      "explanation": "The Pyramids of Giza are iconic ancient tomb structures."
+    },
+    {
+      "id": "land-q09",
+      "type": "short-answer",
+      "prompt": "Which river is associated with Victoria Falls?",
+      "correctAnswer": "Zambezi",
+      "hint": "Southern Africa major river.",
+      "explanation": "Victoria Falls is on the Zambezi River."
+    },
+    {
+      "id": "land-q10",
+      "type": "short-answer",
+      "prompt": "Name one country associated with the Great Migration route.",
+      "correctAnswer": "Kenya",
+      "hint": "Tanzania is also valid in real life.",
+      "explanation": "Kenya is one key country of the Great Migration route."
+    },
+    {
+      "id": "land-q11",
+      "type": "multiple-choice",
+      "prompt": "Angkor Wat is located in which country?",
+      "options": [
+        "Thailand",
+        "Cambodia",
+        "Vietnam",
+        "Laos"
+      ],
+      "correctAnswer": "Cambodia",
+      "hint": "Khmer civilization site.",
+      "explanation": "Angkor Wat is in Cambodia."
+    },
+    {
+      "id": "land-q12",
+      "type": "multiple-choice",
+      "prompt": "The Taj Mahal is located in which city?",
+      "options": [
+        "Mumbai",
+        "Agra",
+        "Jaipur",
+        "Delhi"
+      ],
+      "correctAnswer": "Agra",
+      "hint": "In northern India.",
+      "explanation": "The Taj Mahal is in Agra, India."
+    },
+    {
+      "id": "land-q13",
+      "type": "multiple-choice",
+      "prompt": "Machu Picchu is in which country?",
+      "options": [
+        "Bolivia",
+        "Peru",
+        "Chile",
+        "Ecuador"
+      ],
+      "correctAnswer": "Peru",
+      "hint": "Andes Inca heritage site.",
+      "explanation": "Machu Picchu is a famous site in Peru."
+    },
+    {
+      "id": "land-q14",
+      "type": "true-false",
+      "prompt": "The Great Wall is in China.",
+      "correctAnswer": true,
+      "hint": "East Asia landmark.",
+      "explanation": "The Great Wall is one of China's best-known landmarks."
+    },
+    {
+      "id": "land-q15",
+      "type": "short-answer",
+      "prompt": "Name the famous canyon in the United States carved mainly by the Colorado River.",
+      "correctAnswer": "Grand Canyon",
+      "hint": "Arizona landmark.",
+      "explanation": "The Grand Canyon is a major U.S. natural landmark."
+    },
+    {
+      "id": "land-q16",
+      "type": "short-answer",
+      "prompt": "Which Australian marine site is known as the world's largest coral reef system?",
+      "correctAnswer": "Great Barrier Reef",
+      "hint": "Off Queensland coast.",
+      "explanation": "The Great Barrier Reef is the largest coral reef system."
+    }
+  ]
+}

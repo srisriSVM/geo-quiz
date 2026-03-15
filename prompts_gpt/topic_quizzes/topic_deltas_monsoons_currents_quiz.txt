@@ -1,0 +1,88 @@
+{
+  "title": "Topic Quiz: Deltas, Monsoons & Ocean Currents",
+  "description": "Dynamic systems linking rivers, climate, and oceans.",
+  "questions": [
+    {
+      "id": "tdm-q01",
+      "type": "multiple-choice",
+      "prompt": "Which delta is strongly associated with Bangladesh and eastern India?",
+      "options": [
+        "Nile Delta",
+        "Ganges-Brahmaputra Delta",
+        "Mekong Delta",
+        "Mississippi Delta"
+      ],
+      "correctAnswer": "Ganges-Brahmaputra Delta",
+      "hint": "Bay of Bengal region.",
+      "explanation": "This major delta is centered in Bangladesh and eastern India."
+    },
+    {
+      "id": "tdm-q02",
+      "type": "multiple-choice",
+      "prompt": "Monsoon rainfall in South Asia is mainly linked to:",
+      "options": [
+        "Seasonal wind reversal",
+        "Asteroid impacts",
+        "Only local lakes",
+        "No seasonal changes"
+      ],
+      "correctAnswer": "Seasonal wind reversal",
+      "hint": "Summer vs winter flow.",
+      "explanation": "Monsoon systems are driven by seasonal atmospheric circulation shifts."
+    },
+    {
+      "id": "tdm-q03",
+      "type": "multiple-choice",
+      "prompt": "Which ocean current circles Antarctica?",
+      "options": [
+        "Gulf Stream",
+        "Antarctic Circumpolar Current",
+        "Kuroshio Current",
+        "Canary Current"
+      ],
+      "correctAnswer": "Antarctic Circumpolar Current",
+      "hint": "Southern Ocean.",
+      "explanation": "The Antarctic Circumpolar Current circles Antarctica."
+    },
+    {
+      "id": "tdm-q04",
+      "type": "true-false",
+      "prompt": "Deltas are often fertile but can be flood-prone.",
+      "correctAnswer": true,
+      "hint": "Sediment-rich lowlands.",
+      "explanation": "Deltas are productive but often hazard-exposed landscapes."
+    },
+    {
+      "id": "tdm-q05",
+      "type": "true-false",
+      "prompt": "The Mekong Delta is located in Europe.",
+      "correctAnswer": false,
+      "hint": "Southeast Asia.",
+      "explanation": "The Mekong Delta is in Southeast Asia, especially Vietnam."
+    },
+    {
+      "id": "tdm-q06",
+      "type": "short-answer",
+      "prompt": "Name one major delta in Egypt.",
+      "correctAnswer": "Nile Delta",
+      "hint": "Mediterranean outlet.",
+      "explanation": "The Nile Delta is a major Egyptian lowland region."
+    },
+    {
+      "id": "tdm-q07",
+      "type": "short-answer",
+      "prompt": "Which monsoon is especially important for India's agriculture?",
+      "correctAnswer": "Summer monsoon",
+      "hint": "Rainy season driver.",
+      "explanation": "The summer monsoon delivers most rainfall for much of India."
+    },
+    {
+      "id": "tdm-q08",
+      "type": "short-answer",
+      "prompt": "Which major current helps keep western Europe relatively mild?",
+      "correctAnswer": "Gulf Stream",
+      "hint": "North Atlantic warm current.",
+      "explanation": "The Gulf Stream/North Atlantic Drift contributes to milder western European climate."
+    }
+  ]
+}

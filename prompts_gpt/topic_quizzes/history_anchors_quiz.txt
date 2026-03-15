@@ -1,0 +1,176 @@
+{
+  "title": "History Anchors Geo Bee Quiz",
+  "description": "Major historical-geography links: independence, trade routes, canals, and empires.",
+  "questions": [
+    {
+      "id": "hist-q01",
+      "type": "multiple-choice",
+      "prompt": "Which country became independent in 1957 and inspired other African movements?",
+      "options": [
+        "Ghana",
+        "Kenya",
+        "Ethiopia",
+        "Rwanda"
+      ],
+      "correctAnswer": "Ghana",
+      "hint": "Kwame Nkrumah link.",
+      "explanation": "Ghana's 1957 independence was a milestone in African decolonization."
+    },
+    {
+      "id": "hist-q02",
+      "type": "multiple-choice",
+      "prompt": "Which canal transformed global shipping routes between Europe and Asia?",
+      "options": [
+        "Erie Canal",
+        "Suez Canal",
+        "Volga-Don Canal",
+        "Manchester Ship Canal"
+      ],
+      "correctAnswer": "Suez Canal",
+      "hint": "Located in Egypt.",
+      "explanation": "The Suez Canal shortened Europe-Asia sea routes."
+    },
+    {
+      "id": "hist-q03",
+      "type": "multiple-choice",
+      "prompt": "Which old trans-Saharan trade item was especially famous in West Africa history?",
+      "options": [
+        "Silicon chips",
+        "Salt and gold",
+        "Coal and steel",
+        "Tea and coffee only"
+      ],
+      "correctAnswer": "Salt and gold",
+      "hint": "Caravan routes across desert.",
+      "explanation": "Gold-salt trade was central to trans-Saharan commerce."
+    },
+    {
+      "id": "hist-q04",
+      "type": "multiple-choice",
+      "prompt": "Which country's modern history is deeply tied to anti-apartheid struggle and Nelson Mandela?",
+      "options": [
+        "South Africa",
+        "Namibia",
+        "Botswana",
+        "Lesotho"
+      ],
+      "correctAnswer": "South Africa",
+      "hint": "Freedom struggle clue.",
+      "explanation": "South Africa's history includes apartheid and the transition to democracy."
+    },
+    {
+      "id": "hist-q05",
+      "type": "true-false",
+      "prompt": "The Nile River corridor helped support ancient Egyptian civilization.",
+      "correctAnswer": true,
+      "hint": "River valley civilization.",
+      "explanation": "The Nile was foundational to ancient Egypt."
+    },
+    {
+      "id": "hist-q06",
+      "type": "true-false",
+      "prompt": "The Silk Road was only a sea route.",
+      "correctAnswer": false,
+      "hint": "Many major overland corridors too.",
+      "explanation": "The Silk Road included significant overland trade networks."
+    },
+    {
+      "id": "hist-q07",
+      "type": "true-false",
+      "prompt": "Historical trade routes often followed geographic constraints like deserts, passes, and rivers.",
+      "correctAnswer": true,
+      "hint": "Geography shapes movement.",
+      "explanation": "Terrain and waterways strongly influenced historic trade paths."
+    },
+    {
+      "id": "hist-q08",
+      "type": "short-answer",
+      "prompt": "Name the capital of Ghana.",
+      "correctAnswer": "Accra",
+      "hint": "West African coastal capital.",
+      "explanation": "Accra is Ghana's capital."
+    },
+    {
+      "id": "hist-q09",
+      "type": "short-answer",
+      "prompt": "Which African country was founded by settlers from the United States in the 1800s?",
+      "correctAnswer": "Liberia",
+      "hint": "Monrovia clue.",
+      "explanation": "Liberia has this unique founding history."
+    },
+    {
+      "id": "hist-q10",
+      "type": "short-answer",
+      "prompt": "What is one major waterway in Egypt that changed world maritime trade?",
+      "correctAnswer": "Suez Canal",
+      "hint": "Connects Mediterranean and Red Sea routes.",
+      "explanation": "The Suez Canal is the key modern trade waterway in Egypt."
+    },
+    {
+      "id": "hist-q11",
+      "type": "multiple-choice",
+      "prompt": "Which overland trade network linked China with Central Asia and beyond?",
+      "options": [
+        "Silk Road",
+        "Spice Route of the Andes",
+        "Amber Trail of Australia",
+        "Arctic Tea Road"
+      ],
+      "correctAnswer": "Silk Road",
+      "hint": "Eurasian caravan routes.",
+      "explanation": "The Silk Road connected East Asia with Central Asia and other regions."
+    },
+    {
+      "id": "hist-q12",
+      "type": "multiple-choice",
+      "prompt": "Which canal in Central America transformed Atlantic-Pacific shipping?",
+      "options": [
+        "Panama Canal",
+        "Kiel Canal",
+        "Corinth Canal",
+        "Welland Canal"
+      ],
+      "correctAnswer": "Panama Canal",
+      "hint": "Built across the isthmus.",
+      "explanation": "The Panama Canal drastically shortened many global shipping routes."
+    },
+    {
+      "id": "hist-q13",
+      "type": "multiple-choice",
+      "prompt": "Machu Picchu is associated with which pre-Columbian civilization?",
+      "options": [
+        "Inca",
+        "Roman",
+        "Ottoman",
+        "Aksumite"
+      ],
+      "correctAnswer": "Inca",
+      "hint": "Andes civilization.",
+      "explanation": "Machu Picchu is a major Inca site in Peru."
+    },
+    {
+      "id": "hist-q14",
+      "type": "true-false",
+      "prompt": "The Berlin Wall became a major Cold War symbol in Europe.",
+      "correctAnswer": true,
+      "hint": "Germany history clue.",
+      "explanation": "The Berlin Wall symbolized Cold War division in Europe."
+    },
+    {
+      "id": "hist-q15",
+      "type": "short-answer",
+      "prompt": "Name the city where the famous wall dividing East and West once stood during the Cold War.",
+      "correctAnswer": "Berlin",
+      "hint": "Capital of Germany.",
+      "explanation": "Berlin was divided during the Cold War period."
+    },
+    {
+      "id": "hist-q16",
+      "type": "short-answer",
+      "prompt": "Which ancient civilization is closely linked to river valleys of the Tigris and Euphrates?",
+      "correctAnswer": "Mesopotamian civilization",
+      "hint": "Cradle of early urban civilization.",
+      "explanation": "Early Mesopotamian civilizations developed in this river region."
+    }
+  ]
+}

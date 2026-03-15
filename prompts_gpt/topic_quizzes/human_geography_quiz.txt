@@ -1,0 +1,176 @@
+{
+  "title": "Human Geography Quiz",
+  "description": "Religion patterns, urbanization, migration, and population geography.",
+  "questions": [
+    {
+      "id": "human-q01",
+      "type": "multiple-choice",
+      "prompt": "Which city is one of the largest urban areas in Africa?",
+      "options": [
+        "Lagos",
+        "Kampala",
+        "Gaborone",
+        "Windhoek"
+      ],
+      "correctAnswer": "Lagos",
+      "hint": "Nigeria clue.",
+      "explanation": "Lagos is one of the largest urban regions in Africa."
+    },
+    {
+      "id": "human-q02",
+      "type": "multiple-choice",
+      "prompt": "Which statement best describes North Africa's religion pattern?",
+      "options": [
+        "Mostly Buddhist-majority countries",
+        "Many Muslim-majority countries",
+        "No major religions present",
+        "Mostly Hindu-majority countries"
+      ],
+      "correctAnswer": "Many Muslim-majority countries",
+      "hint": "Morocco to Egypt pattern.",
+      "explanation": "North Africa includes many Muslim-majority countries."
+    },
+    {
+      "id": "human-q03",
+      "type": "multiple-choice",
+      "prompt": "What does urbanization mean?",
+      "options": [
+        "Growth of rural farm jobs only",
+        "Increase of people living in cities",
+        "Decrease in transport networks",
+        "Only population decline"
+      ],
+      "correctAnswer": "Increase of people living in cities",
+      "hint": "City share of population rises.",
+      "explanation": "Urbanization is the increasing share of people living in urban areas."
+    },
+    {
+      "id": "human-q04",
+      "type": "multiple-choice",
+      "prompt": "Liberia's national story is linked to which historical migration?",
+      "options": [
+        "Viking migration to Greenland",
+        "Return migration of formerly enslaved people from the U.S.",
+        "Roman expansion into Africa",
+        "Mongol migration into Europe"
+      ],
+      "correctAnswer": "Return migration of formerly enslaved people from the U.S.",
+      "hint": "Monrovia clue.",
+      "explanation": "Liberia was founded by settlers with strong U.S.-linked return-migration history."
+    },
+    {
+      "id": "human-q05",
+      "type": "true-false",
+      "prompt": "Migration can happen within a country as well as across international borders.",
+      "correctAnswer": true,
+      "hint": "Internal vs international migration.",
+      "explanation": "People migrate both domestically and internationally."
+    },
+    {
+      "id": "human-q06",
+      "type": "true-false",
+      "prompt": "Population density means total GDP divided by land area.",
+      "correctAnswer": false,
+      "hint": "It is people per area.",
+      "explanation": "Population density is population divided by area."
+    },
+    {
+      "id": "human-q07",
+      "type": "true-false",
+      "prompt": "Language diversity can be very high within a single African country.",
+      "correctAnswer": true,
+      "hint": "Many countries have multiple major languages.",
+      "explanation": "Many African countries have high linguistic diversity."
+    },
+    {
+      "id": "human-q08",
+      "type": "short-answer",
+      "prompt": "Name the capital city of Liberia.",
+      "correctAnswer": "Monrovia",
+      "hint": "Named after James Monroe.",
+      "explanation": "Monrovia is Liberia's capital."
+    },
+    {
+      "id": "human-q09",
+      "type": "short-answer",
+      "prompt": "What is the term for people moving from countryside to cities?",
+      "correctAnswer": "urbanization",
+      "hint": "Cityward population shift.",
+      "explanation": "Urbanization is movement and growth toward cities."
+    },
+    {
+      "id": "human-q10",
+      "type": "short-answer",
+      "prompt": "Name one factor that can influence migration decisions.",
+      "correctAnswer": "jobs",
+      "hint": "Think opportunities and safety.",
+      "explanation": "Employment opportunities are a major migration driver."
+    },
+    {
+      "id": "human-q11",
+      "type": "multiple-choice",
+      "prompt": "Which metro area is widely recognized among the world's largest urban agglomerations?",
+      "options": [
+        "Tokyo",
+        "Reykjavik",
+        "Wellington",
+        "Luxembourg City"
+      ],
+      "correctAnswer": "Tokyo",
+      "hint": "Japan capital region.",
+      "explanation": "Tokyo is one of the world's largest metropolitan areas."
+    },
+    {
+      "id": "human-q12",
+      "type": "multiple-choice",
+      "prompt": "Which country in South America is primarily Portuguese-speaking?",
+      "options": [
+        "Brazil",
+        "Argentina",
+        "Peru",
+        "Chile"
+      ],
+      "correctAnswer": "Brazil",
+      "hint": "Largest country in South America.",
+      "explanation": "Portuguese is the official language of Brazil."
+    },
+    {
+      "id": "human-q13",
+      "type": "multiple-choice",
+      "prompt": "Which region is known for many cities with very high migrant-worker populations?",
+      "options": [
+        "Gulf states",
+        "Andes highlands only",
+        "Antarctica",
+        "Siberian tundra only"
+      ],
+      "correctAnswer": "Gulf states",
+      "hint": "West Asia labor migration pattern.",
+      "explanation": "Several Gulf countries have large international migrant populations."
+    },
+    {
+      "id": "human-q14",
+      "type": "true-false",
+      "prompt": "Population density is usually highest in polar deserts.",
+      "correctAnswer": false,
+      "hint": "Think coasts, plains, and river valleys instead.",
+      "explanation": "Population density is generally lower in extreme polar environments."
+    },
+    {
+      "id": "human-q15",
+      "type": "short-answer",
+      "prompt": "Name one South Asian country with very high population density.",
+      "correctAnswer": "Bangladesh",
+      "hint": "Ganges-Brahmaputra delta region clue.",
+      "explanation": "Bangladesh is one of the world's most densely populated countries."
+    },
+    {
+      "id": "human-q16",
+      "type": "short-answer",
+      "prompt": "What term describes the movement of people across country borders?",
+      "correctAnswer": "international migration",
+      "hint": "Not internal migration.",
+      "explanation": "Cross-border population movement is called international migration."
+    }
+  ]
+}

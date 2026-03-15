@@ -1,0 +1,330 @@
+{
+  "title": "Superlatives Master Quiz Part 2 (Geo Bee Mixed)",
+  "description": "Second comprehensive multiple-choice set covering global geography superlatives and rankings.",
+  "questions": [
+    {
+      "id": "sup2-q01",
+      "type": "multiple-choice",
+      "prompt": "Which peak is the highest in North America?",
+      "options": ["Mount Logan", "Denali", "Pico de Orizaba", "Mount Whitney"],
+      "correctAnswer": "Denali",
+      "hint": "Alaska.",
+      "explanation": "Denali is the highest peak in North America."
+    },
+    {
+      "id": "sup2-q02",
+      "type": "multiple-choice",
+      "prompt": "Which peak is the highest in Africa?",
+      "options": ["Mount Kenya", "Kilimanjaro", "Ruwenzori", "Ras Dashen"],
+      "correctAnswer": "Kilimanjaro",
+      "hint": "Tanzania.",
+      "explanation": "Mount Kilimanjaro is Africa's highest mountain."
+    },
+    {
+      "id": "sup2-q03",
+      "type": "multiple-choice",
+      "prompt": "Which is the highest mountain in Australia mainland (mainland-specific)?",
+      "options": ["Puncak Jaya", "Aoraki/Mount Cook", "Mount Kosciuszko", "Mount Wilhelm"],
+      "correctAnswer": "Mount Kosciuszko",
+      "hint": "Australia mainland summit.",
+      "explanation": "Mount Kosciuszko is the highest mountain on mainland Australia."
+    },
+    {
+      "id": "sup2-q04",
+      "type": "multiple-choice",
+      "prompt": "Which country is the largest in Africa by area?",
+      "options": ["Nigeria", "Egypt", "Algeria", "South Africa"],
+      "correctAnswer": "Algeria",
+      "hint": "North Africa area giant.",
+      "explanation": "Algeria is Africa's largest country by area."
+    },
+    {
+      "id": "sup2-q05",
+      "type": "multiple-choice",
+      "prompt": "Which country is the largest in South America by area?",
+      "options": ["Brazil", "Argentina", "Peru", "Colombia"],
+      "correctAnswer": "Brazil",
+      "hint": "Amazon core country.",
+      "explanation": "Brazil is South America's largest country by area."
+    },
+    {
+      "id": "sup2-q06",
+      "type": "multiple-choice",
+      "prompt": "Which country has the largest population in South America?",
+      "options": ["Argentina", "Brazil", "Colombia", "Peru"],
+      "correctAnswer": "Brazil",
+      "hint": "Most populous in continent.",
+      "explanation": "Brazil has South America's largest population."
+    },
+    {
+      "id": "sup2-q07",
+      "type": "multiple-choice",
+      "prompt": "Which is commonly cited as the largest city by population in Australia?",
+      "options": ["Melbourne", "Sydney", "Brisbane", "Perth"],
+      "correctAnswer": "Sydney",
+      "hint": "Largest metro in many rankings.",
+      "explanation": "Sydney is commonly cited as Australia's largest city by population."
+    },
+    {
+      "id": "sup2-q08",
+      "type": "multiple-choice",
+      "prompt": "Which is the longest river in Europe (commonly cited)?",
+      "options": ["Danube", "Volga", "Rhine", "Dnieper"],
+      "correctAnswer": "Volga",
+      "hint": "Russia river superlative.",
+      "explanation": "The Volga is commonly listed as Europe's longest river."
+    },
+    {
+      "id": "sup2-q09",
+      "type": "multiple-choice",
+      "prompt": "Which is the longest river in Asia (commonly cited)?",
+      "options": ["Mekong", "Indus", "Yangtze", "Ganges"],
+      "correctAnswer": "Yangtze",
+      "hint": "China river superlative.",
+      "explanation": "The Yangtze is commonly cited as Asia's longest river."
+    },
+    {
+      "id": "sup2-q10",
+      "type": "multiple-choice",
+      "prompt": "Which is the largest lake by area in the world?",
+      "options": ["Lake Superior", "Caspian Sea", "Lake Victoria", "Lake Baikal"],
+      "correctAnswer": "Caspian Sea",
+      "hint": "Enclosed inland water body.",
+      "explanation": "The Caspian Sea is the world's largest inland water body by area."
+    },
+    {
+      "id": "sup2-q11",
+      "type": "multiple-choice",
+      "prompt": "Which Great Lake is largest by surface area?",
+      "options": ["Lake Michigan", "Lake Erie", "Lake Superior", "Lake Ontario"],
+      "correctAnswer": "Lake Superior",
+      "hint": "U.S.-Canada border region.",
+      "explanation": "Lake Superior is the largest Great Lake by surface area."
+    },
+    {
+      "id": "sup2-q12",
+      "type": "multiple-choice",
+      "prompt": "Which country is commonly cited as having the largest proven oil reserves?",
+      "options": ["Saudi Arabia", "Venezuela", "Russia", "United States"],
+      "correctAnswer": "Venezuela",
+      "hint": "South America petroleum giant in reserves rankings.",
+      "explanation": "Venezuela is often cited as having the largest proven oil reserves."
+    },
+    {
+      "id": "sup2-q13",
+      "type": "multiple-choice",
+      "prompt": "Which country is commonly listed among top natural gas reserve holders?",
+      "options": ["Qatar", "Russia", "Japan", "Italy"],
+      "correctAnswer": "Russia",
+      "hint": "Eurasian energy giant.",
+      "explanation": "Russia is commonly listed among the top countries for natural gas reserves."
+    },
+    {
+      "id": "sup2-q14",
+      "type": "multiple-choice",
+      "prompt": "Which is one of the busiest container ports globally and often ranked near the top?",
+      "options": ["Singapore", "Lisbon", "Vancouver", "Alexandria"],
+      "correctAnswer": "Singapore",
+      "hint": "Strategic strait location.",
+      "explanation": "Singapore is one of the world's busiest container ports."
+    },
+    {
+      "id": "sup2-q15",
+      "type": "multiple-choice",
+      "prompt": "Which city is often ranked among the world's most populous urban areas in South Asia?",
+      "options": ["Dhaka", "Kathmandu", "Colombo", "Thimphu"],
+      "correctAnswer": "Dhaka",
+      "hint": "Bangladesh capital megacity.",
+      "explanation": "Dhaka is often ranked among the world's largest urban areas."
+    },
+    {
+      "id": "sup2-q16",
+      "type": "multiple-choice",
+      "prompt": "Which country has the largest population in Europe?",
+      "options": ["Germany", "France", "Russia", "United Kingdom"],
+      "correctAnswer": "Russia",
+      "hint": "By total population in common continental classification.",
+      "explanation": "Russia has the largest population in Europe under common classifications."
+    },
+    {
+      "id": "sup2-q17",
+      "type": "multiple-choice",
+      "prompt": "Which city is commonly cited as the highest capital city in the world?",
+      "options": ["Quito", "La Paz", "Bogota", "Addis Ababa"],
+      "correctAnswer": "La Paz",
+      "hint": "Bolivia administrative capital context.",
+      "explanation": "La Paz is commonly cited among the highest capital cities."
+    },
+    {
+      "id": "sup2-q18",
+      "type": "multiple-choice",
+      "prompt": "Which country has the world's largest rainforest area?',",
+      "options": ["Brazil", "Indonesia", "DR Congo", "Peru"],
+      "correctAnswer": "Brazil",
+      "hint": "Amazon core.",
+      "explanation": "Brazil contains the largest share of tropical rainforest area globally."
+    },
+    {
+      "id": "sup2-q19",
+      "type": "multiple-choice",
+      "prompt": "Which is one of the driest places on Earth?",
+      "options": ["Atacama Desert", "Ganges Delta", "Amazon Basin", "Lake District UK"],
+      "correctAnswer": "Atacama Desert",
+      "hint": "Chile desert extreme.",
+      "explanation": "The Atacama is among the driest non-polar deserts on Earth."
+    },
+    {
+      "id": "sup2-q20",
+      "type": "multiple-choice",
+      "prompt": "Which place is widely known as one of the wettest inhabited locations?",
+      "options": ["Mawsynram", "Cairo", "Phoenix", "Ulaanbaatar"],
+      "correctAnswer": "Mawsynram",
+      "hint": "Northeast India.",
+      "explanation": "Mawsynram is widely cited among the wettest inhabited places."
+    },
+    {
+      "id": "sup2-q21",
+      "type": "multiple-choice",
+      "prompt": "Which country is commonly cited among top cocoa producers globally?",
+      "options": ["Ghana", "Japan", "Russia", "Norway"],
+      "correctAnswer": "Ghana",
+      "hint": "West Africa cocoa belt.",
+      "explanation": "Ghana is commonly listed among major cocoa producers."
+    },
+    {
+      "id": "sup2-q22",
+      "type": "multiple-choice",
+      "prompt": "Which country is commonly listed among top rice producers?",
+      "options": ["China", "Canada", "Chile", "Sweden"],
+      "correctAnswer": "China",
+      "hint": "East Asia agricultural giant.",
+      "explanation": "China is one of the world's top rice producers."
+    },
+    {
+      "id": "sup2-q23",
+      "type": "multiple-choice",
+      "prompt": "Which country is commonly listed among top wheat producers?",
+      "options": ["Australia", "Russia", "Ecuador", "Thailand"],
+      "correctAnswer": "Russia",
+      "hint": "Eurasian grain giant.",
+      "explanation": "Russia is commonly listed among top wheat producers."
+    },
+    {
+      "id": "sup2-q24",
+      "type": "multiple-choice",
+      "prompt": "Which country has one of the largest hydroelectric projects by installed capacity (Three Gorges)?",
+      "options": ["China", "Brazil", "Canada", "India"],
+      "correctAnswer": "China",
+      "hint": "Yangtze river project.",
+      "explanation": "China's Three Gorges project is among the world's largest hydroelectric installations."
+    },
+    {
+      "id": "sup2-q25",
+      "type": "multiple-choice",
+      "prompt": "Which mountain is the highest in Europe by common quiz classification?",
+      "options": ["Mont Blanc", "Elbrus", "Grossglockner", "Etna"],
+      "correctAnswer": "Elbrus",
+      "hint": "Caucasus placement in many quiz references.",
+      "explanation": "Mount Elbrus is commonly listed as Europe's highest peak."
+    },
+    {
+      "id": "sup2-q26",
+      "type": "multiple-choice",
+      "prompt": "Which continent has the most countries?",
+      "options": ["Asia", "Europe", "Africa", "South America"],
+      "correctAnswer": "Africa",
+      "hint": "54 recognized countries clue.",
+      "explanation": "Africa has the highest number of recognized countries."
+    },
+    {
+      "id": "sup2-q27",
+      "type": "multiple-choice",
+      "prompt": "Which country is commonly cited as having the largest Muslim population by absolute numbers?",
+      "options": ["Saudi Arabia", "Indonesia", "Pakistan", "Egypt"],
+      "correctAnswer": "Indonesia",
+      "hint": "Southeast Asia archipelago.",
+      "explanation": "Indonesia is commonly cited as having the largest Muslim population."
+    },
+    {
+      "id": "sup2-q28",
+      "type": "multiple-choice",
+      "prompt": "Which city is commonly associated with one of the world's busiest airports by passenger traffic?",
+      "options": ["Atlanta", "Lima", "Nairobi", "Helsinki"],
+      "correctAnswer": "Atlanta",
+      "hint": "U.S. air hub.",
+      "explanation": "Atlanta is commonly listed among the busiest airports by passenger traffic."
+    },
+    {
+      "id": "sup2-q29",
+      "type": "multiple-choice",
+      "prompt": "Which country has one of the world's largest Exclusive Economic Zones (EEZ)?",
+      "options": ["Bolivia", "France", "Nepal", "Chad"],
+      "correctAnswer": "France",
+      "hint": "Overseas territories expand maritime zone.",
+      "explanation": "France has one of the world's largest EEZs due to overseas territories."
+    },
+    {
+      "id": "sup2-q30",
+      "type": "multiple-choice",
+      "prompt": "Which is commonly cited as one of the largest islands in the Mediterranean?",
+      "options": ["Sicily", "Cyprus", "Crete", "Sardinia"],
+      "correctAnswer": "Sicily",
+      "hint": "Italy-associated island.",
+      "explanation": "Sicily is commonly cited as the largest Mediterranean island."
+    },
+    {
+      "id": "sup2-q31",
+      "type": "multiple-choice",
+      "prompt": "Which country has the largest number of people in South America?",
+      "options": ["Argentina", "Brazil", "Colombia", "Chile"],
+      "correctAnswer": "Brazil",
+      "hint": "Population superlative in continent.",
+      "explanation": "Brazil is South America's most populous country."
+    },
+    {
+      "id": "sup2-q32",
+      "type": "multiple-choice",
+      "prompt": "Which African city is commonly listed among the continent's largest urban areas?",
+      "options": ["Lagos", "Kigali", "Windhoek", "Gaborone"],
+      "correctAnswer": "Lagos",
+      "hint": "Nigeria metro giant.",
+      "explanation": "Lagos is one of Africa's largest urban areas."
+    },
+    {
+      "id": "sup2-q33",
+      "type": "multiple-choice",
+      "prompt": "Which strait separates Asia and North America?",
+      "options": ["Bosporus", "Bering Strait", "Dover Strait", "Hormuz"],
+      "correctAnswer": "Bering Strait",
+      "hint": "Alaska-Russia gap.",
+      "explanation": "The Bering Strait separates Asia from North America."
+    },
+    {
+      "id": "sup2-q34",
+      "type": "multiple-choice",
+      "prompt": "Which inland body is famous for shrinking due to water diversion and environmental stress?",
+      "options": ["Aral Sea", "Lake Geneva", "Lake Erie", "Lake Titicaca"],
+      "correctAnswer": "Aral Sea",
+      "hint": "Central Asia case study.",
+      "explanation": "The Aral Sea is a major environmental geography case."
+    },
+    {
+      "id": "sup2-q35",
+      "type": "multiple-choice",
+      "prompt": "Which country is commonly cited among top fish-catch producers globally?",
+      "options": ["China", "Switzerland", "Nepal", "Bolivia"],
+      "correctAnswer": "China",
+      "hint": "Large marine and inland fisheries output.",
+      "explanation": "China is commonly listed among top fish producers/catch countries."
+    },
+    {
+      "id": "sup2-q36",
+      "type": "multiple-choice",
+      "prompt": "Which continent is both the least populous and the coldest?",
+      "options": ["Europe", "Antarctica", "South America", "Oceania"],
+      "correctAnswer": "Antarctica",
+      "hint": "No permanent native resident population.",
+      "explanation": "Antarctica is the coldest continent and least populated in permanent-settlement terms."
+    }
+  ]
+}

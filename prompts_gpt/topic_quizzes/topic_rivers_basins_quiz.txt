@@ -1,0 +1,88 @@
+{
+  "title": "Topic Quiz: Rivers & River Basins",
+  "description": "Major rivers, drainage basins, and city-river links.",
+  "questions": [
+    {
+      "id": "trb-q01",
+      "type": "multiple-choice",
+      "prompt": "Which river flows through Egypt?",
+      "options": [
+        "Nile",
+        "Volga",
+        "Rhine",
+        "Yukon"
+      ],
+      "correctAnswer": "Nile",
+      "hint": "Northeast Africa.",
+      "explanation": "The Nile flows through Egypt."
+    },
+    {
+      "id": "trb-q02",
+      "type": "multiple-choice",
+      "prompt": "Which river basin is the largest rainforest basin?",
+      "options": [
+        "Congo Basin",
+        "Mississippi Basin",
+        "Amazon Basin",
+        "Danube Basin"
+      ],
+      "correctAnswer": "Amazon Basin",
+      "hint": "South America.",
+      "explanation": "The Amazon Basin is the world's largest rainforest basin."
+    },
+    {
+      "id": "trb-q03",
+      "type": "multiple-choice",
+      "prompt": "Paris is on which river?",
+      "options": [
+        "Thames",
+        "Seine",
+        "Danube",
+        "Tiber"
+      ],
+      "correctAnswer": "Seine",
+      "hint": "France capital pair.",
+      "explanation": "Paris is on the Seine."
+    },
+    {
+      "id": "trb-q04",
+      "type": "true-false",
+      "prompt": "The Danube flows to the Black Sea.",
+      "correctAnswer": true,
+      "hint": "Central/Eastern Europe river.",
+      "explanation": "The Danube empties into the Black Sea."
+    },
+    {
+      "id": "trb-q05",
+      "type": "true-false",
+      "prompt": "The Mississippi drains into the Arctic Ocean.",
+      "correctAnswer": false,
+      "hint": "Gulf of Mexico.",
+      "explanation": "The Mississippi drains into the Gulf of Mexico."
+    },
+    {
+      "id": "trb-q06",
+      "type": "short-answer",
+      "prompt": "Which river runs through London?",
+      "correctAnswer": "Thames",
+      "hint": "UK capital river.",
+      "explanation": "London is on the Thames."
+    },
+    {
+      "id": "trb-q07",
+      "type": "short-answer",
+      "prompt": "Name one major transboundary river in mainland Southeast Asia.",
+      "correctAnswer": "Mekong",
+      "hint": "China to Vietnam corridor.",
+      "explanation": "The Mekong is a major cross-border river."
+    },
+    {
+      "id": "trb-q08",
+      "type": "short-answer",
+      "prompt": "Which river system drains much of central United States?",
+      "correctAnswer": "Mississippi-Missouri",
+      "hint": "Continental drainage spine.",
+      "explanation": "The Mississippi-Missouri system drains much of central U.S."
+    }
+  ]
+}

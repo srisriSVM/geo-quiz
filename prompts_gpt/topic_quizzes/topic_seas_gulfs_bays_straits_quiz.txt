@@ -1,0 +1,88 @@
+{
+  "title": "Topic Quiz: Seas, Gulfs, Bays & Straits",
+  "description": "Maritime geography and strategic waterways.",
+  "questions": [
+    {
+      "id": "tsg-q01",
+      "type": "multiple-choice",
+      "prompt": "Which strait links the Atlantic Ocean and Mediterranean Sea?",
+      "options": [
+        "Bering Strait",
+        "Strait of Gibraltar",
+        "Strait of Malacca",
+        "Bosporus"
+      ],
+      "correctAnswer": "Strait of Gibraltar",
+      "hint": "Spain-Morocco.",
+      "explanation": "The Strait of Gibraltar links Atlantic and Mediterranean waters."
+    },
+    {
+      "id": "tsg-q02",
+      "type": "multiple-choice",
+      "prompt": "Which narrow waterway is a major oil chokepoint in West Asia?",
+      "options": [
+        "Bab el-Mandeb",
+        "Strait of Hormuz",
+        "Bosphorus",
+        "Dover Strait"
+      ],
+      "correctAnswer": "Strait of Hormuz",
+      "hint": "Near Iran and Oman/UAE.",
+      "explanation": "The Strait of Hormuz is a key global oil chokepoint."
+    },
+    {
+      "id": "tsg-q03",
+      "type": "multiple-choice",
+      "prompt": "The Bay of Bengal lies east of which country?",
+      "options": [
+        "India",
+        "Brazil",
+        "Morocco",
+        "Spain"
+      ],
+      "correctAnswer": "India",
+      "hint": "South Asia coast.",
+      "explanation": "India borders the Bay of Bengal to its east."
+    },
+    {
+      "id": "tsg-q04",
+      "type": "true-false",
+      "prompt": "The South China Sea is one of the busiest shipping regions.",
+      "correctAnswer": true,
+      "hint": "Major Asia-Pacific route.",
+      "explanation": "It is a major global shipping zone."
+    },
+    {
+      "id": "tsg-q05",
+      "type": "true-false",
+      "prompt": "The Gulf of Mexico is in Europe.",
+      "correctAnswer": false,
+      "hint": "North America.",
+      "explanation": "The Gulf of Mexico is in North America."
+    },
+    {
+      "id": "tsg-q06",
+      "type": "short-answer",
+      "prompt": "Which strait connects Indian Ocean traffic to Pacific routes via Southeast Asia?",
+      "correctAnswer": "Strait of Malacca",
+      "hint": "Between Malay Peninsula and Sumatra.",
+      "explanation": "The Strait of Malacca is a key Indo-Pacific chokepoint."
+    },
+    {
+      "id": "tsg-q07",
+      "type": "short-answer",
+      "prompt": "Name the sea into which the Danube flows.",
+      "correctAnswer": "Black Sea",
+      "hint": "Eastern Europe outlet.",
+      "explanation": "The Danube empties into the Black Sea."
+    },
+    {
+      "id": "tsg-q08",
+      "type": "short-answer",
+      "prompt": "Which gulf lies between the U.S. and Mexico?",
+      "correctAnswer": "Gulf of Mexico",
+      "hint": "Major Atlantic basin gulf.",
+      "explanation": "The Gulf of Mexico borders both countries."
+    }
+  ]
+}

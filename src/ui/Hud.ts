@@ -3,6 +3,7 @@ import type { QuizType } from "../quiz/quizTypes";
 import type { TargetMarkerColor, TargetMarkerShape } from "../map/MapView";
 
 const SETTINGS_OPEN_KEY = "geo-bee-settings-open";
+const HUD_MINIMIZED_KEY = "geo-bee-hud-minimized";
 const ALL_REGIONS_VALUE = "__all_regions__";
 
 type HudActions = {
@@ -25,6 +26,7 @@ type HudActions = {
   onResetProgress: () => void;
   onHint: () => void;
   onReveal: () => void;
+  onPrev: () => void;
   onNext: () => void;
   onKnowFromHud: () => void;
   onPracticeFromHud: () => void;
@@ -45,6 +47,7 @@ export class Hud {
   readonly root: HTMLElement;
 
   private readonly hudPillEl: HTMLElement;
+  private readonly hudMinimizeButton: HTMLButtonElement;
   private readonly modeSelect: HTMLSelectElement;
   private readonly regionSelect: HTMLSelectElement;
   private readonly packSelect: HTMLSelectElement;
@@ -67,6 +70,7 @@ export class Hud {
   private readonly learnKnownButton: HTMLButtonElement;
   private readonly learnPracticeButton: HTMLButtonElement;
   private readonly learnRepeatButton: HTMLButtonElement;
+  private readonly learnPrevButton: HTMLButtonElement;
   private readonly learnNextButton: HTMLButtonElement;
   private readonly quickSearchButton: HTMLButtonElement;
   private readonly detailToggleButton: HTMLButtonElement;
@@ -84,6 +88,7 @@ export class Hud {
   private settingsDragOffsetX = 0;
   private settingsDragOffsetY = 0;
   private settingsOpen = false;
+  private hudMinimized = false;
 
   constructor(packs: Pack[], actions: HudActions) {
     this.packs = packs;
@@ -92,6 +97,29 @@ export class Hud {
 
     this.root.innerHTML = `
       <div class="hud-pill" data-role="hud-pill">
+        <div class="hud-primary-controls" data-role="primary-controls">
+          <label>
+            Region
+            <select aria-label="Region" data-role="region"></select>
+          </label>
+          <label>
+            Pack
+            <select aria-label="Pack" data-role="pack"></select>
+          </label>
+          <label>
+            Map
+            <select aria-label="Map Detail" data-role="map-detail">
+              <option value="quiz_clean">Quiz Clean</option>
+              <option value="reference_full">Reference Full</option>
+              <option value="physical_basic">Physical Basic</option>
+              <option value="physical_relief">Physical Relief</option>
+              <option value="dark_quiz">Dark Quiz</option>
+              <option value="monochrome">Monochrome</option>
+              <option value="satellite">Satellite</option>
+              <option value="night_lights">Night Lights</option>
+            </select>
+          </label>
+        </div>
         <label class="hud-mode-label">
           <select aria-label="Mode" data-role="mode">
             <option value="learn">Learn</option>
@@ -105,12 +133,12 @@ export class Hud {
           <button type="button" data-role="learn-known" class="hud-learn-btn hud-learn-btn--known" aria-label="Known">✅</button>
           <button type="button" data-role="learn-practice" class="hud-learn-btn hud-learn-btn--practice" aria-label="Needs practice">🟡</button>
           <button type="button" data-role="learn-repeat" class="hud-learn-btn hud-learn-btn--repeat" aria-label="Repeat now">🔁</button>
+          <button type="button" data-role="learn-prev" class="hud-learn-btn hud-learn-btn--prev" aria-label="Previous">⬅️</button>
           <button type="button" data-role="learn-next" class="hud-learn-btn hud-learn-btn--next" aria-label="Next">➡️</button>
           <button type="button" data-role="quick-search" class="hud-learn-btn hud-learn-btn--search" aria-label="Search">🔎</button>
           <button type="button" data-role="detail-toggle">Show Detail</button>
-          <button type="button" data-role="settings-toggle" class="hud-settings-toggle" aria-label="Open settings">
-            ⚙ Settings
-          </button>
+          <button type="button" data-role="settings-toggle" class="hud-settings-toggle" aria-label="Open settings">⚙</button>
+          <button type="button" data-role="hud-minimize" class="hud-settings-toggle" aria-label="Minimize HUD">🗕</button>
         </div>
       </div>
       <aside data-role="settings-panel" class="hud-settings-panel" hidden>
@@ -119,33 +147,12 @@ export class Hud {
           <button type="button" data-role="settings-close" aria-label="Close settings">Hide</button>
         </div>
         <label>
-          Region
-          <select aria-label="Region" data-role="region"></select>
-        </label>
-        <label>
-          Pack
-          <select aria-label="Pack" data-role="pack"></select>
-        </label>
-        <label>
           Search Entity
           <div class="hud-search-row">
             <input type="text" data-role="entity-search" list="entity-search-list" placeholder="Type a name..." />
             <button type="button" data-role="entity-search-go">Go</button>
           </div>
           <datalist id="entity-search-list" data-role="entity-search-list"></datalist>
-        </label>
-        <label>
-          Map Detail
-          <select aria-label="Map Detail" data-role="map-detail">
-            <option value="quiz_clean">Quiz Clean</option>
-            <option value="reference_full">Reference Full</option>
-            <option value="physical_basic">Physical Basic</option>
-            <option value="physical_relief">Physical Relief</option>
-            <option value="dark_quiz">Dark Quiz</option>
-            <option value="monochrome">Monochrome</option>
-            <option value="satellite">Satellite</option>
-            <option value="night_lights">Night Lights</option>
-          </select>
         </label>
         <label>
           Target Marker Shape
@@ -196,6 +203,7 @@ export class Hud {
     `;
 
     this.hudPillEl = this.query<HTMLElement>("[data-role='hud-pill']");
+    this.hudMinimizeButton = this.query<HTMLButtonElement>("[data-role='hud-minimize']");
     this.modeSelect = this.query<HTMLSelectElement>("[data-role='mode']");
     this.regionSelect = this.query<HTMLSelectElement>("[data-role='region']");
     this.packSelect = this.query<HTMLSelectElement>("[data-role='pack']");
@@ -222,6 +230,7 @@ export class Hud {
     this.learnKnownButton = this.query<HTMLButtonElement>("[data-role='learn-known']");
     this.learnPracticeButton = this.query<HTMLButtonElement>("[data-role='learn-practice']");
     this.learnRepeatButton = this.query<HTMLButtonElement>("[data-role='learn-repeat']");
+    this.learnPrevButton = this.query<HTMLButtonElement>("[data-role='learn-prev']");
     this.learnNextButton = this.query<HTMLButtonElement>("[data-role='learn-next']");
     this.quickSearchButton = this.query<HTMLButtonElement>("[data-role='quick-search']");
     this.detailToggleButton = this.query<HTMLButtonElement>("[data-role='detail-toggle']");
@@ -295,8 +304,15 @@ export class Hud {
       this.setDifficultyFilter(["easy", "medium", "hard"]);
       actions.onDifficultyFilterChange(["easy", "medium", "hard"]);
     });
-    this.settingsToggleButton.addEventListener("click", () => this.setSettingsPanelOpen(true));
+    this.settingsToggleButton.addEventListener("click", () => {
+      if (this.hudMinimized) {
+        this.setHudMinimized(false);
+        return;
+      }
+      this.setSettingsPanelOpen(true);
+    });
     this.settingsCloseButton.addEventListener("click", () => this.setSettingsPanelOpen(false));
+    this.hudMinimizeButton.addEventListener("click", () => this.setHudMinimized(true));
     this.entitySearchButton.addEventListener("click", () => {
       actions.onEntitySearch(this.entitySearchInput.value.trim());
     });
@@ -322,6 +338,10 @@ export class Hud {
       this.ackLearnButton(this.learnRepeatButton);
       actions.onRepeatFromHud();
     });
+    this.learnPrevButton.addEventListener("click", () => {
+      this.ackLearnButton(this.learnPrevButton);
+      actions.onPrev();
+    });
     this.learnNextButton.addEventListener("click", () => {
       this.ackLearnButton(this.learnNextButton);
       actions.onNext();
@@ -335,6 +355,7 @@ export class Hud {
     this.query<HTMLButtonElement>("[data-role='reset-progress']").addEventListener("click", actions.onResetProgress);
 
     this.setSettingsPanelOpen(localStorage.getItem(SETTINGS_OPEN_KEY) === "1");
+    this.setHudMinimized(localStorage.getItem(HUD_MINIMIZED_KEY) === "1");
 
     this.hudPillEl.addEventListener("pointerdown", (event) => {
       const target = event.target as HTMLElement | null;
@@ -459,6 +480,7 @@ export class Hud {
     this.learnKnownButton.style.display = inQuiz ? "none" : "inline-block";
     this.learnPracticeButton.style.display = inQuiz ? "none" : "inline-block";
     this.learnRepeatButton.style.display = inQuiz ? "none" : "inline-block";
+    this.learnPrevButton.style.display = inQuiz ? "none" : "inline-block";
     this.learnNextButton.style.display = inQuiz ? "none" : "inline-block";
     this.quickSearchButton.style.display = inQuiz ? "none" : "inline-block";
     this.detailToggleButton.style.display = "none";
@@ -594,10 +616,22 @@ export class Hud {
   }
 
   private setSettingsPanelOpen(open: boolean): void {
+    if (this.hudMinimized && open) {
+      this.setHudMinimized(false);
+    }
     this.settingsOpen = open;
     this.settingsPanel.hidden = !open;
     this.settingsToggleButton.style.display = open ? "none" : "inline-block";
     localStorage.setItem(SETTINGS_OPEN_KEY, open ? "1" : "0");
+  }
+
+  private setHudMinimized(minimized: boolean): void {
+    this.hudMinimized = minimized;
+    this.root.classList.toggle("hud--minimized", minimized);
+    if (minimized) {
+      this.setSettingsPanelOpen(false);
+    }
+    localStorage.setItem(HUD_MINIMIZED_KEY, minimized ? "1" : "0");
   }
 
   private isInteractiveTarget(target: HTMLElement): boolean {

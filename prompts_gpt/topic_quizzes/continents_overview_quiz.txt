@@ -1,0 +1,176 @@
+{
+  "title": "Continents Overview Geo Bee Quiz",
+  "description": "Core continent-level geography facts and map awareness.",
+  "questions": [
+    {
+      "id": "cont-q01",
+      "type": "multiple-choice",
+      "prompt": "Which is the largest continent by area?",
+      "options": [
+        "Asia",
+        "Africa",
+        "North America",
+        "Europe"
+      ],
+      "correctAnswer": "Asia",
+      "hint": "Think Russia to Indonesia span.",
+      "explanation": "Asia is the largest continent by land area."
+    },
+    {
+      "id": "cont-q02",
+      "type": "multiple-choice",
+      "prompt": "Which continent has the most countries?",
+      "options": [
+        "Africa",
+        "Europe",
+        "Asia",
+        "South America"
+      ],
+      "correctAnswer": "Africa",
+      "hint": "It has 54 recognized countries.",
+      "explanation": "Africa has the most countries of any continent."
+    },
+    {
+      "id": "cont-q03",
+      "type": "multiple-choice",
+      "prompt": "Which continent is mostly in the Southern Hemisphere and also the smallest by land area?",
+      "options": [
+        "Australia/Oceania",
+        "Europe",
+        "Africa",
+        "Asia"
+      ],
+      "correctAnswer": "Australia/Oceania",
+      "hint": "It includes Australia and Pacific islands.",
+      "explanation": "Australia/Oceania is the smallest inhabited continent region by area."
+    },
+    {
+      "id": "cont-q04",
+      "type": "multiple-choice",
+      "prompt": "The Sahara Desert is located on which continent?",
+      "options": [
+        "Africa",
+        "Asia",
+        "South America",
+        "Australia"
+      ],
+      "correctAnswer": "Africa",
+      "hint": "North Africa is the key.",
+      "explanation": "The Sahara stretches across much of North Africa."
+    },
+    {
+      "id": "cont-q05",
+      "type": "true-false",
+      "prompt": "Antarctica is the coldest continent on Earth.",
+      "correctAnswer": true,
+      "hint": "Think ice sheets.",
+      "explanation": "Antarctica is the coldest continent, covered by massive ice."
+    },
+    {
+      "id": "cont-q06",
+      "type": "true-false",
+      "prompt": "Europe is larger than Asia by area.",
+      "correctAnswer": false,
+      "hint": "Asia includes many very large countries.",
+      "explanation": "Asia is much larger than Europe."
+    },
+    {
+      "id": "cont-q07",
+      "type": "true-false",
+      "prompt": "South America is connected to North America by the Isthmus of Panama.",
+      "correctAnswer": true,
+      "hint": "A narrow land bridge.",
+      "explanation": "The Isthmus of Panama links North and South America."
+    },
+    {
+      "id": "cont-q08",
+      "type": "short-answer",
+      "prompt": "Name the continent that contains Egypt, Nigeria, and Kenya.",
+      "correctAnswer": "Africa",
+      "hint": "All three are African countries.",
+      "explanation": "Egypt, Nigeria, and Kenya are in Africa."
+    },
+    {
+      "id": "cont-q09",
+      "type": "short-answer",
+      "prompt": "Which continent contains Brazil?",
+      "correctAnswer": "South America",
+      "hint": "Brazil is the largest country there.",
+      "explanation": "Brazil is in South America."
+    },
+    {
+      "id": "cont-q10",
+      "type": "short-answer",
+      "prompt": "Which continent is home to India and China?",
+      "correctAnswer": "Asia",
+      "hint": "Both are in the same continent.",
+      "explanation": "India and China are in Asia."
+    },
+    {
+      "id": "cont-q11",
+      "type": "multiple-choice",
+      "prompt": "Which continent contains the Amazon Rainforest basin?",
+      "options": [
+        "South America",
+        "Africa",
+        "Asia",
+        "Europe"
+      ],
+      "correctAnswer": "South America",
+      "hint": "Think Brazil and nearby countries.",
+      "explanation": "Most of the Amazon Basin is in South America."
+    },
+    {
+      "id": "cont-q12",
+      "type": "multiple-choice",
+      "prompt": "Which continent is home to the Alps?",
+      "options": [
+        "Europe",
+        "Asia",
+        "North America",
+        "Africa"
+      ],
+      "correctAnswer": "Europe",
+      "hint": "France, Switzerland, Italy, Austria region.",
+      "explanation": "The Alps are a major mountain range in Europe."
+    },
+    {
+      "id": "cont-q13",
+      "type": "multiple-choice",
+      "prompt": "The Great Barrier Reef is associated with which continent region?",
+      "options": [
+        "Australia/Oceania",
+        "South America",
+        "Europe",
+        "Africa"
+      ],
+      "correctAnswer": "Australia/Oceania",
+      "hint": "Off Queensland's coast.",
+      "explanation": "The Great Barrier Reef is in Australia, in the Oceania region."
+    },
+    {
+      "id": "cont-q14",
+      "type": "true-false",
+      "prompt": "North America includes both Arctic and tropical climate zones.",
+      "correctAnswer": true,
+      "hint": "From northern Canada to parts of Mexico/Central America.",
+      "explanation": "North America spans a very wide latitude range."
+    },
+    {
+      "id": "cont-q15",
+      "type": "short-answer",
+      "prompt": "Which continent contains the countries Norway, Spain, and Greece?",
+      "correctAnswer": "Europe",
+      "hint": "All are in the same continent.",
+      "explanation": "Norway, Spain, and Greece are all in Europe."
+    },
+    {
+      "id": "cont-q16",
+      "type": "short-answer",
+      "prompt": "Which continent contains both Canada and Mexico?",
+      "correctAnswer": "North America",
+      "hint": "They share the same continent with the U.S.",
+      "explanation": "Canada and Mexico are in North America."
+    }
+  ]
+}

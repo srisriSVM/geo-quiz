@@ -1,0 +1,88 @@
+{
+  "title": "Topic Quiz: Borders, Landlocked States & Political Geography",
+  "description": "Border logic, enclaves, microstates, and transcontinental cases.",
+  "questions": [
+    {
+      "id": "tbl-q01",
+      "type": "multiple-choice",
+      "prompt": "Which country is landlocked?",
+      "options": [
+        "Chile",
+        "Vietnam",
+        "Bolivia",
+        "Italy"
+      ],
+      "correctAnswer": "Bolivia",
+      "hint": "South America.",
+      "explanation": "Bolivia is landlocked."
+    },
+    {
+      "id": "tbl-q02",
+      "type": "multiple-choice",
+      "prompt": "Which microstate is enclaved within Italy?",
+      "options": [
+        "Andorra",
+        "San Marino",
+        "Monaco",
+        "Malta"
+      ],
+      "correctAnswer": "San Marino",
+      "hint": "Apennine peninsula microstate.",
+      "explanation": "San Marino is enclaved within Italy."
+    },
+    {
+      "id": "tbl-q03",
+      "type": "multiple-choice",
+      "prompt": "Lesotho is entirely surrounded by which country?",
+      "options": [
+        "Botswana",
+        "Namibia",
+        "South Africa",
+        "Mozambique"
+      ],
+      "correctAnswer": "South Africa",
+      "hint": "Southern Africa enclave.",
+      "explanation": "Lesotho is entirely surrounded by South Africa."
+    },
+    {
+      "id": "tbl-q04",
+      "type": "true-false",
+      "prompt": "Kazakhstan is often treated as a transcontinental country (Europe-Asia context).",
+      "correctAnswer": true,
+      "hint": "Boundary definitions vary.",
+      "explanation": "Kazakhstan is commonly discussed as transcontinental."
+    },
+    {
+      "id": "tbl-q05",
+      "type": "true-false",
+      "prompt": "Canada and the U.S. share one of the world's longest international land borders.",
+      "correctAnswer": true,
+      "hint": "North America border pair.",
+      "explanation": "Their border is among the longest international borders."
+    },
+    {
+      "id": "tbl-q06",
+      "type": "short-answer",
+      "prompt": "Name one landlocked country in central Asia.",
+      "correctAnswer": "Uzbekistan",
+      "hint": "Kazakhstan, Kyrgyzstan, Tajikistan are also valid in real life.",
+      "explanation": "Uzbekistan is landlocked."
+    },
+    {
+      "id": "tbl-q07",
+      "type": "short-answer",
+      "prompt": "Which strait separates Alaska and Russia?",
+      "correctAnswer": "Bering Strait",
+      "hint": "Asia-North America maritime boundary.",
+      "explanation": "The Bering Strait separates Alaska and Russia."
+    },
+    {
+      "id": "tbl-q08",
+      "type": "short-answer",
+      "prompt": "Name the capital of Belgium.",
+      "correctAnswer": "Brussels",
+      "hint": "EU institutions hub.",
+      "explanation": "Brussels is Belgium's capital."
+    }
+  ]
+}

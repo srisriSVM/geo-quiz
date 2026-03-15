@@ -1,0 +1,342 @@
+{
+  "title": "Continent Quiz: Antarctica (Multiple Choice)",
+  "description": "Antarctica-focused Geo Bee prep with tap-friendly multiple-choice questions.",
+  "questions": [
+    {
+      "id": "ant-q01",
+      "type": "multiple-choice",
+      "prompt": "Which is the coldest continent on Earth?",
+      "options": [
+        "Europe",
+        "Antarctica",
+        "Asia",
+        "North America"
+      ],
+      "correctAnswer": "Antarctica",
+      "hint": "Ice continent clue.",
+      "explanation": "Antarctica is Earth's coldest continent."
+    },
+    {
+      "id": "ant-q02",
+      "type": "multiple-choice",
+      "prompt": "Most of Antarctica is covered by:",
+      "options": [
+        "Dense forest",
+        "Ice sheet",
+        "Grassland",
+        "Desert dunes"
+      ],
+      "correctAnswer": "Ice sheet",
+      "hint": "Cryosphere clue.",
+      "explanation": "Most of Antarctica is covered by thick ice."
+    },
+    {
+      "id": "ant-q03",
+      "type": "multiple-choice",
+      "prompt": "Which current circles Antarctica?",
+      "options": [
+        "Gulf Stream",
+        "Kuroshio",
+        "Antarctic Circumpolar Current",
+        "Canary Current"
+      ],
+      "correctAnswer": "Antarctic Circumpolar Current",
+      "hint": "Southern Ocean flow.",
+      "explanation": "This current circles Antarctica in the Southern Ocean."
+    },
+    {
+      "id": "ant-q04",
+      "type": "multiple-choice",
+      "prompt": "Which mountain system divides East and West Antarctica?",
+      "options": [
+        "Andes",
+        "Transantarctic Mountains",
+        "Alps",
+        "Rockies"
+      ],
+      "correctAnswer": "Transantarctic Mountains",
+      "hint": "Relief divider clue.",
+      "explanation": "The Transantarctic Mountains divide major sectors of Antarctica."
+    },
+    {
+      "id": "ant-q05",
+      "type": "multiple-choice",
+      "prompt": "Which is a major Antarctic ice shelf?",
+      "options": [
+        "Ross Ice Shelf",
+        "Larsen Range",
+        "Nile Shelf",
+        "Tiber Shelf"
+      ],
+      "correctAnswer": "Ross Ice Shelf",
+      "hint": "Floating shelf clue.",
+      "explanation": "Ross Ice Shelf is one of the major Antarctic ice shelves."
+    },
+    {
+      "id": "ant-q06",
+      "type": "multiple-choice",
+      "prompt": "Antarctica has:",
+      "options": [
+        "Many permanent large cities",
+        "No permanent native resident population",
+        "One capital city",
+        "Only one research station"
+      ],
+      "correctAnswer": "No permanent native resident population",
+      "hint": "Human geography exception.",
+      "explanation": "Antarctica has no permanent native resident population."
+    },
+    {
+      "id": "ant-q07",
+      "type": "multiple-choice",
+      "prompt": "The Antarctic Treaty System emphasizes:",
+      "options": [
+        "Military expansion",
+        "Peaceful scientific cooperation",
+        "Commercial city growth",
+        "Permanent private settlement"
+      ],
+      "correctAnswer": "Peaceful scientific cooperation",
+      "hint": "Governance clue.",
+      "explanation": "The treaty framework focuses on peaceful use and science."
+    },
+    {
+      "id": "ant-q08",
+      "type": "multiple-choice",
+      "prompt": "Krill are important in Antarctica because they are:",
+      "options": [
+        "Mountain plants",
+        "Base of marine food web",
+        "Freshwater fish in lakes",
+        "Desert reptiles"
+      ],
+      "correctAnswer": "Base of marine food web",
+      "hint": "Ecosystem clue.",
+      "explanation": "Krill are key to Antarctic marine ecosystems."
+    },
+    {
+      "id": "ant-q09",
+      "type": "multiple-choice",
+      "prompt": "The Antarctic Peninsula projects toward:",
+      "options": [
+        "South America",
+        "Africa",
+        "Australia",
+        "Europe"
+      ],
+      "correctAnswer": "South America",
+      "hint": "Map shape clue.",
+      "explanation": "The Antarctic Peninsula extends toward South America."
+    },
+    {
+      "id": "ant-q10",
+      "type": "multiple-choice",
+      "prompt": "Which ocean encircles Antarctica?",
+      "options": [
+        "Southern Ocean",
+        "Atlantic Ocean only",
+        "Pacific Ocean only",
+        "Indian Ocean only"
+      ],
+      "correctAnswer": "Southern Ocean",
+      "hint": "Polar ocean region.",
+      "explanation": "Antarctica is encircled by the Southern Ocean."
+    },
+    {
+      "id": "ant-q11",
+      "type": "multiple-choice",
+      "prompt": "Main human activity in Antarctica is:",
+      "options": [
+        "Mass farming",
+        "Scientific research",
+        "Heavy urban manufacturing",
+        "Tourist permanent settlement"
+      ],
+      "correctAnswer": "Scientific research",
+      "hint": "Station-based activity clue.",
+      "explanation": "Scientific research is the primary human activity there."
+    },
+    {
+      "id": "ant-q12",
+      "type": "multiple-choice",
+      "prompt": "Antarctica is best described climatically as:",
+      "options": [
+        "Hot and humid",
+        "Cold polar",
+        "Temperate maritime",
+        "Tropical monsoon"
+      ],
+      "correctAnswer": "Cold polar",
+      "hint": "Climate zone clue.",
+      "explanation": "Antarctica has an extreme polar climate."
+    },
+    {
+      "id": "ant-q13",
+      "type": "multiple-choice",
+      "prompt": "Which continent has the highest average elevation?",
+      "options": [
+        "Europe",
+        "Asia",
+        "Antarctica",
+        "Africa"
+      ],
+      "correctAnswer": "Antarctica",
+      "hint": "Ice sheet elevation effect.",
+      "explanation": "Antarctica has the highest average elevation of all continents."
+    },
+    {
+      "id": "ant-q14",
+      "type": "multiple-choice",
+      "prompt": "What is the main form of long-term human presence in Antarctica?",
+      "options": [
+        "Permanent megacities",
+        "Research stations",
+        "Large farming towns",
+        "Mining capitals"
+      ],
+      "correctAnswer": "Research stations",
+      "hint": "Science-focused presence.",
+      "explanation": "Human presence is mainly through research stations."
+    },
+    {
+      "id": "ant-q15",
+      "type": "multiple-choice",
+      "prompt": "Which Antarctic region extends toward South America?",
+      "options": [
+        "Ross Sea shelf",
+        "Antarctic Peninsula",
+        "East Antarctic Plateau",
+        "Weddell Abyss plain"
+      ],
+      "correctAnswer": "Antarctic Peninsula",
+      "hint": "Map shape clue.",
+      "explanation": "The Antarctic Peninsula points toward South America."
+    },
+    {
+      "id": "ant-q16",
+      "type": "multiple-choice",
+      "prompt": "Which sea is commonly associated with major sea-ice studies east of the Antarctic Peninsula?",
+      "options": [
+        "Weddell Sea",
+        "Arabian Sea",
+        "Baltic Sea",
+        "Coral Sea"
+      ],
+      "correctAnswer": "Weddell Sea",
+      "hint": "Polar ocean clue.",
+      "explanation": "The Weddell Sea is a major Antarctic sea region."
+    },
+    {
+      "id": "ant-q17",
+      "type": "multiple-choice",
+      "prompt": "Antarctica is surrounded by which ocean?",
+      "options": [
+        "Atlantic only",
+        "Southern Ocean",
+        "Pacific only",
+        "Indian only"
+      ],
+      "correctAnswer": "Southern Ocean",
+      "hint": "Polar ring ocean.",
+      "explanation": "Antarctica is encircled by the Southern Ocean."
+    },
+    {
+      "id": "ant-q18",
+      "type": "multiple-choice",
+      "prompt": "Which treaty framework governs peaceful scientific use of Antarctica?",
+      "options": [
+        "NATO Charter",
+        "Antarctic Treaty System",
+        "Arctic Council Treaty",
+        "UNESCO Marine Code"
+      ],
+      "correctAnswer": "Antarctic Treaty System",
+      "hint": "Governance clue.",
+      "explanation": "The Antarctic Treaty System governs peaceful scientific use."
+    },
+    {
+      "id": "ant-q19",
+      "type": "multiple-choice",
+      "prompt": "Which of these is a major Antarctic ice shelf?",
+      "options": [
+        "Ross Ice Shelf",
+        "Nile Shelf",
+        "Tiber Shelf",
+        "Andes Shelf"
+      ],
+      "correctAnswer": "Ross Ice Shelf",
+      "hint": "Cryosphere landmark.",
+      "explanation": "Ross is one of Antarctica's largest ice shelves."
+    },
+    {
+      "id": "ant-q20",
+      "type": "multiple-choice",
+      "prompt": "What type of climate dominates Antarctica?",
+      "options": [
+        "Equatorial humid",
+        "Mediterranean",
+        "Polar",
+        "Monsoon tropical"
+      ],
+      "correctAnswer": "Polar",
+      "hint": "Extreme cold and dryness.",
+      "explanation": "Antarctica has a polar climate."
+    },
+    {
+      "id": "ant-q21",
+      "type": "multiple-choice",
+      "prompt": "Which group relies heavily on krill in Antarctic ecosystems?",
+      "options": [
+        "Penguins and whales",
+        "Camels and zebras",
+        "Tropical fish only",
+        "Desert reptiles"
+      ],
+      "correctAnswer": "Penguins and whales",
+      "hint": "Food web clue.",
+      "explanation": "Krill are key prey for many Antarctic species including penguins and whales."
+    },
+    {
+      "id": "ant-q22",
+      "type": "multiple-choice",
+      "prompt": "Which mountain system divides East and West Antarctica?",
+      "options": [
+        "Rockies",
+        "Transantarctic Mountains",
+        "Alps",
+        "Atlas"
+      ],
+      "correctAnswer": "Transantarctic Mountains",
+      "hint": "Relief divider.",
+      "explanation": "The Transantarctic Mountains divide major Antarctic sectors."
+    },
+    {
+      "id": "ant-q23",
+      "type": "multiple-choice",
+      "prompt": "What is true about permanent national borders in Antarctica under current treaty practice?",
+      "options": [
+        "They function like regular sovereign borders",
+        "They are central to city governance",
+        "Regular sovereign border enforcement is not the core model",
+        "They are fixed by UN electoral regions"
+      ],
+      "correctAnswer": "Regular sovereign border enforcement is not the core model",
+      "hint": "Treaty governance clue.",
+      "explanation": "Antarctica is governed primarily through international treaty cooperation, not regular sovereign border models."
+    },
+    {
+      "id": "ant-q24",
+      "type": "multiple-choice",
+      "prompt": "Which latitude line marks the geographic South Pole region?",
+      "options": [
+        "90°N",
+        "66.5°N",
+        "90°S",
+        "23.5°S"
+      ],
+      "correctAnswer": "90°S",
+      "hint": "Pole coordinate clue.",
+      "explanation": "The geographic South Pole is at 90°S."
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "title": "Continent Quiz: Asia (Multiple Choice)",
+  "description": "Asia-focused Geo Bee prep with tap-friendly multiple-choice questions.",
+  "questions": [
+    {
+      "id": "asi-q01",
+      "type": "multiple-choice",
+      "prompt": "Which is the largest continent by area?",
+      "options": [
+        "Asia",
+        "Africa",
+        "North America",
+        "Europe"
+      ],
+      "correctAnswer": "Asia",
+      "hint": "Global superlative.",
+      "explanation": "Asia is the largest continent by area."
+    },
+    {
+      "id": "asi-q02",
+      "type": "multiple-choice",
+      "prompt": "Mount Everest is in which mountain range?",
+      "options": [
+        "Alps",
+        "Andes",
+        "Himalaya",
+        "Atlas"
+      ],
+      "correctAnswer": "Himalaya",
+      "hint": "Highest peak clue.",
+      "explanation": "Everest is part of the Himalaya."
+    },
+    {
+      "id": "asi-q03",
+      "type": "multiple-choice",
+      "prompt": "The Strait of Hormuz is most important for transport of:",
+      "options": [
+        "Coal",
+        "Oil and gas",
+        "Timber",
+        "Wheat"
+      ],
+      "correctAnswer": "Oil and gas",
+      "hint": "West Asia chokepoint.",
+      "explanation": "Hormuz is a major global oil and gas chokepoint."
+    },
+    {
+      "id": "asi-q04",
+      "type": "multiple-choice",
+      "prompt": "The Mekong River flows through which region?",
+      "options": [
+        "Mainland Southeast Asia",
+        "Scandinavia",
+        "North Africa",
+        "Patagonia"
+      ],
+      "correctAnswer": "Mainland Southeast Asia",
+      "hint": "Cross-border river clue.",
+      "explanation": "The Mekong is a major river of mainland Southeast Asia."
+    },
+    {
+      "id": "asi-q05",
+      "type": "multiple-choice",
+      "prompt": "Which country contains the city of Tokyo?",
+      "options": [
+        "China",
+        "South Korea",
+        "Japan",
+        "Thailand"
+      ],
+      "correctAnswer": "Japan",
+      "hint": "Capital-city pair.",
+      "explanation": "Tokyo is Japan's capital."
+    },
+    {
+      "id": "asi-q06",
+      "type": "multiple-choice",
+      "prompt": "The Tibetan Plateau is often called:",
+      "options": [
+        "Land of Midnight Sun",
+        "Roof of the World",
+        "Island of Fire",
+        "Great Steppe Basin"
+      ],
+      "correctAnswer": "Roof of the World",
+      "hint": "High plateau memory.",
+      "explanation": "The Tibetan Plateau is known as the Roof of the World."
+    },
+    {
+      "id": "asi-q07",
+      "type": "multiple-choice",
+      "prompt": "The Gobi Desert is mainly in:",
+      "options": [
+        "Mongolia and China",
+        "India and Pakistan",
+        "Iran and Iraq",
+        "Thailand and Laos"
+      ],
+      "correctAnswer": "Mongolia and China",
+      "hint": "Interior Asia dryland.",
+      "explanation": "The Gobi spans Mongolia and northern China."
+    },
+    {
+      "id": "asi-q08",
+      "type": "multiple-choice",
+      "prompt": "Which strait links Indian Ocean traffic to Pacific routes in Southeast Asia?",
+      "options": [
+        "Dover Strait",
+        "Strait of Malacca",
+        "Bering Strait",
+        "Strait of Gibraltar"
+      ],
+      "correctAnswer": "Strait of Malacca",
+      "hint": "Major shipping chokepoint.",
+      "explanation": "The Strait of Malacca is a key Indo-Pacific route."
+    },
+    {
+      "id": "asi-q09",
+      "type": "multiple-choice",
+      "prompt": "Which famous monument is in Agra, India?",
+      "options": [
+        "Angkor Wat",
+        "Taj Mahal",
+        "Acropolis",
+        "Petra"
+      ],
+      "correctAnswer": "Taj Mahal",
+      "hint": "UNESCO-style landmark clue.",
+      "explanation": "The Taj Mahal is in Agra, India."
+    },
+    {
+      "id": "asi-q10",
+      "type": "multiple-choice",
+      "prompt": "Which country is a major archipelago between Indian and Pacific oceans?",
+      "options": [
+        "Nepal",
+        "Indonesia",
+        "Mongolia",
+        "Afghanistan"
+      ],
+      "correctAnswer": "Indonesia",
+      "hint": "Island geography clue.",
+      "explanation": "Indonesia is a major archipelagic country."
+    },
+    {
+      "id": "asi-q11",
+      "type": "multiple-choice",
+      "prompt": "The Yangtze River is in:",
+      "options": [
+        "China",
+        "India",
+        "Japan",
+        "Kazakhstan"
+      ],
+      "correctAnswer": "China",
+      "hint": "Major East Asia river.",
+      "explanation": "The Yangtze is China's major river corridor."
+    },
+    {
+      "id": "asi-q12",
+      "type": "multiple-choice",
+      "prompt": "Which sea is one of the busiest shipping regions in Asia?",
+      "options": [
+        "Aral Sea",
+        "South China Sea",
+        "Dead Sea",
+        "Caspian Sea"
+      ],
+      "correctAnswer": "South China Sea",
+      "hint": "Trade corridor.",
+      "explanation": "The South China Sea is a major global shipping region."
+    },
+    {
+      "id": "asi-q13",
+      "type": "multiple-choice",
+      "prompt": "Which country contains most of the Arabian Peninsula?",
+      "options": [
+        "Iran",
+        "Iraq",
+        "Saudi Arabia",
+        "Jordan"
+      ],
+      "correctAnswer": "Saudi Arabia",
+      "hint": "West Asia peninsula clue.",
+      "explanation": "Saudi Arabia occupies most of the Arabian Peninsula."
+    },
+    {
+      "id": "asi-q14",
+      "type": "multiple-choice",
+      "prompt": "The city of Bangkok is in which country?",
+      "options": [
+        "Vietnam",
+        "Thailand",
+        "Malaysia",
+        "Indonesia"
+      ],
+      "correctAnswer": "Thailand",
+      "hint": "Southeast Asia capital clue.",
+      "explanation": "Bangkok is the capital of Thailand."
+    },
+    {
+      "id": "asi-q15",
+      "type": "multiple-choice",
+      "prompt": "Which river is strongly associated with Pakistan's agriculture?",
+      "options": [
+        "Indus",
+        "Yangtze",
+        "Volga",
+        "Amur"
+      ],
+      "correctAnswer": "Indus",
+      "hint": "South Asia river system.",
+      "explanation": "The Indus is central to Pakistan's agriculture and settlement."
+    },
+    {
+      "id": "asi-q16",
+      "type": "multiple-choice",
+      "prompt": "Which country contains the city of Istanbul (transcontinental city)?",
+      "options": [
+        "Greece",
+        "Turkey",
+        "Bulgaria",
+        "Romania"
+      ],
+      "correctAnswer": "Turkey",
+      "hint": "Bosporus strait city.",
+      "explanation": "Istanbul is in Turkey."
+    },
+    {
+      "id": "asi-q17",
+      "type": "multiple-choice",
+      "prompt": "Which country is known for the Gobi and vast steppe regions?",
+      "options": [
+        "Mongolia",
+        "Nepal",
+        "Sri Lanka",
+        "Jordan"
+      ],
+      "correctAnswer": "Mongolia",
+      "hint": "Interior Asia clue.",
+      "explanation": "Mongolia is strongly associated with steppe and Gobi landscapes."
+    },
+    {
+      "id": "asi-q18",
+      "type": "multiple-choice",
+      "prompt": "Which body of water is the largest enclosed inland water body on Earth?",
+      "options": [
+        "Aral Sea",
+        "Caspian Sea",
+        "Dead Sea",
+        "Black Sea"
+      ],
+      "correctAnswer": "Caspian Sea",
+      "hint": "Inland superlative.",
+      "explanation": "The Caspian is the largest enclosed inland water body."
+    },
+    {
+      "id": "asi-q19",
+      "type": "multiple-choice",
+      "prompt": "Which country has Seoul as its capital?",
+      "options": [
+        "Japan",
+        "South Korea",
+        "North Korea",
+        "China"
+      ],
+      "correctAnswer": "South Korea",
+      "hint": "East Asia city-capital pair.",
+      "explanation": "Seoul is the capital of South Korea."
+    },
+    {
+      "id": "asi-q20",
+      "type": "multiple-choice",
+      "prompt": "The city of Dubai is in which country?",
+      "options": [
+        "Qatar",
+        "Bahrain",
+        "UAE",
+        "Oman"
+      ],
+      "correctAnswer": "UAE",
+      "hint": "Gulf city clue.",
+      "explanation": "Dubai is in the United Arab Emirates."
+    },
+    {
+      "id": "asi-q21",
+      "type": "multiple-choice",
+      "prompt": "Which island country includes the city of Manila?",
+      "options": [
+        "Indonesia",
+        "Philippines",
+        "Japan",
+        "Sri Lanka"
+      ],
+      "correctAnswer": "Philippines",
+      "hint": "Capital-city recall.",
+      "explanation": "Manila is the capital of the Philippines."
+    },
+    {
+      "id": "asi-q22",
+      "type": "multiple-choice",
+      "prompt": "Which plateau has major influence on Asian river headwaters?",
+      "options": [
+        "Iranian Plateau",
+        "Tibetan Plateau",
+        "Deccan Plateau",
+        "Anatolian Plateau"
+      ],
+      "correctAnswer": "Tibetan Plateau",
+      "hint": "Water tower clue.",
+      "explanation": "The Tibetan Plateau influences major Asian headwaters."
+    },
+    {
+      "id": "asi-q23",
+      "type": "multiple-choice",
+      "prompt": "The city of Kathmandu is in:",
+      "options": [
+        "Bhutan",
+        "Nepal",
+        "India",
+        "Pakistan"
+      ],
+      "correctAnswer": "Nepal",
+      "hint": "Himalayan capital clue.",
+      "explanation": "Kathmandu is Nepal's capital."
+    },
+    {
+      "id": "asi-q24",
+      "type": "multiple-choice",
+      "prompt": "Which region is a key maritime route between Europe and East Asia via Suez and Indian Ocean?",
+      "options": [
+        "Arctic Ocean corridor",
+        "Indian Ocean sea lanes",
+        "Baltic inland network",
+        "Great Lakes route"
+      ],
+      "correctAnswer": "Indian Ocean sea lanes",
+      "hint": "Global shipping geography.",
+      "explanation": "Indian Ocean routes are key for Europe-Asia maritime trade."
+    }
+  ]
+}

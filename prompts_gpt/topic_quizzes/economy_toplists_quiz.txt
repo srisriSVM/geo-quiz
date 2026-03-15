@@ -1,0 +1,176 @@
+{
+  "title": "Economy & Top Lists Geo Bee Quiz",
+  "description": "Population, GDP, area, and major producer style questions.",
+  "questions": [
+    {
+      "id": "eco-q01",
+      "type": "multiple-choice",
+      "prompt": "Which country has the largest population in the world (recently)?",
+      "options": [
+        "India",
+        "United States",
+        "Indonesia",
+        "Russia"
+      ],
+      "correctAnswer": "India",
+      "hint": "It recently moved to #1 by population.",
+      "explanation": "India is currently recognized as the most populous country."
+    },
+    {
+      "id": "eco-q02",
+      "type": "multiple-choice",
+      "prompt": "Which country has the largest economy by nominal GDP?",
+      "options": [
+        "China",
+        "Germany",
+        "United States",
+        "Japan"
+      ],
+      "correctAnswer": "United States",
+      "hint": "Nominal GDP ranking.",
+      "explanation": "The U.S. has the largest nominal GDP."
+    },
+    {
+      "id": "eco-q03",
+      "type": "multiple-choice",
+      "prompt": "Which African country is known as the most populous?",
+      "options": [
+        "Kenya",
+        "Nigeria",
+        "Algeria",
+        "Morocco"
+      ],
+      "correctAnswer": "Nigeria",
+      "hint": "Population giant of Africa.",
+      "explanation": "Nigeria has Africa's largest population."
+    },
+    {
+      "id": "eco-q04",
+      "type": "multiple-choice",
+      "prompt": "Which country is known for major oil production in the Persian Gulf?",
+      "options": [
+        "Qatar",
+        "Saudi Arabia",
+        "Jordan",
+        "Lebanon"
+      ],
+      "correctAnswer": "Saudi Arabia",
+      "hint": "Think global oil supply.",
+      "explanation": "Saudi Arabia is one of the world's major oil producers."
+    },
+    {
+      "id": "eco-q05",
+      "type": "true-false",
+      "prompt": "Brazil is one of the world's major coffee producers.",
+      "correctAnswer": true,
+      "hint": "South America export giant.",
+      "explanation": "Brazil is a leading global coffee producer."
+    },
+    {
+      "id": "eco-q06",
+      "type": "true-false",
+      "prompt": "Japan has a larger land area than Russia.",
+      "correctAnswer": false,
+      "hint": "Russia is the largest by area.",
+      "explanation": "Russia is far larger in land area than Japan."
+    },
+    {
+      "id": "eco-q07",
+      "type": "true-false",
+      "prompt": "China is among the world's top manufacturing economies.",
+      "correctAnswer": true,
+      "hint": "Factory powerhouse.",
+      "explanation": "China has a very large manufacturing sector."
+    },
+    {
+      "id": "eco-q08",
+      "type": "short-answer",
+      "prompt": "Name the largest country by land area.",
+      "correctAnswer": "Russia",
+      "hint": "Spans Europe and Asia.",
+      "explanation": "Russia is the largest country by area."
+    },
+    {
+      "id": "eco-q09",
+      "type": "short-answer",
+      "prompt": "Which continent has the largest population overall?",
+      "correctAnswer": "Asia",
+      "hint": "India + China are both there.",
+      "explanation": "Asia has the largest continental population."
+    },
+    {
+      "id": "eco-q10",
+      "type": "short-answer",
+      "prompt": "Name one major cocoa-producing country in West Africa.",
+      "correctAnswer": "Ghana",
+      "hint": "Another valid real-world answer is Ivory Coast.",
+      "explanation": "Ghana is a major cocoa producer in West Africa."
+    },
+    {
+      "id": "eco-q11",
+      "type": "multiple-choice",
+      "prompt": "Which country is the largest by land area?",
+      "options": [
+        "Canada",
+        "China",
+        "Russia",
+        "United States"
+      ],
+      "correctAnswer": "Russia",
+      "hint": "Spans Europe and Asia.",
+      "explanation": "Russia is the largest country by land area."
+    },
+    {
+      "id": "eco-q12",
+      "type": "multiple-choice",
+      "prompt": "Which country is widely recognized as one of the top exporters of automobiles?",
+      "options": [
+        "Germany",
+        "Peru",
+        "Nepal",
+        "Madagascar"
+      ],
+      "correctAnswer": "Germany",
+      "hint": "Major European manufacturing economy.",
+      "explanation": "Germany is one of the world's leading automobile exporters."
+    },
+    {
+      "id": "eco-q13",
+      "type": "multiple-choice",
+      "prompt": "Which country is a major global producer of iron ore and has large exports to Asia?",
+      "options": [
+        "Australia",
+        "Belgium",
+        "Laos",
+        "Haiti"
+      ],
+      "correctAnswer": "Australia",
+      "hint": "Oceania mining giant.",
+      "explanation": "Australia is a major global iron ore producer and exporter."
+    },
+    {
+      "id": "eco-q14",
+      "type": "true-false",
+      "prompt": "Japan is among the world's largest economies by nominal GDP.",
+      "correctAnswer": true,
+      "hint": "G7 member with advanced industry.",
+      "explanation": "Japan is consistently ranked among the world's largest economies."
+    },
+    {
+      "id": "eco-q15",
+      "type": "short-answer",
+      "prompt": "Name one country in Southeast Asia known as a major electronics manufacturing hub.",
+      "correctAnswer": "Vietnam",
+      "hint": "Malaysia is another valid real-world answer.",
+      "explanation": "Vietnam is widely known for large electronics manufacturing activity."
+    },
+    {
+      "id": "eco-q16",
+      "type": "short-answer",
+      "prompt": "Which country is widely recognized as a top coffee producer in South America?",
+      "correctAnswer": "Brazil",
+      "hint": "Largest country on the continent.",
+      "explanation": "Brazil is one of the world's leading coffee producers."
+    }
+  ]
+}

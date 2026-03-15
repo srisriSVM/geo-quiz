@@ -1,0 +1,342 @@
+{
+  "title": "Continent Quiz: North America (Multiple Choice)",
+  "description": "North America-focused Geo Bee prep with tap-friendly multiple-choice questions.",
+  "questions": [
+    {
+      "id": "nam-q01",
+      "type": "multiple-choice",
+      "prompt": "Which country is the largest in North America by area?",
+      "options": [
+        "United States",
+        "Canada",
+        "Mexico",
+        "Greenland"
+      ],
+      "correctAnswer": "Canada",
+      "hint": "Area superlative in continent context.",
+      "explanation": "Canada is the largest country in North America by area."
+    },
+    {
+      "id": "nam-q02",
+      "type": "multiple-choice",
+      "prompt": "The Great Lakes are shared mainly by:",
+      "options": [
+        "U.S. and Mexico",
+        "U.S. and Canada",
+        "Canada and Greenland",
+        "Mexico and Guatemala"
+      ],
+      "correctAnswer": "U.S. and Canada",
+      "hint": "Freshwater system clue.",
+      "explanation": "The Great Lakes system is shared by the U.S. and Canada."
+    },
+    {
+      "id": "nam-q03",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Canada?",
+      "options": [
+        "Toronto",
+        "Vancouver",
+        "Ottawa",
+        "Montreal"
+      ],
+      "correctAnswer": "Ottawa",
+      "hint": "Not largest city.",
+      "explanation": "Ottawa is Canada's capital."
+    },
+    {
+      "id": "nam-q04",
+      "type": "multiple-choice",
+      "prompt": "Which major mountain chain runs along western North America?",
+      "options": [
+        "Andes",
+        "Alps",
+        "Rockies",
+        "Urals"
+      ],
+      "correctAnswer": "Rockies",
+      "hint": "Western cordillera clue.",
+      "explanation": "The Rockies are a major western North American range."
+    },
+    {
+      "id": "nam-q05",
+      "type": "multiple-choice",
+      "prompt": "The Mississippi River drains into:",
+      "options": [
+        "Arctic Ocean",
+        "Gulf of Mexico",
+        "Pacific Ocean",
+        "Hudson Bay"
+      ],
+      "correctAnswer": "Gulf of Mexico",
+      "hint": "Major basin outlet.",
+      "explanation": "The Mississippi flows into the Gulf of Mexico."
+    },
+    {
+      "id": "nam-q06",
+      "type": "multiple-choice",
+      "prompt": "Which canal links Atlantic and Pacific shipping in Central America?",
+      "options": [
+        "Suez Canal",
+        "Panama Canal",
+        "Kiel Canal",
+        "Welland Canal"
+      ],
+      "correctAnswer": "Panama Canal",
+      "hint": "Human-made shortcut.",
+      "explanation": "The Panama Canal links Atlantic and Pacific routes."
+    },
+    {
+      "id": "nam-q07",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Mexico?",
+      "options": [
+        "Guadalajara",
+        "Monterrey",
+        "Mexico City",
+        "Cancun"
+      ],
+      "correctAnswer": "Mexico City",
+      "hint": "National capital clue.",
+      "explanation": "Mexico City is the capital of Mexico."
+    },
+    {
+      "id": "nam-q08",
+      "type": "multiple-choice",
+      "prompt": "Which desert region is associated with parts of the U.S. Southwest?",
+      "options": [
+        "Gobi",
+        "Sahara",
+        "Sonoran",
+        "Kalahari"
+      ],
+      "correctAnswer": "Sonoran",
+      "hint": "Arid North America.",
+      "explanation": "The Sonoran Desert is in North America."
+    },
+    {
+      "id": "nam-q09",
+      "type": "multiple-choice",
+      "prompt": "The Bering Strait separates:",
+      "options": [
+        "Canada and Greenland",
+        "Alaska and Russia",
+        "Mexico and Cuba",
+        "Florida and Bahamas"
+      ],
+      "correctAnswer": "Alaska and Russia",
+      "hint": "Asia-North America gateway.",
+      "explanation": "The Bering Strait separates Alaska from Russia."
+    },
+    {
+      "id": "nam-q10",
+      "type": "multiple-choice",
+      "prompt": "Which U.S. landmark is a major canyon carved by the Colorado River?",
+      "options": [
+        "Yosemite",
+        "Grand Canyon",
+        "Yellowstone",
+        "Everglades"
+      ],
+      "correctAnswer": "Grand Canyon",
+      "hint": "Arizona clue.",
+      "explanation": "The Grand Canyon is a major Colorado River landform."
+    },
+    {
+      "id": "nam-q11",
+      "type": "multiple-choice",
+      "prompt": "Which country borders the U.S. to the south?",
+      "options": [
+        "Canada",
+        "Mexico",
+        "Cuba",
+        "Panama"
+      ],
+      "correctAnswer": "Mexico",
+      "hint": "Border logic.",
+      "explanation": "Mexico borders the U.S. to the south."
+    },
+    {
+      "id": "nam-q12",
+      "type": "multiple-choice",
+      "prompt": "What is the largest island in the world, geographically linked with North America in many school maps?",
+      "options": [
+        "Iceland",
+        "Greenland",
+        "Borneo",
+        "Madagascar"
+      ],
+      "correctAnswer": "Greenland",
+      "hint": "Big island superlative.",
+      "explanation": "Greenland is the world's largest island."
+    },
+    {
+      "id": "nam-q13",
+      "type": "multiple-choice",
+      "prompt": "Which city is the capital of the United States?",
+      "options": [
+        "New York City",
+        "Los Angeles",
+        "Washington, D.C.",
+        "Chicago"
+      ],
+      "correctAnswer": "Washington, D.C.",
+      "hint": "Federal capital clue.",
+      "explanation": "Washington, D.C. is the U.S. capital."
+    },
+    {
+      "id": "nam-q14",
+      "type": "multiple-choice",
+      "prompt": "Which Great Lake is entirely within the United States?",
+      "options": [
+        "Lake Superior",
+        "Lake Erie",
+        "Lake Michigan",
+        "Lake Ontario"
+      ],
+      "correctAnswer": "Lake Michigan",
+      "hint": "Great Lakes detail.",
+      "explanation": "Lake Michigan is the only Great Lake entirely in the U.S."
+    },
+    {
+      "id": "nam-q15",
+      "type": "multiple-choice",
+      "prompt": "Which mountain range is mainly in eastern United States?",
+      "options": [
+        "Andes",
+        "Appalachians",
+        "Alps",
+        "Atlas"
+      ],
+      "correctAnswer": "Appalachians",
+      "hint": "East U.S. range.",
+      "explanation": "The Appalachian Mountains run through eastern North America."
+    },
+    {
+      "id": "nam-q16",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Cuba?",
+      "options": [
+        "Santiago de Cuba",
+        "Havana",
+        "Kingston",
+        "Santo Domingo"
+      ],
+      "correctAnswer": "Havana",
+      "hint": "Caribbean capital clue.",
+      "explanation": "Havana is the capital of Cuba."
+    },
+    {
+      "id": "nam-q17",
+      "type": "multiple-choice",
+      "prompt": "Which country has the Yucatan Peninsula?",
+      "options": [
+        "United States",
+        "Mexico",
+        "Guatemala",
+        "Canada"
+      ],
+      "correctAnswer": "Mexico",
+      "hint": "Peninsula geography clue.",
+      "explanation": "The Yucatan Peninsula is mainly in southeastern Mexico."
+    },
+    {
+      "id": "nam-q18",
+      "type": "multiple-choice",
+      "prompt": "The St. Lawrence River connects the Great Lakes to which ocean?",
+      "options": [
+        "Pacific",
+        "Arctic",
+        "Atlantic",
+        "Indian"
+      ],
+      "correctAnswer": "Atlantic",
+      "hint": "Shipping route clue.",
+      "explanation": "The St. Lawrence connects the Great Lakes to the Atlantic Ocean."
+    },
+    {
+      "id": "nam-q19",
+      "type": "multiple-choice",
+      "prompt": "Which river forms part of the U.S.-Mexico border?",
+      "options": [
+        "Colorado",
+        "Rio Grande",
+        "Columbia",
+        "Yukon"
+      ],
+      "correctAnswer": "Rio Grande",
+      "hint": "Border river clue.",
+      "explanation": "The Rio Grande forms part of the U.S.-Mexico border."
+    },
+    {
+      "id": "nam-q20",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Jamaica?",
+      "options": [
+        "Kingston",
+        "Montego Bay",
+        "Nassau",
+        "Port-au-Prince"
+      ],
+      "correctAnswer": "Kingston",
+      "hint": "Caribbean capitals.",
+      "explanation": "Kingston is Jamaica's capital."
+    },
+    {
+      "id": "nam-q21",
+      "type": "multiple-choice",
+      "prompt": "Which current influences the eastern coast climate of North America and western Europe?",
+      "options": [
+        "Canary Current",
+        "Gulf Stream",
+        "Humboldt Current",
+        "Benguela Current"
+      ],
+      "correctAnswer": "Gulf Stream",
+      "hint": "North Atlantic warm current.",
+      "explanation": "The Gulf Stream is a major warm Atlantic current."
+    },
+    {
+      "id": "nam-q22",
+      "type": "multiple-choice",
+      "prompt": "Which U.S. state is separated from the mainland and lies in the Pacific?",
+      "options": [
+        "Florida",
+        "Hawaii",
+        "Alaska",
+        "Maine"
+      ],
+      "correctAnswer": "Hawaii",
+      "hint": "Island state clue.",
+      "explanation": "Hawaii is a U.S. state in the central Pacific."
+    },
+    {
+      "id": "nam-q23",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Guatemala?",
+      "options": [
+        "Antigua",
+        "Guatemala City",
+        "San Salvador",
+        "Tegucigalpa"
+      ],
+      "correctAnswer": "Guatemala City",
+      "hint": "Central America capitals.",
+      "explanation": "Guatemala City is the capital of Guatemala."
+    },
+    {
+      "id": "nam-q24",
+      "type": "multiple-choice",
+      "prompt": "Which bay in northeastern Canada is central to Canadian Shield geography?",
+      "options": [
+        "Bay of Bengal",
+        "Hudson Bay",
+        "Bay of Biscay",
+        "Baffin Bay only"
+      ],
+      "correctAnswer": "Hudson Bay",
+      "hint": "Shield core clue.",
+      "explanation": "Hudson Bay is central to Canadian Shield geography."
+    }
+  ]
+}

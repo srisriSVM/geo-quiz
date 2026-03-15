@@ -1,0 +1,342 @@
+{
+  "title": "Continent Quiz: Oceania (Multiple Choice)",
+  "description": "Oceania-focused Geo Bee prep with tap-friendly multiple-choice questions.",
+  "questions": [
+    {
+      "id": "oce-q01",
+      "type": "multiple-choice",
+      "prompt": "Which country is the largest by area in Oceania?",
+      "options": [
+        "New Zealand",
+        "Fiji",
+        "Australia",
+        "Papua New Guinea"
+      ],
+      "correctAnswer": "Australia",
+      "hint": "Regional anchor country.",
+      "explanation": "Australia is the largest country in Oceania by area."
+    },
+    {
+      "id": "oce-q02",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Australia?",
+      "options": [
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Brisbane"
+      ],
+      "correctAnswer": "Canberra",
+      "hint": "Not the largest city.",
+      "explanation": "Canberra is the capital of Australia."
+    },
+    {
+      "id": "oce-q03",
+      "type": "multiple-choice",
+      "prompt": "The Great Barrier Reef lies off which Australian state coast?",
+      "options": [
+        "Queensland",
+        "Victoria",
+        "Tasmania",
+        "Western Australia"
+      ],
+      "correctAnswer": "Queensland",
+      "hint": "Northeast coast clue.",
+      "explanation": "The Great Barrier Reef is off Queensland."
+    },
+    {
+      "id": "oce-q04",
+      "type": "multiple-choice",
+      "prompt": "Which country has Wellington as capital?",
+      "options": [
+        "Australia",
+        "New Zealand",
+        "Samoa",
+        "Tonga"
+      ],
+      "correctAnswer": "New Zealand",
+      "hint": "Capital-city pair.",
+      "explanation": "Wellington is the capital of New Zealand."
+    },
+    {
+      "id": "oce-q05",
+      "type": "multiple-choice",
+      "prompt": "Uluru is located in:",
+      "options": [
+        "Australia",
+        "Fiji",
+        "Papua New Guinea",
+        "Vanuatu"
+      ],
+      "correctAnswer": "Australia",
+      "hint": "Interior landmark clue.",
+      "explanation": "Uluru is in Australia."
+    },
+    {
+      "id": "oce-q06",
+      "type": "multiple-choice",
+      "prompt": "Which term describes the subregion including Fiji and Papua New Guinea?",
+      "options": [
+        "Micronesia",
+        "Polynesia",
+        "Melanesia",
+        "Iberia"
+      ],
+      "correctAnswer": "Melanesia",
+      "hint": "Pacific subregion grouping.",
+      "explanation": "Fiji and Papua New Guinea are in Melanesia."
+    },
+    {
+      "id": "oce-q07",
+      "type": "multiple-choice",
+      "prompt": "Which major hazard affects many Pacific islands?",
+      "options": [
+        "Blizzards",
+        "Tropical cyclones",
+        "Avalanches only",
+        "Dust storms only"
+      ],
+      "correctAnswer": "Tropical cyclones",
+      "hint": "Island climate risk clue.",
+      "explanation": "Tropical cyclones are a major hazard in parts of Oceania."
+    },
+    {
+      "id": "oce-q08",
+      "type": "multiple-choice",
+      "prompt": "Lake Taupo is in:",
+      "options": [
+        "Australia",
+        "New Zealand",
+        "Papua New Guinea",
+        "Samoa"
+      ],
+      "correctAnswer": "New Zealand",
+      "hint": "Volcanic lake clue.",
+      "explanation": "Lake Taupo is in New Zealand."
+    },
+    {
+      "id": "oce-q09",
+      "type": "multiple-choice",
+      "prompt": "Which broad ocean surrounds much of Oceania?",
+      "options": [
+        "Atlantic",
+        "Indian",
+        "Pacific",
+        "Arctic"
+      ],
+      "correctAnswer": "Pacific",
+      "hint": "Region definition clue.",
+      "explanation": "Oceania is largely a Pacific region."
+    },
+    {
+      "id": "oce-q10",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Papua New Guinea?",
+      "options": [
+        "Suva",
+        "Port Moresby",
+        "Apia",
+        "Nuku'alofa"
+      ],
+      "correctAnswer": "Port Moresby",
+      "hint": "Country-capital recall.",
+      "explanation": "Port Moresby is Papua New Guinea's capital."
+    },
+    {
+      "id": "oce-q11",
+      "type": "multiple-choice",
+      "prompt": "The Great Dividing Range is in:",
+      "options": [
+        "Australia",
+        "New Zealand",
+        "Chile",
+        "Japan"
+      ],
+      "correctAnswer": "Australia",
+      "hint": "Eastern Australia mountain system.",
+      "explanation": "The Great Dividing Range is in Australia."
+    },
+    {
+      "id": "oce-q12",
+      "type": "multiple-choice",
+      "prompt": "Which UNESCO marine landmark is in Oceania?",
+      "options": [
+        "Great Barrier Reef",
+        "Dead Sea",
+        "Lake Baikal",
+        "Sahara"
+      ],
+      "correctAnswer": "Great Barrier Reef",
+      "hint": "Marine superlative clue.",
+      "explanation": "The Great Barrier Reef is a UNESCO marine landmark in Oceania."
+    },
+    {
+      "id": "oce-q13",
+      "type": "multiple-choice",
+      "prompt": "Which city is the capital of Fiji?",
+      "options": [
+        "Nadi",
+        "Lautoka",
+        "Suva",
+        "Apia"
+      ],
+      "correctAnswer": "Suva",
+      "hint": "Pacific capital recall.",
+      "explanation": "Suva is the capital of Fiji."
+    },
+    {
+      "id": "oce-q14",
+      "type": "multiple-choice",
+      "prompt": "Which subregion includes many tiny island states north of Melanesia?",
+      "options": [
+        "Polynesia",
+        "Micronesia",
+        "Scandinavia",
+        "Maghreb"
+      ],
+      "correctAnswer": "Micronesia",
+      "hint": "Pacific regional grouping.",
+      "explanation": "Micronesia includes many small island states and territories."
+    },
+    {
+      "id": "oce-q15",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Samoa?",
+      "options": [
+        "Suva",
+        "Apia",
+        "Tarawa",
+        "Honiara"
+      ],
+      "correctAnswer": "Apia",
+      "hint": "Polynesia capital clue.",
+      "explanation": "Apia is the capital of Samoa."
+    },
+    {
+      "id": "oce-q16",
+      "type": "multiple-choice",
+      "prompt": "The Outback is most associated with which country?",
+      "options": [
+        "New Zealand",
+        "Australia",
+        "Papua New Guinea",
+        "Vanuatu"
+      ],
+      "correctAnswer": "Australia",
+      "hint": "Dry interior clue.",
+      "explanation": "The Outback refers to interior Australia."
+    },
+    {
+      "id": "oce-q17",
+      "type": "multiple-choice",
+      "prompt": "Which oceanic hazard often threatens low-lying Pacific islands?",
+      "options": [
+        "Avalanches",
+        "Tropical cyclones",
+        "Sandstorms only",
+        "Blizzards only"
+      ],
+      "correctAnswer": "Tropical cyclones",
+      "hint": "Island risk question.",
+      "explanation": "Tropical cyclones are major hazards for many Pacific islands."
+    },
+    {
+      "id": "oce-q18",
+      "type": "multiple-choice",
+      "prompt": "Which country has Port Moresby as capital?",
+      "options": [
+        "Fiji",
+        "Papua New Guinea",
+        "Solomon Islands",
+        "Vanuatu"
+      ],
+      "correctAnswer": "Papua New Guinea",
+      "hint": "Melanesia capital clue.",
+      "explanation": "Port Moresby is Papua New Guinea's capital."
+    },
+    {
+      "id": "oce-q19",
+      "type": "multiple-choice",
+      "prompt": "Which city is the capital of New Zealand?",
+      "options": [
+        "Auckland",
+        "Christchurch",
+        "Wellington",
+        "Dunedin"
+      ],
+      "correctAnswer": "Wellington",
+      "hint": "Capital-not-largest city clue.",
+      "explanation": "Wellington is New Zealand's capital."
+    },
+    {
+      "id": "oce-q20",
+      "type": "multiple-choice",
+      "prompt": "Lake Eyre (Kati Thanda) is in:",
+      "options": [
+        "Australia",
+        "New Zealand",
+        "Fiji",
+        "Samoa"
+      ],
+      "correctAnswer": "Australia",
+      "hint": "Intermittent inland lake clue.",
+      "explanation": "Lake Eyre is in Australia."
+    },
+    {
+      "id": "oce-q21",
+      "type": "multiple-choice",
+      "prompt": "Which island nation lies northeast of Australia and includes many highland regions?",
+      "options": [
+        "Tuvalu",
+        "Papua New Guinea",
+        "Kiribati",
+        "Nauru"
+      ],
+      "correctAnswer": "Papua New Guinea",
+      "hint": "Melanesia geography.",
+      "explanation": "Papua New Guinea lies just north of Australia."
+    },
+    {
+      "id": "oce-q22",
+      "type": "multiple-choice",
+      "prompt": "Which major mountain chain runs along eastern Australia?",
+      "options": [
+        "Andes",
+        "Alps",
+        "Great Dividing Range",
+        "Atlas"
+      ],
+      "correctAnswer": "Great Dividing Range",
+      "hint": "Australian relief clue.",
+      "explanation": "The Great Dividing Range runs along eastern Australia."
+    },
+    {
+      "id": "oce-q23",
+      "type": "multiple-choice",
+      "prompt": "The city of Hobart is in which Australian island state?",
+      "options": [
+        "Tasmania",
+        "Queensland",
+        "Victoria",
+        "New South Wales"
+      ],
+      "correctAnswer": "Tasmania",
+      "hint": "Island state clue.",
+      "explanation": "Hobart is the capital of Tasmania."
+    },
+    {
+      "id": "oce-q24",
+      "type": "multiple-choice",
+      "prompt": "Which country has Canberra as capital?",
+      "options": [
+        "New Zealand",
+        "Australia",
+        "Fiji",
+        "Papua New Guinea"
+      ],
+      "correctAnswer": "Australia",
+      "hint": "National capital recall.",
+      "explanation": "Canberra is Australia's capital."
+    }
+  ]
+}

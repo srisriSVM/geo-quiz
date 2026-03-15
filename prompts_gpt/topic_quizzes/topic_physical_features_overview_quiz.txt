@@ -1,0 +1,88 @@
+{
+  "title": "Topic Quiz: Physical Features Overview",
+  "description": "Mountains, rivers, deserts, and plateaus in one mixed set.",
+  "questions": [
+    {
+      "id": "tpf-q01",
+      "type": "multiple-choice",
+      "prompt": "Which mountain range includes Mount Everest?",
+      "options": [
+        "Andes",
+        "Alps",
+        "Himalaya",
+        "Atlas"
+      ],
+      "correctAnswer": "Himalaya",
+      "hint": "South Asia high range.",
+      "explanation": "Everest is in the Himalaya range."
+    },
+    {
+      "id": "tpf-q02",
+      "type": "multiple-choice",
+      "prompt": "Which river is strongly associated with Egypt?",
+      "options": [
+        "Nile",
+        "Danube",
+        "Mekong",
+        "Amazon"
+      ],
+      "correctAnswer": "Nile",
+      "hint": "Ancient river civilization.",
+      "explanation": "The Nile is Egypt's core river."
+    },
+    {
+      "id": "tpf-q03",
+      "type": "multiple-choice",
+      "prompt": "Which desert is the largest hot desert?",
+      "options": [
+        "Gobi",
+        "Sahara",
+        "Kalahari",
+        "Atacama"
+      ],
+      "correctAnswer": "Sahara",
+      "hint": "North Africa.",
+      "explanation": "The Sahara is the largest hot desert."
+    },
+    {
+      "id": "tpf-q04",
+      "type": "true-false",
+      "prompt": "The Tibetan Plateau is often called the Roof of the World.",
+      "correctAnswer": true,
+      "hint": "High Asian plateau.",
+      "explanation": "That title is commonly used for the Tibetan Plateau."
+    },
+    {
+      "id": "tpf-q05",
+      "type": "true-false",
+      "prompt": "Lake Baikal is in South America.",
+      "correctAnswer": false,
+      "hint": "Siberia clue.",
+      "explanation": "Lake Baikal is in Russia (Asia)."
+    },
+    {
+      "id": "tpf-q06",
+      "type": "short-answer",
+      "prompt": "Name the major mountain chain along western South America.",
+      "correctAnswer": "Andes",
+      "hint": "Chile-Peru side.",
+      "explanation": "The Andes run along the western edge of South America."
+    },
+    {
+      "id": "tpf-q07",
+      "type": "short-answer",
+      "prompt": "Which strait lies between Spain and Morocco?",
+      "correctAnswer": "Strait of Gibraltar",
+      "hint": "Atlantic-Mediterranean link.",
+      "explanation": "The Strait of Gibraltar separates Spain and Morocco."
+    },
+    {
+      "id": "tpf-q08",
+      "type": "short-answer",
+      "prompt": "Name one major river in mainland Southeast Asia.",
+      "correctAnswer": "Mekong",
+      "hint": "Crosses multiple countries.",
+      "explanation": "The Mekong is a major mainland Southeast Asian river."
+    }
+  ]
+}

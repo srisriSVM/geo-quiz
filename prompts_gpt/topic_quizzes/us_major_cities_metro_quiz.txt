@@ -1,0 +1,286 @@
+{
+  "title": "U.S. Major Cities & Metro Regions Quiz",
+  "description": "Large city locations, metro patterns, and corridor geography.",
+  "questions": [
+    {
+      "id": "uscity-q01",
+      "type": "multiple-choice",
+      "prompt": "Which U.S. city is commonly the most populous?",
+      "options": [
+        "Los Angeles",
+        "Chicago",
+        "New York City",
+        "Houston"
+      ],
+      "correctAnswer": "New York City",
+      "hint": "Northeast mega-city.",
+      "explanation": "New York City is commonly listed as the most populous U.S. city."
+    },
+    {
+      "id": "uscity-q02",
+      "type": "multiple-choice",
+      "prompt": "Los Angeles is in which state?",
+      "options": [
+        "Nevada",
+        "California",
+        "Arizona",
+        "Oregon"
+      ],
+      "correctAnswer": "California",
+      "hint": "Southern California metro.",
+      "explanation": "Los Angeles is in California."
+    },
+    {
+      "id": "uscity-q03",
+      "type": "multiple-choice",
+      "prompt": "Chicago is on which Great Lake?",
+      "options": [
+        "Lake Superior",
+        "Lake Michigan",
+        "Lake Erie",
+        "Lake Ontario"
+      ],
+      "correctAnswer": "Lake Michigan",
+      "hint": "Midwest city-lake pair.",
+      "explanation": "Chicago is on Lake Michigan."
+    },
+    {
+      "id": "uscity-q04",
+      "type": "multiple-choice",
+      "prompt": "Houston is in which state?",
+      "options": [
+        "Texas",
+        "Louisiana",
+        "Oklahoma",
+        "New Mexico"
+      ],
+      "correctAnswer": "Texas",
+      "hint": "Gulf Coast metro.",
+      "explanation": "Houston is in Texas."
+    },
+    {
+      "id": "uscity-q05",
+      "type": "multiple-choice",
+      "prompt": "Philadelphia is in which state?",
+      "options": [
+        "Pennsylvania",
+        "New Jersey",
+        "Delaware",
+        "Maryland"
+      ],
+      "correctAnswer": "Pennsylvania",
+      "hint": "Northeast corridor city.",
+      "explanation": "Philadelphia is in Pennsylvania."
+    },
+    {
+      "id": "uscity-q06",
+      "type": "multiple-choice",
+      "prompt": "Which city is known as the U.S. federal capital?",
+      "options": [
+        "New York City",
+        "Washington, D.C.",
+        "Boston",
+        "Atlanta"
+      ],
+      "correctAnswer": "Washington, D.C.",
+      "hint": "Federal district.",
+      "explanation": "Washington, D.C. is the U.S. capital."
+    },
+    {
+      "id": "uscity-q07",
+      "type": "multiple-choice",
+      "prompt": "Miami is in which state?",
+      "options": [
+        "Florida",
+        "Georgia",
+        "Alabama",
+        "South Carolina"
+      ],
+      "correctAnswer": "Florida",
+      "hint": "Southeast coastal metro.",
+      "explanation": "Miami is in Florida."
+    },
+    {
+      "id": "uscity-q08",
+      "type": "multiple-choice",
+      "prompt": "Seattle is in which state?",
+      "options": [
+        "Oregon",
+        "Washington",
+        "Idaho",
+        "Montana"
+      ],
+      "correctAnswer": "Washington",
+      "hint": "Pacific Northwest.",
+      "explanation": "Seattle is in Washington state."
+    },
+    {
+      "id": "uscity-q09",
+      "type": "multiple-choice",
+      "prompt": "Which metro is in Arizona?",
+      "options": [
+        "Phoenix",
+        "Portland",
+        "Nashville",
+        "Cleveland"
+      ],
+      "correctAnswer": "Phoenix",
+      "hint": "Desert metro clue.",
+      "explanation": "Phoenix is a major metro in Arizona."
+    },
+    {
+      "id": "uscity-q10",
+      "type": "multiple-choice",
+      "prompt": "San Francisco Bay Area is in which state?",
+      "options": [
+        "California",
+        "Nevada",
+        "Utah",
+        "Colorado"
+      ],
+      "correctAnswer": "California",
+      "hint": "Northern California region.",
+      "explanation": "The Bay Area is in California."
+    },
+    {
+      "id": "uscity-q11",
+      "type": "multiple-choice",
+      "prompt": "Dallas-Fort Worth is in which state?",
+      "options": [
+        "Kansas",
+        "Texas",
+        "Arkansas",
+        "Missouri"
+      ],
+      "correctAnswer": "Texas",
+      "hint": "Large inland metroplex.",
+      "explanation": "Dallas-Fort Worth is in Texas."
+    },
+    {
+      "id": "uscity-q12",
+      "type": "multiple-choice",
+      "prompt": "Atlanta is in which U.S. region?",
+      "options": [
+        "Northeast",
+        "South",
+        "Midwest",
+        "Pacific Northwest"
+      ],
+      "correctAnswer": "South",
+      "hint": "Southeast hub.",
+      "explanation": "Atlanta is a major southern metro."
+    },
+    {
+      "id": "uscity-q13",
+      "type": "multiple-choice",
+      "prompt": "Boston is in which state?",
+      "options": [
+        "Massachusetts",
+        "Connecticut",
+        "Rhode Island",
+        "New York"
+      ],
+      "correctAnswer": "Massachusetts",
+      "hint": "New England city.",
+      "explanation": "Boston is in Massachusetts."
+    },
+    {
+      "id": "uscity-q14",
+      "type": "multiple-choice",
+      "prompt": "Which pair is correct?",
+      "options": [
+        "Denver - Colorado",
+        "Denver - Utah",
+        "Denver - Arizona",
+        "Denver - Idaho"
+      ],
+      "correctAnswer": "Denver - Colorado",
+      "hint": "Rocky Mountain metro.",
+      "explanation": "Denver is in Colorado."
+    },
+    {
+      "id": "uscity-q15",
+      "type": "multiple-choice",
+      "prompt": "Minneapolis-St. Paul is in which state?",
+      "options": [
+        "Wisconsin",
+        "Minnesota",
+        "Iowa",
+        "North Dakota"
+      ],
+      "correctAnswer": "Minnesota",
+      "hint": "Twin Cities clue.",
+      "explanation": "Minneapolis-St. Paul is in Minnesota."
+    },
+    {
+      "id": "uscity-q16",
+      "type": "multiple-choice",
+      "prompt": "Nashville is the capital of which state?",
+      "options": [
+        "Kentucky",
+        "Tennessee",
+        "Arkansas",
+        "Mississippi"
+      ],
+      "correctAnswer": "Tennessee",
+      "hint": "Music City clue.",
+      "explanation": "Nashville is Tennessee's capital and major metro."
+    },
+    {
+      "id": "uscity-q17",
+      "type": "multiple-choice",
+      "prompt": "Portland (largest in Oregon) is on which side of U.S.?",
+      "options": [
+        "East Coast",
+        "West Coast",
+        "Great Plains",
+        "Gulf Coast"
+      ],
+      "correctAnswer": "West Coast",
+      "hint": "Pacific Northwest clue.",
+      "explanation": "Portland, Oregon is in the U.S. West region."
+    },
+    {
+      "id": "uscity-q18",
+      "type": "multiple-choice",
+      "prompt": "Which city is a major port near the Gulf of Mexico?",
+      "options": [
+        "Phoenix",
+        "Houston",
+        "Denver",
+        "Boise"
+      ],
+      "correctAnswer": "Houston",
+      "hint": "Texas gulf access.",
+      "explanation": "Houston is a major Gulf Coast port city."
+    },
+    {
+      "id": "uscity-q19",
+      "type": "multiple-choice",
+      "prompt": "San Diego is in which state?",
+      "options": [
+        "California",
+        "Nevada",
+        "Texas",
+        "Florida"
+      ],
+      "correctAnswer": "California",
+      "hint": "Near U.S.-Mexico border.",
+      "explanation": "San Diego is in California."
+    },
+    {
+      "id": "uscity-q20",
+      "type": "multiple-choice",
+      "prompt": "Detroit is in which state?",
+      "options": [
+        "Ohio",
+        "Michigan",
+        "Indiana",
+        "Illinois"
+      ],
+      "correctAnswer": "Michigan",
+      "hint": "Great Lakes auto city.",
+      "explanation": "Detroit is in Michigan."
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "title": "Country Focus: Capitals, Flags, Neighbors Quiz",
+  "description": "Country-level recall for capitals, neighbors, and basic civics geography.",
+  "questions": [
+    {
+      "id": "country-q01",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Canada?",
+      "options": [
+        "Toronto",
+        "Vancouver",
+        "Ottawa",
+        "Montreal"
+      ],
+      "correctAnswer": "Ottawa",
+      "hint": "It is in Ontario province.",
+      "explanation": "Ottawa is the capital of Canada."
+    },
+    {
+      "id": "country-q02",
+      "type": "multiple-choice",
+      "prompt": "Which country borders both France and Germany?",
+      "options": [
+        "Spain",
+        "Belgium",
+        "Portugal",
+        "Norway"
+      ],
+      "correctAnswer": "Belgium",
+      "hint": "Think western Europe crossroads.",
+      "explanation": "Belgium shares borders with both France and Germany."
+    },
+    {
+      "id": "country-q03",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Japan?",
+      "options": [
+        "Osaka",
+        "Kyoto",
+        "Tokyo",
+        "Sapporo"
+      ],
+      "correctAnswer": "Tokyo",
+      "hint": "Largest city too.",
+      "explanation": "Tokyo is the capital of Japan."
+    },
+    {
+      "id": "country-q04",
+      "type": "multiple-choice",
+      "prompt": "Which country is landlocked?",
+      "options": [
+        "Bolivia",
+        "Chile",
+        "Vietnam",
+        "Italy"
+      ],
+      "correctAnswer": "Bolivia",
+      "hint": "No coastline access.",
+      "explanation": "Bolivia is landlocked in South America."
+    },
+    {
+      "id": "country-q05",
+      "type": "true-false",
+      "prompt": "Brazil is the largest country in South America by area.",
+      "correctAnswer": true,
+      "hint": "Think Amazon scale.",
+      "explanation": "Brazil is the largest South American country by area."
+    },
+    {
+      "id": "country-q06",
+      "type": "true-false",
+      "prompt": "Canberra is the capital of Australia.",
+      "correctAnswer": true,
+      "hint": "Not Sydney or Melbourne.",
+      "explanation": "Canberra is Australia's capital."
+    },
+    {
+      "id": "country-q07",
+      "type": "true-false",
+      "prompt": "Iceland is a member of the African Union.",
+      "correctAnswer": false,
+      "hint": "Wrong region.",
+      "explanation": "Iceland is a European island nation, not in Africa."
+    },
+    {
+      "id": "country-q08",
+      "type": "short-answer",
+      "prompt": "Name the capital of Egypt.",
+      "correctAnswer": "Cairo",
+      "hint": "On the Nile.",
+      "explanation": "Cairo is Egypt's capital."
+    },
+    {
+      "id": "country-q09",
+      "type": "short-answer",
+      "prompt": "Which country has New Delhi as its capital?",
+      "correctAnswer": "India",
+      "hint": "South Asia giant.",
+      "explanation": "New Delhi is the capital of India."
+    },
+    {
+      "id": "country-q10",
+      "type": "short-answer",
+      "prompt": "Name one country that borders the United States.",
+      "correctAnswer": "Canada",
+      "hint": "North of the U.S. is one valid answer.",
+      "explanation": "Canada and Mexico border the U.S.; Canada is one correct answer."
+    },
+    {
+      "id": "country-q11",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Brazil?",
+      "options": [
+        "Rio de Janeiro",
+        "Sao Paulo",
+        "Brasilia",
+        "Salvador"
+      ],
+      "correctAnswer": "Brasilia",
+      "hint": "A planned inland capital.",
+      "explanation": "Brasilia is the capital of Brazil."
+    },
+    {
+      "id": "country-q12",
+      "type": "multiple-choice",
+      "prompt": "Which country has Jakarta as its capital?",
+      "options": [
+        "Malaysia",
+        "Indonesia",
+        "Philippines",
+        "Thailand"
+      ],
+      "correctAnswer": "Indonesia",
+      "hint": "The world's largest archipelago country.",
+      "explanation": "Jakarta is the capital of Indonesia."
+    },
+    {
+      "id": "country-q13",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Argentina?",
+      "options": [
+        "Lima",
+        "Santiago",
+        "Buenos Aires",
+        "Montevideo"
+      ],
+      "correctAnswer": "Buenos Aires",
+      "hint": "Major city on the Rio de la Plata.",
+      "explanation": "Buenos Aires is Argentina's capital."
+    },
+    {
+      "id": "country-q14",
+      "type": "true-false",
+      "prompt": "Berlin is the capital of Germany.",
+      "correctAnswer": true,
+      "hint": "Central Europe political center.",
+      "explanation": "Berlin is the capital city of Germany."
+    },
+    {
+      "id": "country-q15",
+      "type": "true-false",
+      "prompt": "Wellington is the capital of New Zealand.",
+      "correctAnswer": true,
+      "hint": "Not Auckland.",
+      "explanation": "Wellington is New Zealand's capital."
+    },
+    {
+      "id": "country-q16",
+      "type": "short-answer",
+      "prompt": "Name the capital of Mexico.",
+      "correctAnswer": "Mexico City",
+      "hint": "One of the world's largest metropolitan areas.",
+      "explanation": "Mexico City is the capital of Mexico."
+    }
+  ]
+}

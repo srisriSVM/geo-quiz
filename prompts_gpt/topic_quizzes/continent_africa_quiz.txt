@@ -1,0 +1,342 @@
+{
+  "title": "Continent Quiz: Africa (Multiple Choice)",
+  "description": "Africa-focused Geo Bee prep with tap-friendly multiple-choice questions.",
+  "questions": [
+    {
+      "id": "afr-q01",
+      "type": "multiple-choice",
+      "prompt": "Which is Africa's most populous country?",
+      "options": [
+        "Nigeria",
+        "Egypt",
+        "South Africa",
+        "Kenya"
+      ],
+      "correctAnswer": "Nigeria",
+      "hint": "West Africa population giant.",
+      "explanation": "Nigeria has Africa's largest population."
+    },
+    {
+      "id": "afr-q02",
+      "type": "multiple-choice",
+      "prompt": "The Sahara Desert is located mainly in:",
+      "options": [
+        "North Africa",
+        "South America",
+        "Central Asia",
+        "Australia"
+      ],
+      "correctAnswer": "North Africa",
+      "hint": "Largest hot desert region.",
+      "explanation": "The Sahara stretches across North Africa."
+    },
+    {
+      "id": "afr-q03",
+      "type": "multiple-choice",
+      "prompt": "Which river is most associated with Egypt?",
+      "options": [
+        "Congo",
+        "Nile",
+        "Niger",
+        "Zambezi"
+      ],
+      "correctAnswer": "Nile",
+      "hint": "Ancient river civilization clue.",
+      "explanation": "Egypt is centered around the Nile corridor."
+    },
+    {
+      "id": "afr-q04",
+      "type": "multiple-choice",
+      "prompt": "Lake Victoria is located in which broad region?",
+      "options": [
+        "East Africa",
+        "North Africa",
+        "Southern Europe",
+        "Arabian Peninsula"
+      ],
+      "correctAnswer": "East Africa",
+      "hint": "Kenya-Uganda-Tanzania area.",
+      "explanation": "Lake Victoria is in East Africa."
+    },
+    {
+      "id": "afr-q05",
+      "type": "multiple-choice",
+      "prompt": "Which strait separates Morocco from Spain?",
+      "options": [
+        "Strait of Malacca",
+        "Strait of Gibraltar",
+        "Bering Strait",
+        "Bosporus"
+      ],
+      "correctAnswer": "Strait of Gibraltar",
+      "hint": "Atlantic-Mediterranean gateway.",
+      "explanation": "The Strait of Gibraltar separates Morocco and Spain."
+    },
+    {
+      "id": "afr-q06",
+      "type": "multiple-choice",
+      "prompt": "The Serengeti National Park is in:",
+      "options": [
+        "Tanzania",
+        "Kenya",
+        "Uganda",
+        "Rwanda"
+      ],
+      "correctAnswer": "Tanzania",
+      "hint": "Masai Mara is in Kenya.",
+      "explanation": "Serengeti National Park is in Tanzania."
+    },
+    {
+      "id": "afr-q07",
+      "type": "multiple-choice",
+      "prompt": "Which feature is a major rift system in eastern Africa?",
+      "options": [
+        "Andes Rift",
+        "East African Rift",
+        "Alpine Rift",
+        "Saharan Rift"
+      ],
+      "correctAnswer": "East African Rift",
+      "hint": "Tectonic extension zone.",
+      "explanation": "The East African Rift is a major tectonic feature."
+    },
+    {
+      "id": "afr-q08",
+      "type": "multiple-choice",
+      "prompt": "Which city is the capital of Egypt?",
+      "options": [
+        "Alexandria",
+        "Cairo",
+        "Luxor",
+        "Aswan"
+      ],
+      "correctAnswer": "Cairo",
+      "hint": "Largest Egyptian city too.",
+      "explanation": "Cairo is the capital of Egypt."
+    },
+    {
+      "id": "afr-q09",
+      "type": "multiple-choice",
+      "prompt": "Kilimanjaro is located in:",
+      "options": [
+        "Ethiopia",
+        "Tanzania",
+        "South Africa",
+        "Algeria"
+      ],
+      "correctAnswer": "Tanzania",
+      "hint": "Africa's tallest peak clue.",
+      "explanation": "Mount Kilimanjaro is in Tanzania."
+    },
+    {
+      "id": "afr-q10",
+      "type": "multiple-choice",
+      "prompt": "The Okavango Delta is in:",
+      "options": [
+        "Botswana",
+        "Namibia",
+        "Zimbabwe",
+        "Zambia"
+      ],
+      "correctAnswer": "Botswana",
+      "hint": "Inland delta landmark.",
+      "explanation": "The Okavango Delta is in Botswana."
+    },
+    {
+      "id": "afr-q11",
+      "type": "multiple-choice",
+      "prompt": "Which country is fully enclaved by South Africa?",
+      "options": [
+        "Lesotho",
+        "Eswatini",
+        "Botswana",
+        "Namibia"
+      ],
+      "correctAnswer": "Lesotho",
+      "hint": "Enclave state question.",
+      "explanation": "Lesotho is surrounded by South Africa."
+    },
+    {
+      "id": "afr-q12",
+      "type": "multiple-choice",
+      "prompt": "The Congo Basin is famous for:",
+      "options": [
+        "Tundra biome",
+        "Tropical rainforest",
+        "Mediterranean vineyards",
+        "Polar ice"
+      ],
+      "correctAnswer": "Tropical rainforest",
+      "hint": "Central Africa ecosystem.",
+      "explanation": "The Congo Basin hosts one of the world's largest tropical rainforests."
+    },
+    {
+      "id": "afr-q13",
+      "type": "multiple-choice",
+      "prompt": "Which sea lies north of Africa?",
+      "options": [
+        "Red Sea",
+        "Mediterranean Sea",
+        "Arabian Sea",
+        "Black Sea"
+      ],
+      "correctAnswer": "Mediterranean Sea",
+      "hint": "North Africa coastline clue.",
+      "explanation": "The Mediterranean Sea lies north of Africa."
+    },
+    {
+      "id": "afr-q14",
+      "type": "multiple-choice",
+      "prompt": "Which river is associated with Victoria Falls?",
+      "options": [
+        "Congo",
+        "Nile",
+        "Zambezi",
+        "Orange"
+      ],
+      "correctAnswer": "Zambezi",
+      "hint": "Zambia-Zimbabwe border landmark.",
+      "explanation": "Victoria Falls is on the Zambezi River."
+    },
+    {
+      "id": "afr-q15",
+      "type": "multiple-choice",
+      "prompt": "Which country is known for the city of Addis Ababa?",
+      "options": [
+        "Kenya",
+        "Ethiopia",
+        "Uganda",
+        "Sudan"
+      ],
+      "correctAnswer": "Ethiopia",
+      "hint": "Horn of Africa capital clue.",
+      "explanation": "Addis Ababa is the capital of Ethiopia."
+    },
+    {
+      "id": "afr-q16",
+      "type": "multiple-choice",
+      "prompt": "Which country is Africa's southernmost by mainland extent?",
+      "options": [
+        "Namibia",
+        "Mozambique",
+        "South Africa",
+        "Botswana"
+      ],
+      "correctAnswer": "South Africa",
+      "hint": "Southern tip clue.",
+      "explanation": "South Africa includes Africa's southern tip region."
+    },
+    {
+      "id": "afr-q17",
+      "type": "multiple-choice",
+      "prompt": "The Sahel is best described as:",
+      "options": [
+        "A polar ice belt",
+        "A rainforest core",
+        "A semi-arid transition belt",
+        "A volcanic island chain"
+      ],
+      "correctAnswer": "A semi-arid transition belt",
+      "hint": "South of the Sahara.",
+      "explanation": "The Sahel is a semi-arid transition zone south of the Sahara."
+    },
+    {
+      "id": "afr-q18",
+      "type": "multiple-choice",
+      "prompt": "Which lake has shrunk significantly and is often discussed in Central African geography?",
+      "options": [
+        "Lake Victoria",
+        "Lake Tanganyika",
+        "Lake Chad",
+        "Lake Malawi"
+      ],
+      "correctAnswer": "Lake Chad",
+      "hint": "Environmental change clue.",
+      "explanation": "Lake Chad has experienced major shrinkage over time."
+    },
+    {
+      "id": "afr-q19",
+      "type": "multiple-choice",
+      "prompt": "Which country has Cairo as capital?",
+      "options": [
+        "Algeria",
+        "Egypt",
+        "Morocco",
+        "Tunisia"
+      ],
+      "correctAnswer": "Egypt",
+      "hint": "Nile megacity clue.",
+      "explanation": "Cairo is the capital of Egypt."
+    },
+    {
+      "id": "afr-q20",
+      "type": "multiple-choice",
+      "prompt": "The Atlas Mountains are mainly in:",
+      "options": [
+        "Northwest Africa",
+        "East Africa",
+        "Southern Africa",
+        "Central Africa rainforest"
+      ],
+      "correctAnswer": "Northwest Africa",
+      "hint": "Morocco-Algeria region.",
+      "explanation": "The Atlas Mountains are mainly in northwest Africa."
+    },
+    {
+      "id": "afr-q21",
+      "type": "multiple-choice",
+      "prompt": "Which country is home to Mount Kenya?",
+      "options": [
+        "Tanzania",
+        "Kenya",
+        "Rwanda",
+        "Ethiopia"
+      ],
+      "correctAnswer": "Kenya",
+      "hint": "Peak-country pair.",
+      "explanation": "Mount Kenya is in Kenya."
+    },
+    {
+      "id": "afr-q22",
+      "type": "multiple-choice",
+      "prompt": "The Gulf of Guinea borders which part of Africa most directly?",
+      "options": [
+        "Northern coast",
+        "Western coast",
+        "Eastern coast",
+        "Far southern tip only"
+      ],
+      "correctAnswer": "Western coast",
+      "hint": "Atlantic-facing West Africa.",
+      "explanation": "The Gulf of Guinea is on the Atlantic side of West Africa."
+    },
+    {
+      "id": "afr-q23",
+      "type": "multiple-choice",
+      "prompt": "Which African country is famous for the Pyramids of Giza?",
+      "options": [
+        "Libya",
+        "Egypt",
+        "Sudan",
+        "Ethiopia"
+      ],
+      "correctAnswer": "Egypt",
+      "hint": "Landmark-country link.",
+      "explanation": "The Pyramids of Giza are in Egypt."
+    },
+    {
+      "id": "afr-q24",
+      "type": "multiple-choice",
+      "prompt": "Madagascar lies in which ocean?",
+      "options": [
+        "Pacific Ocean",
+        "Indian Ocean",
+        "Atlantic Ocean",
+        "Arctic Ocean"
+      ],
+      "correctAnswer": "Indian Ocean",
+      "hint": "Island southeast of mainland Africa.",
+      "explanation": "Madagascar lies in the Indian Ocean."
+    }
+  ]
+}

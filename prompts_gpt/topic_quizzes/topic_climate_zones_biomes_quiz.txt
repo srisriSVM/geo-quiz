@@ -1,0 +1,88 @@
+{
+  "title": "Topic Quiz: Climate Zones & Biomes",
+  "description": "Climate patterns and biome identification worldwide.",
+  "questions": [
+    {
+      "id": "tcb-q01",
+      "type": "multiple-choice",
+      "prompt": "Which biome is common in equatorial regions with high rainfall?",
+      "options": [
+        "Tundra",
+        "Tropical rainforest",
+        "Steppe",
+        "Mediterranean shrubland"
+      ],
+      "correctAnswer": "Tropical rainforest",
+      "hint": "Amazon/Congo pattern.",
+      "explanation": "Equatorial zones commonly support tropical rainforest."
+    },
+    {
+      "id": "tcb-q02",
+      "type": "multiple-choice",
+      "prompt": "Mediterranean climate is best described as:",
+      "options": [
+        "Dry summers, wetter winters",
+        "Wet summers, dry winters",
+        "Cold all year",
+        "No seasonal pattern"
+      ],
+      "correctAnswer": "Dry summers, wetter winters",
+      "hint": "Southern Europe type.",
+      "explanation": "Mediterranean climates usually have dry summers and wetter winters."
+    },
+    {
+      "id": "tcb-q03",
+      "type": "multiple-choice",
+      "prompt": "Taiga is most strongly associated with which zone?",
+      "options": [
+        "High-latitude conifer forest",
+        "Equatorial rainforest",
+        "Subtropical desert",
+        "Tropical savanna only"
+      ],
+      "correctAnswer": "High-latitude conifer forest",
+      "hint": "Siberia/Canada.",
+      "explanation": "Taiga is boreal conifer forest of high latitudes."
+    },
+    {
+      "id": "tcb-q04",
+      "type": "true-false",
+      "prompt": "Monsoon climates involve seasonal wind reversal.",
+      "correctAnswer": true,
+      "hint": "Summer vs winter wind pattern.",
+      "explanation": "Monsoon systems are defined by seasonal wind reversal."
+    },
+    {
+      "id": "tcb-q05",
+      "type": "true-false",
+      "prompt": "Tundra is mainly a hot and humid biome.",
+      "correctAnswer": false,
+      "hint": "Cold biome.",
+      "explanation": "Tundra is cold with short growing seasons."
+    },
+    {
+      "id": "tcb-q06",
+      "type": "short-answer",
+      "prompt": "Name one continent with vast taiga areas.",
+      "correctAnswer": "Asia",
+      "hint": "North America is also valid in real life.",
+      "explanation": "Asia has extensive taiga in Siberia."
+    },
+    {
+      "id": "tcb-q07",
+      "type": "short-answer",
+      "prompt": "Which biome dominates the Sahara?",
+      "correctAnswer": "Desert",
+      "hint": "Arid vegetation sparse.",
+      "explanation": "The Sahara is a desert biome."
+    },
+    {
+      "id": "tcb-q08",
+      "type": "short-answer",
+      "prompt": "What climate phenomenon is key to seasonal rain in South Asia?",
+      "correctAnswer": "Monsoon",
+      "hint": "Wind-rain seasonal system.",
+      "explanation": "Monsoon dynamics drive major seasonal rainfall in South Asia."
+    }
+  ]
+}

@@ -58,6 +58,27 @@ body,
   touch-action: none;
 }
 
+.hud-primary-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hud-primary-controls label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  font-size: 12px;
+  color: #e2e8f0;
+}
+
+.hud-primary-controls select {
+  min-width: 128px;
+}
+
 .hud-pill--dragging {
   cursor: grabbing;
 }
@@ -142,6 +163,24 @@ body,
 
 .hud-settings-toggle {
   font-weight: 700;
+}
+
+.hud--minimized .hud-primary-controls,
+.hud--minimized .hud-mode-label,
+.hud--minimized .hud-summary,
+.hud--minimized [data-role="hint"],
+.hud--minimized [data-role="reveal"],
+.hud--minimized [data-role="learn-known"],
+.hud--minimized [data-role="learn-practice"],
+.hud--minimized [data-role="learn-repeat"],
+.hud--minimized [data-role="quick-search"],
+.hud--minimized [data-role="detail-toggle"],
+.hud--minimized [data-role="hud-minimize"] {
+  display: none !important;
+}
+
+.hud--minimized .hud-context-actions {
+  gap: 6px;
 }
 
 .hud-settings-panel {

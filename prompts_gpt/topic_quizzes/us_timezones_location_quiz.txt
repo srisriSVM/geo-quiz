@@ -1,0 +1,230 @@
+{
+  "title": "U.S. Time Zones & Relative Location Quiz",
+  "description": "Time zones, east-west ordering, and relative map position in the U.S.",
+  "questions": [
+    {
+      "id": "ustz-q01",
+      "type": "multiple-choice",
+      "prompt": "If it is noon in New York (Eastern), what is it in Los Angeles (Pacific)?",
+      "options": [
+        "9 AM",
+        "10 AM",
+        "11 AM",
+        "8 AM"
+      ],
+      "correctAnswer": "9 AM",
+      "hint": "3-hour difference.",
+      "explanation": "Pacific Time is typically 3 hours behind Eastern Time."
+    },
+    {
+      "id": "ustz-q02",
+      "type": "multiple-choice",
+      "prompt": "Chicago is in which time zone?",
+      "options": [
+        "Eastern",
+        "Central",
+        "Mountain",
+        "Pacific"
+      ],
+      "correctAnswer": "Central",
+      "hint": "Midwest metro clue.",
+      "explanation": "Chicago is in Central Time."
+    },
+    {
+      "id": "ustz-q03",
+      "type": "multiple-choice",
+      "prompt": "Denver is in which time zone?",
+      "options": [
+        "Central",
+        "Pacific",
+        "Mountain",
+        "Eastern"
+      ],
+      "correctAnswer": "Mountain",
+      "hint": "Colorado clue.",
+      "explanation": "Denver is in Mountain Time."
+    },
+    {
+      "id": "ustz-q04",
+      "type": "multiple-choice",
+      "prompt": "Seattle is in which time zone?",
+      "options": [
+        "Pacific",
+        "Mountain",
+        "Central",
+        "Eastern"
+      ],
+      "correctAnswer": "Pacific",
+      "hint": "West coast clue.",
+      "explanation": "Seattle is in Pacific Time."
+    },
+    {
+      "id": "ustz-q05",
+      "type": "multiple-choice",
+      "prompt": "Anchorage is in which broad U.S. time zone group?",
+      "options": [
+        "Alaska",
+        "Pacific",
+        "Central",
+        "Eastern"
+      ],
+      "correctAnswer": "Alaska",
+      "hint": "Non-contiguous state clue.",
+      "explanation": "Anchorage uses Alaska Time."
+    },
+    {
+      "id": "ustz-q06",
+      "type": "multiple-choice",
+      "prompt": "Honolulu is in which U.S. time zone group?",
+      "options": [
+        "Pacific",
+        "Hawaii-Aleutian",
+        "Alaska",
+        "Mountain"
+      ],
+      "correctAnswer": "Hawaii-Aleutian",
+      "hint": "Island state clue.",
+      "explanation": "Honolulu uses Hawaii-Aleutian Time."
+    },
+    {
+      "id": "ustz-q07",
+      "type": "multiple-choice",
+      "prompt": "Which state is farthest west among these?",
+      "options": [
+        "Maine",
+        "Florida",
+        "California",
+        "Virginia"
+      ],
+      "correctAnswer": "California",
+      "hint": "Relative longitude clue.",
+      "explanation": "California lies farthest west among these choices."
+    },
+    {
+      "id": "ustz-q08",
+      "type": "multiple-choice",
+      "prompt": "Which state is farthest east among these?",
+      "options": [
+        "Hawaii",
+        "Alaska",
+        "Maine",
+        "Washington"
+      ],
+      "correctAnswer": "Maine",
+      "hint": "Northeast extremity clue.",
+      "explanation": "Maine is the farthest east among these options."
+    },
+    {
+      "id": "ustz-q09",
+      "type": "multiple-choice",
+      "prompt": "Which city is east of Chicago?",
+      "options": [
+        "Denver",
+        "Kansas City",
+        "Detroit",
+        "Phoenix"
+      ],
+      "correctAnswer": "Detroit",
+      "hint": "Great Lakes geography.",
+      "explanation": "Detroit lies east of Chicago."
+    },
+    {
+      "id": "ustz-q10",
+      "type": "multiple-choice",
+      "prompt": "Which state lies directly north of Oklahoma?",
+      "options": [
+        "Texas",
+        "Kansas",
+        "Arkansas",
+        "Missouri"
+      ],
+      "correctAnswer": "Kansas",
+      "hint": "Great Plains order.",
+      "explanation": "Kansas is north of Oklahoma."
+    },
+    {
+      "id": "ustz-q11",
+      "type": "multiple-choice",
+      "prompt": "If it is 8 PM in Boston, approximate time in San Francisco is:",
+      "options": [
+        "5 PM",
+        "6 PM",
+        "7 PM",
+        "4 PM"
+      ],
+      "correctAnswer": "5 PM",
+      "hint": "Eastern to Pacific gap.",
+      "explanation": "Pacific Time is generally 3 hours behind Eastern Time."
+    },
+    {
+      "id": "ustz-q12",
+      "type": "multiple-choice",
+      "prompt": "Which U.S. region is generally the earliest to see sunrise by clock time?",
+      "options": [
+        "Pacific Coast",
+        "East Coast",
+        "Mountain West",
+        "Hawaii"
+      ],
+      "correctAnswer": "East Coast",
+      "hint": "Longitude effect.",
+      "explanation": "Eastern longitudes get sunrise earlier."
+    },
+    {
+      "id": "ustz-q13",
+      "type": "multiple-choice",
+      "prompt": "New Orleans is in which time zone?",
+      "options": [
+        "Eastern",
+        "Central",
+        "Mountain",
+        "Pacific"
+      ],
+      "correctAnswer": "Central",
+      "hint": "Louisiana clue.",
+      "explanation": "New Orleans is in Central Time."
+    },
+    {
+      "id": "ustz-q14",
+      "type": "multiple-choice",
+      "prompt": "Phoenix is in which time zone family?",
+      "options": [
+        "Eastern",
+        "Central",
+        "Mountain",
+        "Pacific"
+      ],
+      "correctAnswer": "Mountain",
+      "hint": "Arizona location.",
+      "explanation": "Phoenix is in the Mountain time-zone family."
+    },
+    {
+      "id": "ustz-q15",
+      "type": "multiple-choice",
+      "prompt": "Which city pair is in the same time zone year-round in most cases?",
+      "options": [
+        "New York and Chicago",
+        "Los Angeles and Seattle",
+        "Denver and Miami",
+        "Boston and Houston"
+      ],
+      "correctAnswer": "Los Angeles and Seattle",
+      "hint": "Both Pacific coast metros.",
+      "explanation": "Los Angeles and Seattle are both in Pacific Time."
+    },
+    {
+      "id": "ustz-q16",
+      "type": "multiple-choice",
+      "prompt": "Which statement is true?",
+      "options": [
+        "U.S. has only one time zone",
+        "U.S. includes multiple time zones",
+        "All U.S. states use Eastern Time",
+        "Time zones are not used in the U.S."
+      ],
+      "correctAnswer": "U.S. includes multiple time zones",
+      "hint": "National geography fact.",
+      "explanation": "The U.S. spans multiple time zones."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "title": "U.S. Physical Geography Quiz",
+  "description": "Mountains, rivers, lakes, plains, deserts, and major landforms of the U.S.",
+  "questions": [
+    {
+      "id": "usphy-q01",
+      "type": "multiple-choice",
+      "prompt": "Longest river system in the contiguous U.S. core geography?",
+      "options": [
+        "Colorado",
+        "Mississippi-Missouri",
+        "Rio Grande",
+        "Columbia"
+      ],
+      "correctAnswer": "Mississippi-Missouri",
+      "hint": "Central drainage spine.",
+      "explanation": "The Mississippi-Missouri system is the major U.S. drainage spine."
+    },
+    {
+      "id": "usphy-q02",
+      "type": "multiple-choice",
+      "prompt": "Which mountain chain runs along eastern U.S.?",
+      "options": [
+        "Rockies",
+        "Appalachians",
+        "Sierra Nevada",
+        "Cascades"
+      ],
+      "correctAnswer": "Appalachians",
+      "hint": "Old folded mountain belt.",
+      "explanation": "The Appalachians run through the eastern U.S."
+    },
+    {
+      "id": "usphy-q03",
+      "type": "multiple-choice",
+      "prompt": "Rocky Mountains are mainly in which half of U.S.?",
+      "options": [
+        "Eastern",
+        "Western",
+        "Only Northeast",
+        "Only Southeast"
+      ],
+      "correctAnswer": "Western",
+      "hint": "Cordillera system.",
+      "explanation": "The Rockies are in the western half of the U.S."
+    },
+    {
+      "id": "usphy-q04",
+      "type": "multiple-choice",
+      "prompt": "Grand Canyon is carved mainly by which river?",
+      "options": [
+        "Missouri",
+        "Colorado",
+        "Columbia",
+        "Rio Grande"
+      ],
+      "correctAnswer": "Colorado",
+      "hint": "Arizona landmark.",
+      "explanation": "The Grand Canyon was carved mainly by the Colorado River."
+    },
+    {
+      "id": "usphy-q05",
+      "type": "multiple-choice",
+      "prompt": "Great Plains are mostly where?",
+      "options": [
+        "Between Appalachians and Atlantic",
+        "Between Rockies and Mississippi regions",
+        "Only in Florida",
+        "Only in New England"
+      ],
+      "correctAnswer": "Between Rockies and Mississippi regions",
+      "hint": "Interior grassland belt.",
+      "explanation": "Great Plains lie in interior North America east of Rockies."
+    },
+    {
+      "id": "usphy-q06",
+      "type": "multiple-choice",
+      "prompt": "Death Valley is in which state?",
+      "options": [
+        "Arizona",
+        "California",
+        "Nevada",
+        "Utah"
+      ],
+      "correctAnswer": "California",
+      "hint": "Mojave region clue.",
+      "explanation": "Death Valley is in eastern California."
+    },
+    {
+      "id": "usphy-q07",
+      "type": "multiple-choice",
+      "prompt": "Which Great Lake is entirely in U.S.?",
+      "options": [
+        "Superior",
+        "Huron",
+        "Michigan",
+        "Erie"
+      ],
+      "correctAnswer": "Michigan",
+      "hint": "Great Lakes detail.",
+      "explanation": "Lake Michigan is entirely within the U.S."
+    },
+    {
+      "id": "usphy-q08",
+      "type": "multiple-choice",
+      "prompt": "Highest peak in U.S. is?",
+      "options": [
+        "Mount Whitney",
+        "Denali",
+        "Mount Elbert",
+        "Rainier"
+      ],
+      "correctAnswer": "Denali",
+      "hint": "Alaska superlative.",
+      "explanation": "Denali is the highest peak in the U.S."
+    },
+    {
+      "id": "usphy-q09",
+      "type": "multiple-choice",
+      "prompt": "Which major range is in California and Nevada?",
+      "options": [
+        "Appalachians",
+        "Sierra Nevada",
+        "Ozarks",
+        "Brooks Range"
+      ],
+      "correctAnswer": "Sierra Nevada",
+      "hint": "Western mountain system.",
+      "explanation": "The Sierra Nevada runs along California-Nevada."
+    },
+    {
+      "id": "usphy-q10",
+      "type": "multiple-choice",
+      "prompt": "Which river forms part of U.S.-Mexico border?",
+      "options": [
+        "Arkansas",
+        "Rio Grande",
+        "Ohio",
+        "Tennessee"
+      ],
+      "correctAnswer": "Rio Grande",
+      "hint": "Southern boundary clue.",
+      "explanation": "The Rio Grande forms part of the border."
+    },
+    {
+      "id": "usphy-q11",
+      "type": "multiple-choice",
+      "prompt": "Florida is known for which major wetland?",
+      "options": [
+        "Everglades",
+        "Badlands",
+        "Piedmont",
+        "Palouse"
+      ],
+      "correctAnswer": "Everglades",
+      "hint": "Subtropical wetland clue.",
+      "explanation": "The Everglades are a major Florida wetland."
+    },
+    {
+      "id": "usphy-q12",
+      "type": "multiple-choice",
+      "prompt": "Pacific Northwest volcanic arc includes which range?",
+      "options": [
+        "Cascades",
+        "Ouachitas",
+        "Adirondacks",
+        "Black Hills"
+      ],
+      "correctAnswer": "Cascades",
+      "hint": "Volcanic mountains.",
+      "explanation": "The Cascade Range is a volcanic arc in the Pacific Northwest."
+    },
+    {
+      "id": "usphy-q13",
+      "type": "multiple-choice",
+      "prompt": "Which U.S. region is best known for hurricanes?",
+      "options": [
+        "Great Basin",
+        "Gulf and Atlantic coasts",
+        "Rocky Mountain Front",
+        "Interior Alaska"
+      ],
+      "correctAnswer": "Gulf and Atlantic coasts",
+      "hint": "Tropical storm landfall zone.",
+      "explanation": "Hurricanes frequently impact Gulf and Atlantic coasts."
+    },
+    {
+      "id": "usphy-q14",
+      "type": "multiple-choice",
+      "prompt": "Great Salt Lake is in which state?",
+      "options": [
+        "Nevada",
+        "Utah",
+        "Idaho",
+        "Wyoming"
+      ],
+      "correctAnswer": "Utah",
+      "hint": "Endorheic basin clue.",
+      "explanation": "Great Salt Lake is in Utah."
+    },
+    {
+      "id": "usphy-q15",
+      "type": "multiple-choice",
+      "prompt": "Which plateau region is associated with many U.S. canyons?",
+      "options": [
+        "Colorado Plateau",
+        "Atlantic Coastal Plain",
+        "Piedmont",
+        "Willamette Valley"
+      ],
+      "correctAnswer": "Colorado Plateau",
+      "hint": "Southwest landforms.",
+      "explanation": "Many canyon landscapes are in the Colorado Plateau region."
+    },
+    {
+      "id": "usphy-q16",
+      "type": "multiple-choice",
+      "prompt": "Mississippi River empties into?",
+      "options": [
+        "Pacific Ocean",
+        "Arctic Ocean",
+        "Gulf of Mexico",
+        "Great Lakes"
+      ],
+      "correctAnswer": "Gulf of Mexico",
+      "hint": "Delta outlet clue.",
+      "explanation": "The Mississippi empties into the Gulf of Mexico."
+    },
+    {
+      "id": "usphy-q17",
+      "type": "multiple-choice",
+      "prompt": "Which U.S. state has active volcanoes in the Hawaiian chain?",
+      "options": [
+        "California",
+        "Hawaii",
+        "Washington",
+        "Alaska only"
+      ],
+      "correctAnswer": "Hawaii",
+      "hint": "Hotspot volcanism.",
+      "explanation": "Hawaii has active volcanoes from hotspot activity."
+    },
+    {
+      "id": "usphy-q18",
+      "type": "multiple-choice",
+      "prompt": "Ozark Plateau is mainly in which broad U.S. area?",
+      "options": [
+        "South-central U.S.",
+        "New England",
+        "Pacific Coast",
+        "Florida Peninsula"
+      ],
+      "correctAnswer": "South-central U.S.",
+      "hint": "Missouri-Arkansas area.",
+      "explanation": "The Ozarks are in south-central U.S."
+    },
+    {
+      "id": "usphy-q19",
+      "type": "multiple-choice",
+      "prompt": "Columbia River is strongly linked to which region?",
+      "options": [
+        "Northeast",
+        "Pacific Northwest",
+        "Southeast",
+        "Great Plains"
+      ],
+      "correctAnswer": "Pacific Northwest",
+      "hint": "Washington-Oregon corridor.",
+      "explanation": "The Columbia is a major Pacific Northwest river."
+    },
+    {
+      "id": "usphy-q20",
+      "type": "multiple-choice",
+      "prompt": "Which U.S. state includes most of the Mojave Desert?",
+      "options": [
+        "California",
+        "Kansas",
+        "Minnesota",
+        "Georgia"
+      ],
+      "correctAnswer": "California",
+      "hint": "Desert southwest clue.",
+      "explanation": "Much of the Mojave Desert lies in California."
+    }
+  ]
+}

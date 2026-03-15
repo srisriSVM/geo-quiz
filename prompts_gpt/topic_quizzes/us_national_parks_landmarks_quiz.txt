@@ -1,0 +1,230 @@
+{
+  "title": "U.S. National Parks & Landmarks Quiz",
+  "description": "Parks, monuments, and iconic U.S. geography landmarks.",
+  "questions": [
+    {
+      "id": "uspark-q01",
+      "type": "multiple-choice",
+      "prompt": "Grand Canyon National Park is in which state?",
+      "options": [
+        "Utah",
+        "Arizona",
+        "Colorado",
+        "Nevada"
+      ],
+      "correctAnswer": "Arizona",
+      "hint": "Southwest landmark.",
+      "explanation": "Grand Canyon National Park is in Arizona."
+    },
+    {
+      "id": "uspark-q02",
+      "type": "multiple-choice",
+      "prompt": "Yellowstone National Park is mainly in which state?",
+      "options": [
+        "Montana",
+        "Wyoming",
+        "Idaho",
+        "Colorado"
+      ],
+      "correctAnswer": "Wyoming",
+      "hint": "Also extends into MT/ID.",
+      "explanation": "Yellowstone is primarily in Wyoming."
+    },
+    {
+      "id": "uspark-q03",
+      "type": "multiple-choice",
+      "prompt": "Yosemite National Park is in:",
+      "options": [
+        "California",
+        "Oregon",
+        "Washington",
+        "Utah"
+      ],
+      "correctAnswer": "California",
+      "hint": "Sierra Nevada park.",
+      "explanation": "Yosemite is in California."
+    },
+    {
+      "id": "uspark-q04",
+      "type": "multiple-choice",
+      "prompt": "Great Smoky Mountains National Park is on border of:",
+      "options": [
+        "Virginia and West Virginia",
+        "Tennessee and North Carolina",
+        "Kentucky and Tennessee",
+        "Georgia and Alabama"
+      ],
+      "correctAnswer": "Tennessee and North Carolina",
+      "hint": "Appalachian park clue.",
+      "explanation": "Great Smoky Mountains NP spans Tennessee and North Carolina."
+    },
+    {
+      "id": "uspark-q05",
+      "type": "multiple-choice",
+      "prompt": "Denali National Park is in:",
+      "options": [
+        "Alaska",
+        "Montana",
+        "Wyoming",
+        "Colorado"
+      ],
+      "correctAnswer": "Alaska",
+      "hint": "Highest U.S. peak region.",
+      "explanation": "Denali National Park is in Alaska."
+    },
+    {
+      "id": "uspark-q06",
+      "type": "multiple-choice",
+      "prompt": "Acadia National Park is in which state?",
+      "options": [
+        "Maine",
+        "Vermont",
+        "New Hampshire",
+        "Massachusetts"
+      ],
+      "correctAnswer": "Maine",
+      "hint": "Northeast coast park.",
+      "explanation": "Acadia National Park is in Maine."
+    },
+    {
+      "id": "uspark-q07",
+      "type": "multiple-choice",
+      "prompt": "Zion National Park is in:",
+      "options": [
+        "Utah",
+        "Arizona",
+        "Nevada",
+        "New Mexico"
+      ],
+      "correctAnswer": "Utah",
+      "hint": "Canyon country clue.",
+      "explanation": "Zion is in Utah."
+    },
+    {
+      "id": "uspark-q08",
+      "type": "multiple-choice",
+      "prompt": "Rocky Mountain National Park is in:",
+      "options": [
+        "Colorado",
+        "Wyoming",
+        "Montana",
+        "Idaho"
+      ],
+      "correctAnswer": "Colorado",
+      "hint": "Front Range region.",
+      "explanation": "Rocky Mountain National Park is in Colorado."
+    },
+    {
+      "id": "uspark-q09",
+      "type": "multiple-choice",
+      "prompt": "Statue of Liberty is in which state?",
+      "options": [
+        "New Jersey",
+        "New York",
+        "Massachusetts",
+        "Pennsylvania"
+      ],
+      "correctAnswer": "New York",
+      "hint": "Harbor landmark.",
+      "explanation": "The Statue of Liberty is in New York Harbor (NY state)."
+    },
+    {
+      "id": "uspark-q10",
+      "type": "multiple-choice",
+      "prompt": "Mount Rushmore is in:",
+      "options": [
+        "South Dakota",
+        "North Dakota",
+        "Wyoming",
+        "Nebraska"
+      ],
+      "correctAnswer": "South Dakota",
+      "hint": "Black Hills landmark.",
+      "explanation": "Mount Rushmore is in South Dakota."
+    },
+    {
+      "id": "uspark-q11",
+      "type": "multiple-choice",
+      "prompt": "Everglades National Park is in:",
+      "options": [
+        "Louisiana",
+        "Florida",
+        "Georgia",
+        "Alabama"
+      ],
+      "correctAnswer": "Florida",
+      "hint": "Subtropical wetlands.",
+      "explanation": "Everglades National Park is in Florida."
+    },
+    {
+      "id": "uspark-q12",
+      "type": "multiple-choice",
+      "prompt": "Arches National Park is in:",
+      "options": [
+        "Utah",
+        "Arizona",
+        "Nevada",
+        "Colorado"
+      ],
+      "correctAnswer": "Utah",
+      "hint": "Moab area clue.",
+      "explanation": "Arches National Park is in Utah."
+    },
+    {
+      "id": "uspark-q13",
+      "type": "multiple-choice",
+      "prompt": "Olympic National Park is in which state?",
+      "options": [
+        "Oregon",
+        "Washington",
+        "California",
+        "Idaho"
+      ],
+      "correctAnswer": "Washington",
+      "hint": "Pacific NW peninsula.",
+      "explanation": "Olympic National Park is in Washington."
+    },
+    {
+      "id": "uspark-q14",
+      "type": "multiple-choice",
+      "prompt": "Which city is home to the Gateway Arch?",
+      "options": [
+        "Chicago",
+        "St. Louis",
+        "Kansas City",
+        "Cleveland"
+      ],
+      "correctAnswer": "St. Louis",
+      "hint": "Mississippi landmark.",
+      "explanation": "The Gateway Arch is in St. Louis, Missouri."
+    },
+    {
+      "id": "uspark-q15",
+      "type": "multiple-choice",
+      "prompt": "Which national park is famous for geysers like Old Faithful?",
+      "options": [
+        "Yosemite",
+        "Yellowstone",
+        "Zion",
+        "Glacier"
+      ],
+      "correctAnswer": "Yellowstone",
+      "hint": "Hydrothermal features clue.",
+      "explanation": "Yellowstone is famous for geysers including Old Faithful."
+    },
+    {
+      "id": "uspark-q16",
+      "type": "multiple-choice",
+      "prompt": "Which U.S. monument is in Washington, D.C.?",
+      "options": [
+        "Golden Gate Bridge",
+        "Washington Monument",
+        "Space Needle",
+        "Alamo"
+      ],
+      "correctAnswer": "Washington Monument",
+      "hint": "Capital landmark.",
+      "explanation": "The Washington Monument is in Washington, D.C."
+    }
+  ]
+}

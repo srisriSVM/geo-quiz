@@ -1,0 +1,342 @@
+{
+  "title": "Continent Quiz: Europe (Multiple Choice)",
+  "description": "Europe-focused Geo Bee prep with tap-friendly multiple-choice questions.",
+  "questions": [
+    {
+      "id": "eur-q01",
+      "type": "multiple-choice",
+      "prompt": "Which two countries share the Iberian Peninsula?",
+      "options": [
+        "France and Italy",
+        "Spain and Portugal",
+        "Norway and Sweden",
+        "Poland and Germany"
+      ],
+      "correctAnswer": "Spain and Portugal",
+      "hint": "Southwest Europe pair.",
+      "explanation": "Spain and Portugal are on the Iberian Peninsula."
+    },
+    {
+      "id": "eur-q02",
+      "type": "multiple-choice",
+      "prompt": "The Alps are mainly in which continent?",
+      "options": [
+        "Asia",
+        "Europe",
+        "Africa",
+        "South America"
+      ],
+      "correctAnswer": "Europe",
+      "hint": "Central Europe range.",
+      "explanation": "The Alps are a major European mountain system."
+    },
+    {
+      "id": "eur-q03",
+      "type": "multiple-choice",
+      "prompt": "Which river flows through Paris?",
+      "options": [
+        "Thames",
+        "Danube",
+        "Seine",
+        "Rhine"
+      ],
+      "correctAnswer": "Seine",
+      "hint": "France capital river.",
+      "explanation": "Paris lies on the Seine."
+    },
+    {
+      "id": "eur-q04",
+      "type": "multiple-choice",
+      "prompt": "Which city is the capital of Germany?",
+      "options": [
+        "Munich",
+        "Hamburg",
+        "Berlin",
+        "Frankfurt"
+      ],
+      "correctAnswer": "Berlin",
+      "hint": "Political capital.",
+      "explanation": "Berlin is Germany's capital."
+    },
+    {
+      "id": "eur-q05",
+      "type": "multiple-choice",
+      "prompt": "Which country is famous for fjords?",
+      "options": [
+        "Spain",
+        "Norway",
+        "Poland",
+        "Romania"
+      ],
+      "correctAnswer": "Norway",
+      "hint": "Glacial coastline clue.",
+      "explanation": "Norway is known for fjords."
+    },
+    {
+      "id": "eur-q06",
+      "type": "multiple-choice",
+      "prompt": "The Danube flows into which sea?",
+      "options": [
+        "Baltic Sea",
+        "Black Sea",
+        "North Sea",
+        "Mediterranean Sea"
+      ],
+      "correctAnswer": "Black Sea",
+      "hint": "Eastern outlet.",
+      "explanation": "The Danube empties into the Black Sea."
+    },
+    {
+      "id": "eur-q07",
+      "type": "multiple-choice",
+      "prompt": "Which microstate is inside Italy?",
+      "options": [
+        "Andorra",
+        "Monaco",
+        "San Marino",
+        "Malta"
+      ],
+      "correctAnswer": "San Marino",
+      "hint": "Enclave clue.",
+      "explanation": "San Marino is enclaved within Italy."
+    },
+    {
+      "id": "eur-q08",
+      "type": "multiple-choice",
+      "prompt": "Which strait separates Europe and Africa at the western end of the Mediterranean?",
+      "options": [
+        "Bosphorus",
+        "Bering Strait",
+        "Strait of Gibraltar",
+        "Strait of Malacca"
+      ],
+      "correctAnswer": "Strait of Gibraltar",
+      "hint": "Spain-Morocco gateway.",
+      "explanation": "The Strait of Gibraltar separates Europe and Africa."
+    },
+    {
+      "id": "eur-q09",
+      "type": "multiple-choice",
+      "prompt": "Which country has Athens as capital?",
+      "options": [
+        "Italy",
+        "Greece",
+        "Serbia",
+        "Croatia"
+      ],
+      "correctAnswer": "Greece",
+      "hint": "Classic civilization city.",
+      "explanation": "Athens is the capital of Greece."
+    },
+    {
+      "id": "eur-q10",
+      "type": "multiple-choice",
+      "prompt": "Which island country lies on the Mid-Atlantic Ridge?",
+      "options": [
+        "Ireland",
+        "Iceland",
+        "Cyprus",
+        "Malta"
+      ],
+      "correctAnswer": "Iceland",
+      "hint": "Fire and ice clue.",
+      "explanation": "Iceland lies on an active tectonic zone on the Mid-Atlantic Ridge."
+    },
+    {
+      "id": "eur-q11",
+      "type": "multiple-choice",
+      "prompt": "Lake Ladoga is located in:",
+      "options": [
+        "Russia",
+        "Spain",
+        "France",
+        "Switzerland"
+      ],
+      "correctAnswer": "Russia",
+      "hint": "Largest lake in Europe by area.",
+      "explanation": "Lake Ladoga is in Russia."
+    },
+    {
+      "id": "eur-q12",
+      "type": "multiple-choice",
+      "prompt": "Which city is the capital of the UK?",
+      "options": [
+        "Manchester",
+        "Edinburgh",
+        "London",
+        "Birmingham"
+      ],
+      "correctAnswer": "London",
+      "hint": "Thames clue.",
+      "explanation": "London is the UK capital."
+    },
+    {
+      "id": "eur-q13",
+      "type": "multiple-choice",
+      "prompt": "Which sea lies between the UK and mainland northwestern Europe?",
+      "options": [
+        "Adriatic Sea",
+        "North Sea",
+        "Black Sea",
+        "Caspian Sea"
+      ],
+      "correctAnswer": "North Sea",
+      "hint": "Maritime Europe clue.",
+      "explanation": "The North Sea lies between the UK and mainland NW Europe."
+    },
+    {
+      "id": "eur-q14",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Italy?",
+      "options": [
+        "Milan",
+        "Rome",
+        "Naples",
+        "Venice"
+      ],
+      "correctAnswer": "Rome",
+      "hint": "Historic capital.",
+      "explanation": "Rome is the capital of Italy."
+    },
+    {
+      "id": "eur-q15",
+      "type": "multiple-choice",
+      "prompt": "Which mountain range separates much of Spain and France?",
+      "options": [
+        "Alps",
+        "Pyrenees",
+        "Carpathians",
+        "Apennines"
+      ],
+      "correctAnswer": "Pyrenees",
+      "hint": "Iberian boundary clue.",
+      "explanation": "The Pyrenees form much of the Spain-France boundary."
+    },
+    {
+      "id": "eur-q16",
+      "type": "multiple-choice",
+      "prompt": "Which river flows through Budapest?",
+      "options": [
+        "Danube",
+        "Rhine",
+        "Seine",
+        "Loire"
+      ],
+      "correctAnswer": "Danube",
+      "hint": "Central Europe city-river pair.",
+      "explanation": "Budapest lies on the Danube."
+    },
+    {
+      "id": "eur-q17",
+      "type": "multiple-choice",
+      "prompt": "Which country has Stockholm as capital?",
+      "options": [
+        "Norway",
+        "Sweden",
+        "Finland",
+        "Denmark"
+      ],
+      "correctAnswer": "Sweden",
+      "hint": "Nordic capital recall.",
+      "explanation": "Stockholm is Sweden's capital."
+    },
+    {
+      "id": "eur-q18",
+      "type": "multiple-choice",
+      "prompt": "The Balkan Peninsula is in which broad part of Europe?",
+      "options": [
+        "Northern Europe",
+        "Eastern/Southeastern Europe",
+        "Western Europe",
+        "Atlantic islands only"
+      ],
+      "correctAnswer": "Eastern/Southeastern Europe",
+      "hint": "Regional grouping clue.",
+      "explanation": "The Balkans are in southeastern Europe."
+    },
+    {
+      "id": "eur-q19",
+      "type": "multiple-choice",
+      "prompt": "Which country has Lisbon as capital?",
+      "options": [
+        "Spain",
+        "Portugal",
+        "Italy",
+        "Greece"
+      ],
+      "correctAnswer": "Portugal",
+      "hint": "Iberian capital clue.",
+      "explanation": "Lisbon is the capital of Portugal."
+    },
+    {
+      "id": "eur-q20",
+      "type": "multiple-choice",
+      "prompt": "The Bosporus strait is associated with which city?",
+      "options": [
+        "Athens",
+        "Istanbul",
+        "Rome",
+        "Berlin"
+      ],
+      "correctAnswer": "Istanbul",
+      "hint": "Europe-Asia crossing.",
+      "explanation": "The Bosporus runs through Istanbul."
+    },
+    {
+      "id": "eur-q21",
+      "type": "multiple-choice",
+      "prompt": "Which country is often associated with Lake Geneva along one of its shores?",
+      "options": [
+        "Switzerland",
+        "Poland",
+        "Hungary",
+        "Norway"
+      ],
+      "correctAnswer": "Switzerland",
+      "hint": "Alpine lake clue.",
+      "explanation": "Lake Geneva is associated strongly with Switzerland and France."
+    },
+    {
+      "id": "eur-q22",
+      "type": "multiple-choice",
+      "prompt": "Which country is Europe's largest by area?",
+      "options": [
+        "France",
+        "Germany",
+        "Ukraine",
+        "Russia"
+      ],
+      "correctAnswer": "Russia",
+      "hint": "Area superlative.",
+      "explanation": "Russia is Europe's largest country by area in common classifications."
+    },
+    {
+      "id": "eur-q23",
+      "type": "multiple-choice",
+      "prompt": "Which peninsula is associated with Norway and Sweden?",
+      "options": [
+        "Iberian Peninsula",
+        "Scandinavian Peninsula",
+        "Balkan Peninsula",
+        "Jutland Peninsula"
+      ],
+      "correctAnswer": "Scandinavian Peninsula",
+      "hint": "Nordic landform clue.",
+      "explanation": "Norway and Sweden share most of the Scandinavian Peninsula."
+    },
+    {
+      "id": "eur-q24",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Poland?",
+      "options": [
+        "Prague",
+        "Warsaw",
+        "Vienna",
+        "Bratislava"
+      ],
+      "correctAnswer": "Warsaw",
+      "hint": "Central/Eastern Europe capital.",
+      "explanation": "Warsaw is the capital of Poland."
+    }
+  ]
+}

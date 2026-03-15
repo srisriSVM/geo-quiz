@@ -1,0 +1,230 @@
+{
+  "title": "U.S. Regions Quiz (Northeast, South, Midwest, West)",
+  "description": "Regional classification and map logic for U.S. geography.",
+  "questions": [
+    {
+      "id": "usreg-q01",
+      "type": "multiple-choice",
+      "prompt": "Which region includes states like New York and Massachusetts?",
+      "options": [
+        "Midwest",
+        "Northeast",
+        "South",
+        "West"
+      ],
+      "correctAnswer": "Northeast",
+      "hint": "New England + Mid-Atlantic clue.",
+      "explanation": "New York and Massachusetts are in the Northeast."
+    },
+    {
+      "id": "usreg-q02",
+      "type": "multiple-choice",
+      "prompt": "Texas is commonly grouped in which U.S. region?",
+      "options": [
+        "Northeast",
+        "South",
+        "Midwest",
+        "Pacific Northwest"
+      ],
+      "correctAnswer": "South",
+      "hint": "Census-region style grouping.",
+      "explanation": "Texas is usually grouped in the South."
+    },
+    {
+      "id": "usreg-q03",
+      "type": "multiple-choice",
+      "prompt": "Illinois is in which region?",
+      "options": [
+        "Midwest",
+        "Northeast",
+        "South",
+        "West"
+      ],
+      "correctAnswer": "Midwest",
+      "hint": "Great Lakes-central clue.",
+      "explanation": "Illinois is in the Midwest."
+    },
+    {
+      "id": "usreg-q04",
+      "type": "multiple-choice",
+      "prompt": "California is in which broad region?",
+      "options": [
+        "Northeast",
+        "South",
+        "Midwest",
+        "West"
+      ],
+      "correctAnswer": "West",
+      "hint": "Pacific coast state.",
+      "explanation": "California is in the U.S. West."
+    },
+    {
+      "id": "usreg-q05",
+      "type": "multiple-choice",
+      "prompt": "Which state is part of New England?",
+      "options": [
+        "Pennsylvania",
+        "Vermont",
+        "Virginia",
+        "Ohio"
+      ],
+      "correctAnswer": "Vermont",
+      "hint": "Northeast subregion.",
+      "explanation": "Vermont is a New England state."
+    },
+    {
+      "id": "usreg-q06",
+      "type": "multiple-choice",
+      "prompt": "Florida is usually in which region?",
+      "options": [
+        "South",
+        "Midwest",
+        "Northeast",
+        "West"
+      ],
+      "correctAnswer": "South",
+      "hint": "Southeast state.",
+      "explanation": "Florida is generally grouped in the South."
+    },
+    {
+      "id": "usreg-q07",
+      "type": "multiple-choice",
+      "prompt": "Kansas is usually in which region?",
+      "options": [
+        "Midwest",
+        "Northeast",
+        "Pacific",
+        "Southwest only"
+      ],
+      "correctAnswer": "Midwest",
+      "hint": "Great Plains/Midwest overlap clue.",
+      "explanation": "Kansas is commonly grouped in the Midwest."
+    },
+    {
+      "id": "usreg-q08",
+      "type": "multiple-choice",
+      "prompt": "Washington state belongs to which broad region?",
+      "options": [
+        "West",
+        "South",
+        "Midwest",
+        "Northeast"
+      ],
+      "correctAnswer": "West",
+      "hint": "Pacific Northwest.",
+      "explanation": "Washington is in the Western U.S."
+    },
+    {
+      "id": "usreg-q09",
+      "type": "multiple-choice",
+      "prompt": "Which pair is both Midwest?",
+      "options": [
+        "Ohio and Indiana",
+        "Georgia and Alabama",
+        "Maine and Vermont",
+        "California and Oregon"
+      ],
+      "correctAnswer": "Ohio and Indiana",
+      "hint": "Great Lakes/Midwest set.",
+      "explanation": "Ohio and Indiana are Midwest states."
+    },
+    {
+      "id": "usreg-q10",
+      "type": "multiple-choice",
+      "prompt": "Which pair is both Northeast?",
+      "options": [
+        "New Jersey and Connecticut",
+        "Texas and Oklahoma",
+        "Colorado and Utah",
+        "Arizona and Nevada"
+      ],
+      "correctAnswer": "New Jersey and Connecticut",
+      "hint": "Mid-Atlantic/New England edge.",
+      "explanation": "New Jersey and Connecticut are in the Northeast."
+    },
+    {
+      "id": "usreg-q11",
+      "type": "multiple-choice",
+      "prompt": "Alabama is in which region?",
+      "options": [
+        "South",
+        "West",
+        "Midwest",
+        "Northeast"
+      ],
+      "correctAnswer": "South",
+      "hint": "Southeastern state.",
+      "explanation": "Alabama is in the South."
+    },
+    {
+      "id": "usreg-q12",
+      "type": "multiple-choice",
+      "prompt": "Colorado is commonly grouped in which region?",
+      "options": [
+        "West",
+        "South",
+        "Northeast",
+        "Midwest"
+      ],
+      "correctAnswer": "West",
+      "hint": "Mountain West clue.",
+      "explanation": "Colorado is commonly grouped in the West."
+    },
+    {
+      "id": "usreg-q13",
+      "type": "multiple-choice",
+      "prompt": "Minnesota is in which region?",
+      "options": [
+        "Midwest",
+        "South",
+        "Northeast",
+        "West"
+      ],
+      "correctAnswer": "Midwest",
+      "hint": "Upper Midwest state.",
+      "explanation": "Minnesota is in the Midwest."
+    },
+    {
+      "id": "usreg-q14",
+      "type": "multiple-choice",
+      "prompt": "Oregon is in which U.S. subregion?",
+      "options": [
+        "New England",
+        "Pacific Northwest",
+        "Deep South",
+        "Great Lakes"
+      ],
+      "correctAnswer": "Pacific Northwest",
+      "hint": "Coastal West clue.",
+      "explanation": "Oregon is in the Pacific Northwest."
+    },
+    {
+      "id": "usreg-q15",
+      "type": "multiple-choice",
+      "prompt": "Louisiana is in which broad region?",
+      "options": [
+        "South",
+        "Midwest",
+        "Northeast",
+        "West"
+      ],
+      "correctAnswer": "South",
+      "hint": "Gulf Coast clue.",
+      "explanation": "Louisiana is in the South."
+    },
+    {
+      "id": "usreg-q16",
+      "type": "multiple-choice",
+      "prompt": "Nebraska is usually grouped with which region?",
+      "options": [
+        "Midwest",
+        "Northeast",
+        "South",
+        "Pacific"
+      ],
+      "correctAnswer": "Midwest",
+      "hint": "Great Plains + Midwest identity.",
+      "explanation": "Nebraska is commonly grouped in the Midwest."
+    }
+  ]
+}

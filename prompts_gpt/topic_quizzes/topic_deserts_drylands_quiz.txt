@@ -1,0 +1,88 @@
+{
+  "title": "Topic Quiz: Deserts & Drylands",
+  "description": "Hot deserts, cold deserts, and arid-region geography.",
+  "questions": [
+    {
+      "id": "tdd-q01",
+      "type": "multiple-choice",
+      "prompt": "Which is the world's largest hot desert?",
+      "options": [
+        "Arabian",
+        "Kalahari",
+        "Sahara",
+        "Gobi"
+      ],
+      "correctAnswer": "Sahara",
+      "hint": "North Africa.",
+      "explanation": "The Sahara is the largest hot desert."
+    },
+    {
+      "id": "tdd-q02",
+      "type": "multiple-choice",
+      "prompt": "Which desert is mainly in Mongolia and China?",
+      "options": [
+        "Atacama",
+        "Gobi",
+        "Namib",
+        "Patagonian"
+      ],
+      "correctAnswer": "Gobi",
+      "hint": "Interior Asia.",
+      "explanation": "The Gobi Desert spans Mongolia and northern China."
+    },
+    {
+      "id": "tdd-q03",
+      "type": "multiple-choice",
+      "prompt": "Which desert in Chile is among the driest non-polar deserts?",
+      "options": [
+        "Kalahari",
+        "Atacama",
+        "Thar",
+        "Sonoran"
+      ],
+      "correctAnswer": "Atacama",
+      "hint": "Pacific side of South America.",
+      "explanation": "The Atacama is among Earth's driest non-polar deserts."
+    },
+    {
+      "id": "tdd-q04",
+      "type": "true-false",
+      "prompt": "The Sahel is a transition belt south of the Sahara.",
+      "correctAnswer": true,
+      "hint": "Semi-arid zone.",
+      "explanation": "The Sahel is a semi-arid transition region."
+    },
+    {
+      "id": "tdd-q05",
+      "type": "true-false",
+      "prompt": "All deserts are extremely hot all year.",
+      "correctAnswer": false,
+      "hint": "Cold deserts exist.",
+      "explanation": "Some deserts are cold or have strong seasonal variation."
+    },
+    {
+      "id": "tdd-q06",
+      "type": "short-answer",
+      "prompt": "Name one major desert in Australia.",
+      "correctAnswer": "Great Victoria Desert",
+      "hint": "Great Sandy and Simpson are also valid in real life.",
+      "explanation": "The Great Victoria Desert is one major Australian desert."
+    },
+    {
+      "id": "tdd-q07",
+      "type": "short-answer",
+      "prompt": "Which continent contains the Namib Desert?",
+      "correctAnswer": "Africa",
+      "hint": "Southwest Africa coast.",
+      "explanation": "The Namib is in Africa."
+    },
+    {
+      "id": "tdd-q08",
+      "type": "short-answer",
+      "prompt": "What is the broad climate type of most deserts?",
+      "correctAnswer": "Arid",
+      "hint": "Very low rainfall.",
+      "explanation": "Deserts are primarily arid climates."
+    }
+  ]
+}

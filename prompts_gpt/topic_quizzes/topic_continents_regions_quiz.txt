@@ -1,0 +1,88 @@
+{
+  "title": "Topic Quiz: Continents & Regions",
+  "description": "Continental map literacy and regional grouping practice.",
+  "questions": [
+    {
+      "id": "tcr-q01",
+      "type": "multiple-choice",
+      "prompt": "Which continent contains both Japan and India?",
+      "options": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "South America"
+      ],
+      "correctAnswer": "Asia",
+      "hint": "Both are in the same continent.",
+      "explanation": "Japan and India are in Asia."
+    },
+    {
+      "id": "tcr-q02",
+      "type": "multiple-choice",
+      "prompt": "Which region includes Norway, Sweden, and Denmark?",
+      "options": [
+        "Maghreb",
+        "Scandinavia",
+        "Balkans",
+        "Andes"
+      ],
+      "correctAnswer": "Scandinavia",
+      "hint": "Northern Europe.",
+      "explanation": "Scandinavia commonly includes Norway, Sweden, and Denmark."
+    },
+    {
+      "id": "tcr-q03",
+      "type": "multiple-choice",
+      "prompt": "Brazil belongs to which continent?",
+      "options": [
+        "North America",
+        "Africa",
+        "South America",
+        "Europe"
+      ],
+      "correctAnswer": "South America",
+      "hint": "Largest country there.",
+      "explanation": "Brazil is in South America."
+    },
+    {
+      "id": "tcr-q04",
+      "type": "true-false",
+      "prompt": "Africa has more recognized countries than any other continent.",
+      "correctAnswer": true,
+      "hint": "54-country clue.",
+      "explanation": "Africa has the highest number of recognized countries."
+    },
+    {
+      "id": "tcr-q05",
+      "type": "true-false",
+      "prompt": "Oceania is usually treated as a single large mainland with no islands.",
+      "correctAnswer": false,
+      "hint": "Pacific islands matter.",
+      "explanation": "Oceania includes Australia plus many island groups."
+    },
+    {
+      "id": "tcr-q06",
+      "type": "short-answer",
+      "prompt": "Name the continent that contains Canada, the U.S., and Mexico.",
+      "correctAnswer": "North America",
+      "hint": "One continent for all three.",
+      "explanation": "Canada, the U.S., and Mexico are in North America."
+    },
+    {
+      "id": "tcr-q07",
+      "type": "short-answer",
+      "prompt": "Which continent contains the Sahara Desert?",
+      "correctAnswer": "Africa",
+      "hint": "North Africa.",
+      "explanation": "The Sahara is in Africa."
+    },
+    {
+      "id": "tcr-q08",
+      "type": "short-answer",
+      "prompt": "Name one region of Europe often used in quizzes (example: Scandinavia).",
+      "correctAnswer": "Scandinavia",
+      "hint": "Balkans and Iberia are other valid real-world examples.",
+      "explanation": "Scandinavia is a standard European regional grouping."
+    }
+  ]
+}

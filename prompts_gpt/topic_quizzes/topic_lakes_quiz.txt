@@ -1,0 +1,88 @@
+{
+  "title": "Topic Quiz: Lakes of the World",
+  "description": "Freshwater and saline lake superlatives and locations.",
+  "questions": [
+    {
+      "id": "tlk-q01",
+      "type": "multiple-choice",
+      "prompt": "Which lake is the deepest freshwater lake by maximum depth?",
+      "options": [
+        "Lake Victoria",
+        "Lake Baikal",
+        "Lake Superior",
+        "Lake Titicaca"
+      ],
+      "correctAnswer": "Lake Baikal",
+      "hint": "Siberia.",
+      "explanation": "Lake Baikal is the deepest freshwater lake by maximum depth."
+    },
+    {
+      "id": "tlk-q02",
+      "type": "multiple-choice",
+      "prompt": "Which is Africa's largest lake by area?",
+      "options": [
+        "Lake Tanganyika",
+        "Lake Malawi",
+        "Lake Victoria",
+        "Lake Chad"
+      ],
+      "correctAnswer": "Lake Victoria",
+      "hint": "East Africa region.",
+      "explanation": "Lake Victoria is Africa's largest lake by area."
+    },
+    {
+      "id": "tlk-q03",
+      "type": "multiple-choice",
+      "prompt": "Lake Titicaca lies mainly between which two countries?",
+      "options": [
+        "Chile and Argentina",
+        "Peru and Bolivia",
+        "Brazil and Paraguay",
+        "Ecuador and Colombia"
+      ],
+      "correctAnswer": "Peru and Bolivia",
+      "hint": "Andes high-altitude lake.",
+      "explanation": "Lake Titicaca lies between Peru and Bolivia."
+    },
+    {
+      "id": "tlk-q04",
+      "type": "true-false",
+      "prompt": "The Dead Sea is famous for high salinity.",
+      "correctAnswer": true,
+      "hint": "Israel/Jordan region.",
+      "explanation": "The Dead Sea has very high salinity."
+    },
+    {
+      "id": "tlk-q05",
+      "type": "true-false",
+      "prompt": "Lake Baikal is in Africa.",
+      "correctAnswer": false,
+      "hint": "Russia clue.",
+      "explanation": "Lake Baikal is in Siberia, Russia."
+    },
+    {
+      "id": "tlk-q06",
+      "type": "short-answer",
+      "prompt": "Name one Great Lake shared by the U.S. and Canada.",
+      "correctAnswer": "Lake Superior",
+      "hint": "Michigan/Huron/Erie/Ontario are also valid in real life.",
+      "explanation": "Lake Superior is one of the Great Lakes."
+    },
+    {
+      "id": "tlk-q07",
+      "type": "short-answer",
+      "prompt": "Which Cambodian lake is known for strong seasonal expansion?",
+      "correctAnswer": "Tonle Sap",
+      "hint": "Mekong-linked system.",
+      "explanation": "Tonle Sap is known for seasonal size changes."
+    },
+    {
+      "id": "tlk-q08",
+      "type": "short-answer",
+      "prompt": "Name Europe's largest lake by area.",
+      "correctAnswer": "Lake Ladoga",
+      "hint": "In Russia.",
+      "explanation": "Lake Ladoga is Europe's largest lake by area."
+    }
+  ]
+}

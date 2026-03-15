@@ -1,0 +1,176 @@
+{
+  "title": "Political Geography: Regions, Borders, Landlocked States",
+  "description": "Political map literacy including regions and border logic.",
+  "questions": [
+    {
+      "id": "pol-q01",
+      "type": "multiple-choice",
+      "prompt": "Which country is a microstate inside Italy?",
+      "options": [
+        "Andorra",
+        "San Marino",
+        "Monaco",
+        "Liechtenstein"
+      ],
+      "correctAnswer": "San Marino",
+      "hint": "Entirely surrounded by Italy.",
+      "explanation": "San Marino is an enclaved microstate within Italy."
+    },
+    {
+      "id": "pol-q02",
+      "type": "multiple-choice",
+      "prompt": "Which country is NOT landlocked?",
+      "options": [
+        "Niger",
+        "Chad",
+        "Mali",
+        "Ghana"
+      ],
+      "correctAnswer": "Ghana",
+      "hint": "One has Atlantic coastline.",
+      "explanation": "Ghana has a coast on the Gulf of Guinea."
+    },
+    {
+      "id": "pol-q03",
+      "type": "multiple-choice",
+      "prompt": "Which strait separates Africa from Europe at its narrowest point?",
+      "options": [
+        "Bering Strait",
+        "Strait of Gibraltar",
+        "Strait of Malacca",
+        "Bosporus"
+      ],
+      "correctAnswer": "Strait of Gibraltar",
+      "hint": "Spain and Morocco face each other there.",
+      "explanation": "The Strait of Gibraltar links the Atlantic and Mediterranean."
+    },
+    {
+      "id": "pol-q04",
+      "type": "multiple-choice",
+      "prompt": "Which region includes countries like Sweden, Norway, and Denmark?",
+      "options": [
+        "Balkans",
+        "Scandinavia",
+        "Iberia",
+        "Maghreb"
+      ],
+      "correctAnswer": "Scandinavia",
+      "hint": "Northern Europe grouping.",
+      "explanation": "Scandinavia commonly refers to Denmark, Norway, and Sweden."
+    },
+    {
+      "id": "pol-q05",
+      "type": "true-false",
+      "prompt": "Kazakhstan is a transcontinental country linked to both Europe and Asia definitions.",
+      "correctAnswer": true,
+      "hint": "Boundary definitions matter.",
+      "explanation": "Kazakhstan is often considered transcontinental."
+    },
+    {
+      "id": "pol-q06",
+      "type": "true-false",
+      "prompt": "Bolivia has direct coastline on the Pacific Ocean today.",
+      "correctAnswer": false,
+      "hint": "Landlocked now.",
+      "explanation": "Bolivia is currently landlocked."
+    },
+    {
+      "id": "pol-q07",
+      "type": "true-false",
+      "prompt": "Lesotho is entirely surrounded by South Africa.",
+      "correctAnswer": true,
+      "hint": "It is an enclave state.",
+      "explanation": "Lesotho is enclaved within South Africa."
+    },
+    {
+      "id": "pol-q08",
+      "type": "short-answer",
+      "prompt": "Name one country in the Iberian Peninsula.",
+      "correctAnswer": "Spain",
+      "hint": "Portugal is also valid in real life.",
+      "explanation": "Spain is one country of the Iberian Peninsula."
+    },
+    {
+      "id": "pol-q09",
+      "type": "short-answer",
+      "prompt": "What is the capital of the European Union host country Belgium?",
+      "correctAnswer": "Brussels",
+      "hint": "EU institutions are based there.",
+      "explanation": "Brussels is the capital of Belgium."
+    },
+    {
+      "id": "pol-q10",
+      "type": "short-answer",
+      "prompt": "Name the country that shares the longest land border with the United States.",
+      "correctAnswer": "Canada",
+      "hint": "Northern neighbor.",
+      "explanation": "Canada shares the longest land border with the U.S."
+    },
+    {
+      "id": "pol-q11",
+      "type": "multiple-choice",
+      "prompt": "Which country is an enclave entirely surrounded by South Africa?",
+      "options": [
+        "Eswatini",
+        "Lesotho",
+        "Botswana",
+        "Namibia"
+      ],
+      "correctAnswer": "Lesotho",
+      "hint": "Southern Africa enclave state.",
+      "explanation": "Lesotho is fully surrounded by South Africa."
+    },
+    {
+      "id": "pol-q12",
+      "type": "multiple-choice",
+      "prompt": "Which country controls the Panama Canal zone as a sovereign state today?",
+      "options": [
+        "Costa Rica",
+        "Colombia",
+        "Panama",
+        "Mexico"
+      ],
+      "correctAnswer": "Panama",
+      "hint": "Country of the same name as the canal.",
+      "explanation": "Panama is the sovereign country where the canal is located."
+    },
+    {
+      "id": "pol-q13",
+      "type": "multiple-choice",
+      "prompt": "Which pair of countries shares the Korean Peninsula?",
+      "options": [
+        "China and Mongolia",
+        "North Korea and South Korea",
+        "Japan and South Korea",
+        "Russia and China"
+      ],
+      "correctAnswer": "North Korea and South Korea",
+      "hint": "Two states on one peninsula.",
+      "explanation": "The Korean Peninsula is divided between North and South Korea."
+    },
+    {
+      "id": "pol-q14",
+      "type": "true-false",
+      "prompt": "Australia is both a country and a continent region anchor in Oceania.",
+      "correctAnswer": true,
+      "hint": "Same name for country and continental landmass context.",
+      "explanation": "Australia is a sovereign country and the major continental landmass in Oceania."
+    },
+    {
+      "id": "pol-q15",
+      "type": "short-answer",
+      "prompt": "Name the microstate enclaved within Rome, Italy.",
+      "correctAnswer": "Vatican City",
+      "hint": "Seat of the Roman Catholic Church.",
+      "explanation": "Vatican City is an independent microstate within Rome."
+    },
+    {
+      "id": "pol-q16",
+      "type": "short-answer",
+      "prompt": "Which strait separates Asia from North America?",
+      "correctAnswer": "Bering Strait",
+      "hint": "Between Alaska and Russia.",
+      "explanation": "The Bering Strait separates Asia and North America."
+    }
+  ]
+}

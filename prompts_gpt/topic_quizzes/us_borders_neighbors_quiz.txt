@@ -1,0 +1,230 @@
+{
+  "title": "U.S. State Borders & Neighbor Logic Quiz",
+  "description": "State-to-state border relationships and map adjacency practice.",
+  "questions": [
+    {
+      "id": "usbor-q01",
+      "type": "multiple-choice",
+      "prompt": "Which state borders both Oregon and Nevada?",
+      "options": [
+        "Washington",
+        "California",
+        "Idaho",
+        "Utah"
+      ],
+      "correctAnswer": "California",
+      "hint": "West coast adjacency clue.",
+      "explanation": "California borders both Oregon and Nevada."
+    },
+    {
+      "id": "usbor-q02",
+      "type": "multiple-choice",
+      "prompt": "Which state does NOT border Texas?",
+      "options": [
+        "New Mexico",
+        "Oklahoma",
+        "Arkansas",
+        "Kansas"
+      ],
+      "correctAnswer": "Kansas",
+      "hint": "Texas border set.",
+      "explanation": "Texas borders NM, OK, AR, and LA, but not Kansas."
+    },
+    {
+      "id": "usbor-q03",
+      "type": "multiple-choice",
+      "prompt": "Which state borders both New York and Pennsylvania?",
+      "options": [
+        "Ohio",
+        "New Jersey",
+        "Vermont",
+        "Maine"
+      ],
+      "correctAnswer": "New Jersey",
+      "hint": "Mid-Atlantic adjacency.",
+      "explanation": "New Jersey borders both New York and Pennsylvania."
+    },
+    {
+      "id": "usbor-q04",
+      "type": "multiple-choice",
+      "prompt": "Which state borders the most other U.S. states (tie commonly cited)?",
+      "options": [
+        "Colorado",
+        "Tennessee",
+        "Missouri",
+        "Maine"
+      ],
+      "correctAnswer": "Tennessee",
+      "hint": "High-adjacency state clue.",
+      "explanation": "Tennessee is commonly cited among states with the most borders."
+    },
+    {
+      "id": "usbor-q05",
+      "type": "multiple-choice",
+      "prompt": "Florida borders how many U.S. states?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "2",
+      "hint": "Georgia and Alabama.",
+      "explanation": "Florida borders Georgia and Alabama."
+    },
+    {
+      "id": "usbor-q06",
+      "type": "multiple-choice",
+      "prompt": "Which state is directly north of California?",
+      "options": [
+        "Washington",
+        "Oregon",
+        "Nevada",
+        "Idaho"
+      ],
+      "correctAnswer": "Oregon",
+      "hint": "West coast order.",
+      "explanation": "Oregon lies directly north of California."
+    },
+    {
+      "id": "usbor-q07",
+      "type": "multiple-choice",
+      "prompt": "Which state borders both Washington and Oregon?",
+      "options": [
+        "Montana",
+        "Nevada",
+        "Idaho",
+        "Wyoming"
+      ],
+      "correctAnswer": "Idaho",
+      "hint": "Pacific NW inland state.",
+      "explanation": "Idaho borders both Washington and Oregon."
+    },
+    {
+      "id": "usbor-q08",
+      "type": "multiple-choice",
+      "prompt": "Which state borders both Arizona and Utah?",
+      "options": [
+        "Colorado",
+        "New Mexico",
+        "Nevada",
+        "California"
+      ],
+      "correctAnswer": "Colorado",
+      "hint": "Four Corners logic.",
+      "explanation": "Colorado borders both Arizona and Utah at Four Corners."
+    },
+    {
+      "id": "usbor-q09",
+      "type": "multiple-choice",
+      "prompt": "Which state borders only one other U.S. state (mainland case)?",
+      "options": [
+        "Maine",
+        "Florida",
+        "Washington",
+        "South Carolina"
+      ],
+      "correctAnswer": "Maine",
+      "hint": "New England tip clue.",
+      "explanation": "Maine borders only New Hampshire among U.S. states."
+    },
+    {
+      "id": "usbor-q10",
+      "type": "multiple-choice",
+      "prompt": "Which state borders Canada and also the Atlantic Ocean?",
+      "options": [
+        "Vermont",
+        "Montana",
+        "Maine",
+        "North Dakota"
+      ],
+      "correctAnswer": "Maine",
+      "hint": "Northeast corner clue.",
+      "explanation": "Maine borders Canada and the Atlantic."
+    },
+    {
+      "id": "usbor-q11",
+      "type": "multiple-choice",
+      "prompt": "Which state sits between California and Texas in the southwest?",
+      "options": [
+        "Colorado",
+        "Arizona",
+        "Utah",
+        "Kansas"
+      ],
+      "correctAnswer": "Arizona",
+      "hint": "Interstate location.",
+      "explanation": "Arizona lies between California and New Mexico on the way to Texas."
+    },
+    {
+      "id": "usbor-q12",
+      "type": "multiple-choice",
+      "prompt": "Which pair shares a long border?",
+      "options": [
+        "California and Florida",
+        "Montana and Idaho",
+        "Maine and Texas",
+        "Nevada and Georgia"
+      ],
+      "correctAnswer": "Montana and Idaho",
+      "hint": "Mountain West neighbors.",
+      "explanation": "Montana and Idaho share a long state border."
+    },
+    {
+      "id": "usbor-q13",
+      "type": "multiple-choice",
+      "prompt": "Which state borders both the Gulf of Mexico and the Atlantic Ocean?",
+      "options": [
+        "Texas",
+        "Florida",
+        "Alabama",
+        "Mississippi"
+      ],
+      "correctAnswer": "Florida",
+      "hint": "Peninsula clue.",
+      "explanation": "Florida borders both the Gulf and Atlantic."
+    },
+    {
+      "id": "usbor-q14",
+      "type": "multiple-choice",
+      "prompt": "Which state borders both Colorado and Mexico?",
+      "options": [
+        "Arizona",
+        "Utah",
+        "Nevada",
+        "Kansas"
+      ],
+      "correctAnswer": "Arizona",
+      "hint": "Southwest border logic.",
+      "explanation": "Arizona borders Colorado and Mexico."
+    },
+    {
+      "id": "usbor-q15",
+      "type": "multiple-choice",
+      "prompt": "Which state borders both Iowa and Missouri?",
+      "options": [
+        "Illinois",
+        "Minnesota",
+        "Wisconsin",
+        "Michigan"
+      ],
+      "correctAnswer": "Illinois",
+      "hint": "Mississippi corridor clue.",
+      "explanation": "Illinois borders both Iowa and Missouri."
+    },
+    {
+      "id": "usbor-q16",
+      "type": "multiple-choice",
+      "prompt": "Which state borders the greatest number of Great Lakes?",
+      "options": [
+        "Michigan",
+        "Wisconsin",
+        "Ohio",
+        "New York"
+      ],
+      "correctAnswer": "Michigan",
+      "hint": "Peninsulas + lakes clue.",
+      "explanation": "Michigan borders four of the five Great Lakes."
+    }
+  ]
+}

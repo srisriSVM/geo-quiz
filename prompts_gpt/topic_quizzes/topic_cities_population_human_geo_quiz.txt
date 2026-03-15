@@ -1,0 +1,88 @@
+{
+  "title": "Topic Quiz: Cities, Population & Human Geography",
+  "description": "Urbanization, density, migration, and language/religion patterns.",
+  "questions": [
+    {
+      "id": "tcp-q01",
+      "type": "multiple-choice",
+      "prompt": "Which city-region is among the world's largest urban agglomerations?",
+      "options": [
+        "Tokyo",
+        "Canberra",
+        "Reykjavik",
+        "Hobart"
+      ],
+      "correctAnswer": "Tokyo",
+      "hint": "Japan metro giant.",
+      "explanation": "Tokyo is one of the world's largest metro areas."
+    },
+    {
+      "id": "tcp-q02",
+      "type": "multiple-choice",
+      "prompt": "Which country is the most populous in Africa?",
+      "options": [
+        "Egypt",
+        "Nigeria",
+        "Ethiopia",
+        "South Africa"
+      ],
+      "correctAnswer": "Nigeria",
+      "hint": "West Africa.",
+      "explanation": "Nigeria has the largest population in Africa."
+    },
+    {
+      "id": "tcp-q03",
+      "type": "multiple-choice",
+      "prompt": "Urbanization means:",
+      "options": [
+        "More people living in cities",
+        "Only population decline",
+        "Only rural farming growth",
+        "No migration at all"
+      ],
+      "correctAnswer": "More people living in cities",
+      "hint": "City share rises.",
+      "explanation": "Urbanization is the increase in people living in urban areas."
+    },
+    {
+      "id": "tcp-q04",
+      "type": "true-false",
+      "prompt": "Population density means population divided by area.",
+      "correctAnswer": true,
+      "hint": "People per sq km.",
+      "explanation": "That is the standard population density formula."
+    },
+    {
+      "id": "tcp-q05",
+      "type": "true-false",
+      "prompt": "All megacities are located in Europe.",
+      "correctAnswer": false,
+      "hint": "Asia has many.",
+      "explanation": "Megacities are distributed across multiple continents."
+    },
+    {
+      "id": "tcp-q06",
+      "type": "short-answer",
+      "prompt": "Name one country in South Asia with very high population density.",
+      "correctAnswer": "Bangladesh",
+      "hint": "Delta country.",
+      "explanation": "Bangladesh is among the world's most densely populated countries."
+    },
+    {
+      "id": "tcp-q07",
+      "type": "short-answer",
+      "prompt": "What is cross-border movement of people called?",
+      "correctAnswer": "international migration",
+      "hint": "Not internal migration.",
+      "explanation": "Cross-border human movement is international migration."
+    },
+    {
+      "id": "tcp-q08",
+      "type": "short-answer",
+      "prompt": "Name one major city in Brazil.",
+      "correctAnswer": "Sao Paulo",
+      "hint": "Rio de Janeiro is also valid in real life.",
+      "explanation": "Sao Paulo is one of Brazil's major cities."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "title": "U.S. States & Capitals Quiz",
+  "description": "State-capital mastery for competitive geography practice.",
+  "questions": [
+    {
+      "id": "uscap-q01",
+      "type": "multiple-choice",
+      "prompt": "Capital of California?",
+      "options": [
+        "Los Angeles",
+        "San Diego",
+        "Sacramento",
+        "San Francisco"
+      ],
+      "correctAnswer": "Sacramento",
+      "hint": "Not the largest city.",
+      "explanation": "Sacramento is the capital of California."
+    },
+    {
+      "id": "uscap-q02",
+      "type": "multiple-choice",
+      "prompt": "Capital of Texas?",
+      "options": [
+        "Houston",
+        "Austin",
+        "Dallas",
+        "San Antonio"
+      ],
+      "correctAnswer": "Austin",
+      "hint": "Central Texas.",
+      "explanation": "Austin is the capital of Texas."
+    },
+    {
+      "id": "uscap-q03",
+      "type": "multiple-choice",
+      "prompt": "Capital of New York state?",
+      "options": [
+        "New York City",
+        "Albany",
+        "Buffalo",
+        "Rochester"
+      ],
+      "correctAnswer": "Albany",
+      "hint": "State capital is not NYC.",
+      "explanation": "Albany is New York state capital."
+    },
+    {
+      "id": "uscap-q04",
+      "type": "multiple-choice",
+      "prompt": "Capital of Florida?",
+      "options": [
+        "Miami",
+        "Orlando",
+        "Tallahassee",
+        "Tampa"
+      ],
+      "correctAnswer": "Tallahassee",
+      "hint": "Panhandle location.",
+      "explanation": "Tallahassee is the capital of Florida."
+    },
+    {
+      "id": "uscap-q05",
+      "type": "multiple-choice",
+      "prompt": "Capital of Illinois?",
+      "options": [
+        "Chicago",
+        "Springfield",
+        "Peoria",
+        "Rockford"
+      ],
+      "correctAnswer": "Springfield",
+      "hint": "Lincoln association.",
+      "explanation": "Springfield is Illinois capital."
+    },
+    {
+      "id": "uscap-q06",
+      "type": "multiple-choice",
+      "prompt": "Capital of Ohio?",
+      "options": [
+        "Cleveland",
+        "Columbus",
+        "Cincinnati",
+        "Toledo"
+      ],
+      "correctAnswer": "Columbus",
+      "hint": "Central Ohio.",
+      "explanation": "Columbus is Ohio's capital."
+    },
+    {
+      "id": "uscap-q07",
+      "type": "multiple-choice",
+      "prompt": "Capital of Washington state?",
+      "options": [
+        "Seattle",
+        "Spokane",
+        "Olympia",
+        "Tacoma"
+      ],
+      "correctAnswer": "Olympia",
+      "hint": "Puget Sound region.",
+      "explanation": "Olympia is Washington state capital."
+    },
+    {
+      "id": "uscap-q08",
+      "type": "multiple-choice",
+      "prompt": "Capital of Massachusetts?",
+      "options": [
+        "Boston",
+        "Worcester",
+        "Springfield",
+        "Cambridge"
+      ],
+      "correctAnswer": "Boston",
+      "hint": "Largest city and capital.",
+      "explanation": "Boston is Massachusetts capital."
+    },
+    {
+      "id": "uscap-q09",
+      "type": "multiple-choice",
+      "prompt": "Capital of Colorado?",
+      "options": [
+        "Denver",
+        "Boulder",
+        "Colorado Springs",
+        "Fort Collins"
+      ],
+      "correctAnswer": "Denver",
+      "hint": "Mile High City.",
+      "explanation": "Denver is Colorado's capital."
+    },
+    {
+      "id": "uscap-q10",
+      "type": "multiple-choice",
+      "prompt": "Capital of Arizona?",
+      "options": [
+        "Tucson",
+        "Phoenix",
+        "Flagstaff",
+        "Mesa"
+      ],
+      "correctAnswer": "Phoenix",
+      "hint": "Largest AZ city too.",
+      "explanation": "Phoenix is Arizona's capital."
+    },
+    {
+      "id": "uscap-q11",
+      "type": "multiple-choice",
+      "prompt": "Capital of Georgia?",
+      "options": [
+        "Savannah",
+        "Atlanta",
+        "Augusta",
+        "Athens"
+      ],
+      "correctAnswer": "Atlanta",
+      "hint": "Major metro.",
+      "explanation": "Atlanta is Georgia's capital."
+    },
+    {
+      "id": "uscap-q12",
+      "type": "multiple-choice",
+      "prompt": "Capital of Louisiana?",
+      "options": [
+        "New Orleans",
+        "Baton Rouge",
+        "Shreveport",
+        "Lafayette"
+      ],
+      "correctAnswer": "Baton Rouge",
+      "hint": "Mississippi corridor state.",
+      "explanation": "Baton Rouge is Louisiana capital."
+    },
+    {
+      "id": "uscap-q13",
+      "type": "multiple-choice",
+      "prompt": "Capital of Alaska?",
+      "options": [
+        "Anchorage",
+        "Juneau",
+        "Fairbanks",
+        "Nome"
+      ],
+      "correctAnswer": "Juneau",
+      "hint": "Southeast Alaska.",
+      "explanation": "Juneau is Alaska's capital."
+    },
+    {
+      "id": "uscap-q14",
+      "type": "multiple-choice",
+      "prompt": "Capital of Hawaii?",
+      "options": [
+        "Hilo",
+        "Honolulu",
+        "Maui",
+        "Kailua"
+      ],
+      "correctAnswer": "Honolulu",
+      "hint": "Oahu island.",
+      "explanation": "Honolulu is Hawaii's capital."
+    },
+    {
+      "id": "uscap-q15",
+      "type": "multiple-choice",
+      "prompt": "Capital of Pennsylvania?",
+      "options": [
+        "Philadelphia",
+        "Pittsburgh",
+        "Harrisburg",
+        "Erie"
+      ],
+      "correctAnswer": "Harrisburg",
+      "hint": "Susquehanna River city.",
+      "explanation": "Harrisburg is Pennsylvania capital."
+    },
+    {
+      "id": "uscap-q16",
+      "type": "multiple-choice",
+      "prompt": "Capital of Michigan?",
+      "options": [
+        "Detroit",
+        "Lansing",
+        "Grand Rapids",
+        "Ann Arbor"
+      ],
+      "correctAnswer": "Lansing",
+      "hint": "Not Detroit.",
+      "explanation": "Lansing is Michigan's capital."
+    },
+    {
+      "id": "uscap-q17",
+      "type": "multiple-choice",
+      "prompt": "Capital of Nevada?",
+      "options": [
+        "Las Vegas",
+        "Reno",
+        "Carson City",
+        "Elko"
+      ],
+      "correctAnswer": "Carson City",
+      "hint": "Near Sierra foothills.",
+      "explanation": "Carson City is Nevada's capital."
+    },
+    {
+      "id": "uscap-q18",
+      "type": "multiple-choice",
+      "prompt": "Capital of Virginia?",
+      "options": [
+        "Richmond",
+        "Norfolk",
+        "Arlington",
+        "Virginia Beach"
+      ],
+      "correctAnswer": "Richmond",
+      "hint": "Historic capital city.",
+      "explanation": "Richmond is Virginia's capital."
+    },
+    {
+      "id": "uscap-q19",
+      "type": "multiple-choice",
+      "prompt": "Capital of New Jersey?",
+      "options": [
+        "Newark",
+        "Trenton",
+        "Jersey City",
+        "Atlantic City"
+      ],
+      "correctAnswer": "Trenton",
+      "hint": "Delaware River city.",
+      "explanation": "Trenton is New Jersey's capital."
+    },
+    {
+      "id": "uscap-q20",
+      "type": "multiple-choice",
+      "prompt": "Capital of Maine?",
+      "options": [
+        "Portland",
+        "Bangor",
+        "Augusta",
+        "Bar Harbor"
+      ],
+      "correctAnswer": "Augusta",
+      "hint": "Kennebec River city.",
+      "explanation": "Augusta is Maine's capital."
+    }
+  ]
+}

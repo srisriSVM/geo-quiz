@@ -1,0 +1,342 @@
+{
+  "title": "Continent Quiz: South America (Multiple Choice)",
+  "description": "South America-focused Geo Bee prep with tap-friendly multiple-choice questions.",
+  "questions": [
+    {
+      "id": "sam-q01",
+      "type": "multiple-choice",
+      "prompt": "Which mountain range runs along western South America?",
+      "options": [
+        "Rockies",
+        "Andes",
+        "Alps",
+        "Atlas"
+      ],
+      "correctAnswer": "Andes",
+      "hint": "Western spine clue.",
+      "explanation": "The Andes run along western South America."
+    },
+    {
+      "id": "sam-q02",
+      "type": "multiple-choice",
+      "prompt": "Which is the largest country in South America by area?",
+      "options": [
+        "Argentina",
+        "Peru",
+        "Brazil",
+        "Chile"
+      ],
+      "correctAnswer": "Brazil",
+      "hint": "Area superlative.",
+      "explanation": "Brazil is South America's largest country by area."
+    },
+    {
+      "id": "sam-q03",
+      "type": "multiple-choice",
+      "prompt": "The Amazon Basin is mainly associated with:",
+      "options": [
+        "Europe",
+        "South America",
+        "Africa",
+        "Oceania"
+      ],
+      "correctAnswer": "South America",
+      "hint": "Rainforest clue.",
+      "explanation": "The Amazon Basin is in South America."
+    },
+    {
+      "id": "sam-q04",
+      "type": "multiple-choice",
+      "prompt": "Which desert in Chile is among the driest non-polar deserts?",
+      "options": [
+        "Namib",
+        "Atacama",
+        "Kalahari",
+        "Arabian"
+      ],
+      "correctAnswer": "Atacama",
+      "hint": "Pacific coast desert.",
+      "explanation": "The Atacama is among Earth's driest non-polar deserts."
+    },
+    {
+      "id": "sam-q05",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Argentina?",
+      "options": [
+        "Santiago",
+        "Lima",
+        "Buenos Aires",
+        "Quito"
+      ],
+      "correctAnswer": "Buenos Aires",
+      "hint": "Rio de la Plata city.",
+      "explanation": "Buenos Aires is Argentina's capital."
+    },
+    {
+      "id": "sam-q06",
+      "type": "multiple-choice",
+      "prompt": "Lake Titicaca lies between:",
+      "options": [
+        "Peru and Bolivia",
+        "Chile and Argentina",
+        "Brazil and Paraguay",
+        "Ecuador and Colombia"
+      ],
+      "correctAnswer": "Peru and Bolivia",
+      "hint": "High-altitude lake clue.",
+      "explanation": "Lake Titicaca lies between Peru and Bolivia."
+    },
+    {
+      "id": "sam-q07",
+      "type": "multiple-choice",
+      "prompt": "Machu Picchu is located in:",
+      "options": [
+        "Bolivia",
+        "Peru",
+        "Chile",
+        "Uruguay"
+      ],
+      "correctAnswer": "Peru",
+      "hint": "Inca site.",
+      "explanation": "Machu Picchu is in Peru."
+    },
+    {
+      "id": "sam-q08",
+      "type": "multiple-choice",
+      "prompt": "The Pampas are best known as:",
+      "options": [
+        "Dense rainforest",
+        "Fertile grasslands",
+        "Polar tundra",
+        "Volcanic islands"
+      ],
+      "correctAnswer": "Fertile grasslands",
+      "hint": "Argentina-Uruguay clue.",
+      "explanation": "The Pampas are fertile grasslands in the Southern Cone."
+    },
+    {
+      "id": "sam-q09",
+      "type": "multiple-choice",
+      "prompt": "Which famous waterfall system lies on the Brazil-Argentina border region?",
+      "options": [
+        "Niagara Falls",
+        "Victoria Falls",
+        "Iguazu Falls",
+        "Angel Falls"
+      ],
+      "correctAnswer": "Iguazu Falls",
+      "hint": "Border waterfall clue.",
+      "explanation": "Iguazu Falls is in the Brazil-Argentina border region."
+    },
+    {
+      "id": "sam-q10",
+      "type": "multiple-choice",
+      "prompt": "Which ocean borders most of eastern South America?",
+      "options": [
+        "Indian",
+        "Pacific",
+        "Atlantic",
+        "Arctic"
+      ],
+      "correctAnswer": "Atlantic",
+      "hint": "Brazil-facing coast.",
+      "explanation": "Most eastern South American coastline faces the Atlantic."
+    },
+    {
+      "id": "sam-q11",
+      "type": "multiple-choice",
+      "prompt": "What is the capital of Chile?",
+      "options": [
+        "Lima",
+        "Santiago",
+        "Bogota",
+        "Caracas"
+      ],
+      "correctAnswer": "Santiago",
+      "hint": "Andes-side capital.",
+      "explanation": "Santiago is Chile's capital."
+    },
+    {
+      "id": "sam-q12",
+      "type": "multiple-choice",
+      "prompt": "The Galapagos Islands belong to which country?",
+      "options": [
+        "Peru",
+        "Ecuador",
+        "Colombia",
+        "Brazil"
+      ],
+      "correctAnswer": "Ecuador",
+      "hint": "Pacific biogeography clue.",
+      "explanation": "The Galapagos are part of Ecuador."
+    },
+    {
+      "id": "sam-q13",
+      "type": "multiple-choice",
+      "prompt": "Which country has Lima as its capital?",
+      "options": [
+        "Peru",
+        "Chile",
+        "Ecuador",
+        "Bolivia"
+      ],
+      "correctAnswer": "Peru",
+      "hint": "Andean capital clue.",
+      "explanation": "Lima is the capital of Peru."
+    },
+    {
+      "id": "sam-q14",
+      "type": "multiple-choice",
+      "prompt": "Which river is a major tributary of the Amazon?",
+      "options": [
+        "Parana",
+        "Madeira",
+        "Danube",
+        "Nile"
+      ],
+      "correctAnswer": "Madeira",
+      "hint": "Amazon network clue.",
+      "explanation": "The Madeira is a major Amazon tributary."
+    },
+    {
+      "id": "sam-q15",
+      "type": "multiple-choice",
+      "prompt": "Which country has Santiago as capital?",
+      "options": [
+        "Argentina",
+        "Uruguay",
+        "Chile",
+        "Paraguay"
+      ],
+      "correctAnswer": "Chile",
+      "hint": "Pacific-side capital.",
+      "explanation": "Santiago is the capital of Chile."
+    },
+    {
+      "id": "sam-q16",
+      "type": "multiple-choice",
+      "prompt": "The city of Quito is capital of:",
+      "options": [
+        "Peru",
+        "Ecuador",
+        "Colombia",
+        "Venezuela"
+      ],
+      "correctAnswer": "Ecuador",
+      "hint": "Andean equatorial capital.",
+      "explanation": "Quito is Ecuador's capital."
+    },
+    {
+      "id": "sam-q17",
+      "type": "multiple-choice",
+      "prompt": "Which is a landlocked country in South America?",
+      "options": [
+        "Chile",
+        "Uruguay",
+        "Bolivia",
+        "Ecuador"
+      ],
+      "correctAnswer": "Bolivia",
+      "hint": "No direct sea access.",
+      "explanation": "Bolivia is landlocked."
+    },
+    {
+      "id": "sam-q18",
+      "type": "multiple-choice",
+      "prompt": "The Parana River is part of which basin system?",
+      "options": [
+        "Amazon Basin",
+        "La Plata Basin",
+        "Orinoco Basin",
+        "Magdalena Basin"
+      ],
+      "correctAnswer": "La Plata Basin",
+      "hint": "Southern river network.",
+      "explanation": "The Parana is a core river in the La Plata system."
+    },
+    {
+      "id": "sam-q19",
+      "type": "multiple-choice",
+      "prompt": "Which country has Bogota as capital?",
+      "options": [
+        "Venezuela",
+        "Colombia",
+        "Peru",
+        "Brazil"
+      ],
+      "correctAnswer": "Colombia",
+      "hint": "Northern Andes capital.",
+      "explanation": "Bogota is the capital of Colombia."
+    },
+    {
+      "id": "sam-q20",
+      "type": "multiple-choice",
+      "prompt": "Angel Falls is in which country?",
+      "options": [
+        "Brazil",
+        "Venezuela",
+        "Peru",
+        "Chile"
+      ],
+      "correctAnswer": "Venezuela",
+      "hint": "Tepui landmark clue.",
+      "explanation": "Angel Falls is in Venezuela."
+    },
+    {
+      "id": "sam-q21",
+      "type": "multiple-choice",
+      "prompt": "Which ocean borders western South America?",
+      "options": [
+        "Atlantic Ocean",
+        "Pacific Ocean",
+        "Indian Ocean",
+        "Arctic Ocean"
+      ],
+      "correctAnswer": "Pacific Ocean",
+      "hint": "Chile-Peru coastline.",
+      "explanation": "Western South America borders the Pacific Ocean."
+    },
+    {
+      "id": "sam-q22",
+      "type": "multiple-choice",
+      "prompt": "Which country has Montevideo as capital?",
+      "options": [
+        "Paraguay",
+        "Uruguay",
+        "Argentina",
+        "Bolivia"
+      ],
+      "correctAnswer": "Uruguay",
+      "hint": "Southern cone capital.",
+      "explanation": "Montevideo is the capital of Uruguay."
+    },
+    {
+      "id": "sam-q23",
+      "type": "multiple-choice",
+      "prompt": "The Orinoco River is mainly associated with:",
+      "options": [
+        "Chile and Peru",
+        "Venezuela and Colombia",
+        "Argentina and Uruguay",
+        "Ecuador and Bolivia"
+      ],
+      "correctAnswer": "Venezuela and Colombia",
+      "hint": "Northern basin clue.",
+      "explanation": "The Orinoco basin is mainly in Venezuela and Colombia."
+    },
+    {
+      "id": "sam-q24",
+      "type": "multiple-choice",
+      "prompt": "Which region is known for major glaciers in southern South America?",
+      "options": [
+        "Amazonia",
+        "Patagonia",
+        "Altiplano",
+        "Gran Chaco"
+      ],
+      "correctAnswer": "Patagonia",
+      "hint": "Southern extreme landscape.",
+      "explanation": "Patagonia includes major glacial and cold steppe landscapes."
+    }
+  ]
+}

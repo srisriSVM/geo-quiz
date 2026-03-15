@@ -1,0 +1,88 @@
+{
+  "title": "Topic Quiz: Mountain Ranges & Peaks",
+  "description": "Major mountain systems, peak superlatives, and region clues.",
+  "questions": [
+    {
+      "id": "tmp-q01",
+      "type": "multiple-choice",
+      "prompt": "Which is the highest mountain above sea level?",
+      "options": [
+        "K2",
+        "Mount Everest",
+        "Denali",
+        "Mont Blanc"
+      ],
+      "correctAnswer": "Mount Everest",
+      "hint": "Himalaya.",
+      "explanation": "Mount Everest is the highest above sea level."
+    },
+    {
+      "id": "tmp-q02",
+      "type": "multiple-choice",
+      "prompt": "The Alps are mainly located on which continent?",
+      "options": [
+        "Asia",
+        "Africa",
+        "Europe",
+        "North America"
+      ],
+      "correctAnswer": "Europe",
+      "hint": "France-Switzerland-Italy zone.",
+      "explanation": "The Alps are in Europe."
+    },
+    {
+      "id": "tmp-q03",
+      "type": "multiple-choice",
+      "prompt": "Which range is South America's longest mountain chain?",
+      "options": [
+        "Rockies",
+        "Andes",
+        "Urals",
+        "Atlas"
+      ],
+      "correctAnswer": "Andes",
+      "hint": "Western spine.",
+      "explanation": "The Andes are South America's major mountain chain."
+    },
+    {
+      "id": "tmp-q04",
+      "type": "true-false",
+      "prompt": "The Atlas Mountains are in North Africa.",
+      "correctAnswer": true,
+      "hint": "Morocco-Algeria area.",
+      "explanation": "The Atlas Mountains are in North Africa."
+    },
+    {
+      "id": "tmp-q05",
+      "type": "true-false",
+      "prompt": "Kilimanjaro is in Europe.",
+      "correctAnswer": false,
+      "hint": "East Africa peak.",
+      "explanation": "Kilimanjaro is in Tanzania, Africa."
+    },
+    {
+      "id": "tmp-q06",
+      "type": "short-answer",
+      "prompt": "Name one country crossed by the Himalaya.",
+      "correctAnswer": "Nepal",
+      "hint": "India and Bhutan are also valid in real life.",
+      "explanation": "Nepal is one key Himalayan country."
+    },
+    {
+      "id": "tmp-q07",
+      "type": "short-answer",
+      "prompt": "Which mountain range separates much of France and Spain?",
+      "correctAnswer": "Pyrenees",
+      "hint": "Iberia boundary.",
+      "explanation": "The Pyrenees form much of the France-Spain boundary."
+    },
+    {
+      "id": "tmp-q08",
+      "type": "short-answer",
+      "prompt": "Name the major mountain range along western North America.",
+      "correctAnswer": "Rockies",
+      "hint": "Canada-U.S. chain.",
+      "explanation": "The Rocky Mountains are a major western North American range."
+    }
+  ]
+}

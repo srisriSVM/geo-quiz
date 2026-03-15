@@ -1,0 +1,176 @@
+{
+  "title": "Themed Geo Bee Drills: Top 10s & Rapid Fire",
+  "description": "Mixed drill style with top-lists, river-city links, and fast map facts.",
+  "questions": [
+    {
+      "id": "drill-q01",
+      "type": "multiple-choice",
+      "prompt": "In common global rankings, which river is usually listed among the top longest rivers?",
+      "options": [
+        "Danube",
+        "Nile",
+        "Rhine",
+        "Seine"
+      ],
+      "correctAnswer": "Nile",
+      "hint": "Africa's giant river.",
+      "explanation": "The Nile is commonly ranked among the world's longest rivers."
+    },
+    {
+      "id": "drill-q02",
+      "type": "multiple-choice",
+      "prompt": "Which city-river pair is correct?",
+      "options": [
+        "Paris - Thames",
+        "London - Seine",
+        "London - Thames",
+        "Cairo - Danube"
+      ],
+      "correctAnswer": "London - Thames",
+      "hint": "UK capital river.",
+      "explanation": "London is on the River Thames."
+    },
+    {
+      "id": "drill-q03",
+      "type": "multiple-choice",
+      "prompt": "Which city-river pair is correct for France?",
+      "options": [
+        "Paris - Seine",
+        "Paris - Rhine",
+        "Paris - Nile",
+        "Paris - Volga"
+      ],
+      "correctAnswer": "Paris - Seine",
+      "hint": "Classic France pair.",
+      "explanation": "Paris is on the Seine River."
+    },
+    {
+      "id": "drill-q04",
+      "type": "multiple-choice",
+      "prompt": "Which country is usually listed in top global GDP rankings?",
+      "options": [
+        "United States",
+        "Nepal",
+        "Paraguay",
+        "Madagascar"
+      ],
+      "correctAnswer": "United States",
+      "hint": "Top nominal GDP list.",
+      "explanation": "The United States appears near the top of global GDP rankings."
+    },
+    {
+      "id": "drill-q05",
+      "type": "true-false",
+      "prompt": "Top-10 quizzes often use rank badges to improve memory recall.",
+      "correctAnswer": true,
+      "hint": "Visual ranking helps memory.",
+      "explanation": "Ranked presentation can improve pattern recognition and recall."
+    },
+    {
+      "id": "drill-q06",
+      "type": "true-false",
+      "prompt": "A \"Top 10 longest rivers\" pack should include only capitals.",
+      "correctAnswer": false,
+      "hint": "It should focus on rivers.",
+      "explanation": "River packs should focus on river entities, not only capitals."
+    },
+    {
+      "id": "drill-q07",
+      "type": "true-false",
+      "prompt": "Rapid-fire geography drills can mix capitals, rivers, and superlatives.",
+      "correctAnswer": true,
+      "hint": "Mixed recall format.",
+      "explanation": "Mixed-category drills are common in Geo Bee prep."
+    },
+    {
+      "id": "drill-q08",
+      "type": "short-answer",
+      "prompt": "Which river runs through London?",
+      "correctAnswer": "Thames",
+      "hint": "UK capital river.",
+      "explanation": "The River Thames runs through London."
+    },
+    {
+      "id": "drill-q09",
+      "type": "short-answer",
+      "prompt": "Which river runs through Paris?",
+      "correctAnswer": "Seine",
+      "hint": "French capital river.",
+      "explanation": "The Seine runs through Paris."
+    },
+    {
+      "id": "drill-q10",
+      "type": "short-answer",
+      "prompt": "Name one category often used in Top 10 geography quizzes.",
+      "correctAnswer": "longest rivers",
+      "hint": "Think rank-based geography list.",
+      "explanation": "Longest rivers is a common Top 10 geography category."
+    },
+    {
+      "id": "drill-q11",
+      "type": "multiple-choice",
+      "prompt": "Which city-river pair is correct for Egypt?",
+      "options": [
+        "Cairo - Nile",
+        "Cairo - Congo",
+        "Cairo - Amazon",
+        "Cairo - Rhine"
+      ],
+      "correctAnswer": "Cairo - Nile",
+      "hint": "Ancient river civilization clue.",
+      "explanation": "Cairo is strongly associated with the Nile corridor."
+    },
+    {
+      "id": "drill-q12",
+      "type": "multiple-choice",
+      "prompt": "Which city-river pair is correct for India?",
+      "options": [
+        "Delhi - Nile",
+        "Delhi - Yamuna",
+        "Delhi - Danube",
+        "Delhi - Volga"
+      ],
+      "correctAnswer": "Delhi - Yamuna",
+      "hint": "North India river system.",
+      "explanation": "Delhi is on the Yamuna River."
+    },
+    {
+      "id": "drill-q13",
+      "type": "multiple-choice",
+      "prompt": "Which is a common Top 10 superlative category in Geo Bee prep?",
+      "options": [
+        "Deepest lakes",
+        "Most colorful flags",
+        "Longest surnames",
+        "Largest school buses"
+      ],
+      "correctAnswer": "Deepest lakes",
+      "hint": "Physical geography rank list.",
+      "explanation": "Deepest lakes is a common rank-based geography category."
+    },
+    {
+      "id": "drill-q14",
+      "type": "true-false",
+      "prompt": "Rapid-fire drills can include both physical and human geography in one set.",
+      "correctAnswer": true,
+      "hint": "Mixing categories improves recall flexibility.",
+      "explanation": "Mixed-category drills are common in serious Geo Bee preparation."
+    },
+    {
+      "id": "drill-q15",
+      "type": "short-answer",
+      "prompt": "Which river runs through Rome?",
+      "correctAnswer": "Tiber",
+      "hint": "Italy capital river.",
+      "explanation": "Rome is on the Tiber River."
+    },
+    {
+      "id": "drill-q16",
+      "type": "short-answer",
+      "prompt": "Name one Top 10 category based on cities.",
+      "correctAnswer": "most populous urban areas",
+      "hint": "Think ranking by city population.",
+      "explanation": "Most populous urban areas is a common city-based Top 10 category."
+    }
+  ]
+}

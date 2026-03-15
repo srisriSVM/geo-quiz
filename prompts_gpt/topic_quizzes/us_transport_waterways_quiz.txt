@@ -1,0 +1,230 @@
+{
+  "title": "U.S. Transportation & Waterways Quiz",
+  "description": "Major corridors, rivers, canals, rail-road-air hubs, and logistics geography.",
+  "questions": [
+    {
+      "id": "ustrn-q01",
+      "type": "multiple-choice",
+      "prompt": "The Mississippi River system is most important for transporting:",
+      "options": [
+        "Only passengers",
+        "Bulk goods like grain",
+        "Only oil tankers offshore",
+        "No commercial cargo"
+      ],
+      "correctAnswer": "Bulk goods like grain",
+      "hint": "Barge network clue.",
+      "explanation": "The Mississippi system is key for bulk commodity transport."
+    },
+    {
+      "id": "ustrn-q02",
+      "type": "multiple-choice",
+      "prompt": "The Great Lakes connect to the Atlantic via:",
+      "options": [
+        "Panama Canal",
+        "St. Lawrence Seaway",
+        "Erie Canal only",
+        "Hudson Bay route"
+      ],
+      "correctAnswer": "St. Lawrence Seaway",
+      "hint": "Freshwater-ocean connection.",
+      "explanation": "The St. Lawrence Seaway links Great Lakes shipping to the Atlantic."
+    },
+    {
+      "id": "ustrn-q03",
+      "type": "multiple-choice",
+      "prompt": "Which major U.S. city is a central rail and air hub in the Midwest?",
+      "options": [
+        "Chicago",
+        "Boise",
+        "Honolulu",
+        "Portland, ME"
+      ],
+      "correctAnswer": "Chicago",
+      "hint": "National transport nexus.",
+      "explanation": "Chicago is a major U.S. transport hub by rail and air."
+    },
+    {
+      "id": "ustrn-q04",
+      "type": "multiple-choice",
+      "prompt": "Panama Canal mainly helps U.S. trade by linking:",
+      "options": [
+        "Atlantic and Pacific routes",
+        "Great Lakes and Arctic",
+        "Mississippi and Rio Grande",
+        "Gulf and Great Basin"
+      ],
+      "correctAnswer": "Atlantic and Pacific routes",
+      "hint": "Interoceanic shortcut.",
+      "explanation": "The canal links Atlantic and Pacific trade routes."
+    },
+    {
+      "id": "ustrn-q05",
+      "type": "multiple-choice",
+      "prompt": "Which U.S. airport metro is often among the busiest by passenger traffic?",
+      "options": [
+        "Atlanta",
+        "Cheyenne",
+        "Bismarck",
+        "Burlington"
+      ],
+      "correctAnswer": "Atlanta",
+      "hint": "Air traffic superlative clue.",
+      "explanation": "Atlanta is often among the busiest passenger airports."
+    },
+    {
+      "id": "ustrn-q06",
+      "type": "multiple-choice",
+      "prompt": "Which river runs through St. Louis?",
+      "options": [
+        "Colorado",
+        "Mississippi",
+        "Columbia",
+        "Hudson"
+      ],
+      "correctAnswer": "Mississippi",
+      "hint": "Gateway Arch city clue.",
+      "explanation": "St. Louis sits on the Mississippi River."
+    },
+    {
+      "id": "ustrn-q07",
+      "type": "multiple-choice",
+      "prompt": "Major container imports from Asia often enter through:",
+      "options": [
+        "West Coast ports",
+        "Great Plains rail sidings only",
+        "Rocky Mountain passes only",
+        "Interior deserts"
+      ],
+      "correctAnswer": "West Coast ports",
+      "hint": "Pacific trade gateway.",
+      "explanation": "West Coast ports are major entry points for trans-Pacific cargo."
+    },
+    {
+      "id": "ustrn-q08",
+      "type": "multiple-choice",
+      "prompt": "Which port region is a major East Coast gateway?",
+      "options": [
+        "New York-New Jersey",
+        "Duluth",
+        "El Paso",
+        "Omaha"
+      ],
+      "correctAnswer": "New York-New Jersey",
+      "hint": "Atlantic logistics hub.",
+      "explanation": "NY-NJ is a major East Coast port complex."
+    },
+    {
+      "id": "ustrn-q09",
+      "type": "multiple-choice",
+      "prompt": "The Interstate Highway System is primarily for:",
+      "options": [
+        "National road connectivity",
+        "Only rural farm tracks",
+        "Only city buses",
+        "No freight movement"
+      ],
+      "correctAnswer": "National road connectivity",
+      "hint": "Federal transport network clue.",
+      "explanation": "The Interstate system provides national road connectivity for people and freight."
+    },
+    {
+      "id": "ustrn-q10",
+      "type": "multiple-choice",
+      "prompt": "Which river system supports barge movement through central U.S.?",
+      "options": [
+        "Mississippi-Ohio-Missouri network",
+        "Hudson-only corridor",
+        "Colorado-only canyon route",
+        "Rio Grande headwaters only"
+      ],
+      "correctAnswer": "Mississippi-Ohio-Missouri network",
+      "hint": "Inland logistics clue.",
+      "explanation": "This river network is central to inland barge transport."
+    },
+    {
+      "id": "ustrn-q11",
+      "type": "multiple-choice",
+      "prompt": "Which city is a major Gulf Coast port in Texas?",
+      "options": [
+        "Austin",
+        "Houston",
+        "Lubbock",
+        "San Antonio"
+      ],
+      "correctAnswer": "Houston",
+      "hint": "Maritime and energy logistics.",
+      "explanation": "Houston is a major Gulf Coast port city."
+    },
+    {
+      "id": "ustrn-q12",
+      "type": "multiple-choice",
+      "prompt": "Which U.S. region depends heavily on mountain passes for east-west road/rail links?",
+      "options": [
+        "Western mountains",
+        "Florida peninsula",
+        "New England coast only",
+        "Great Plains only"
+      ],
+      "correctAnswer": "Western mountains",
+      "hint": "Relief and transport constraint.",
+      "explanation": "Western mountain ranges require critical pass routes."
+    },
+    {
+      "id": "ustrn-q13",
+      "type": "multiple-choice",
+      "prompt": "Which waterway route is important for grain export from the Midwest?",
+      "options": [
+        "Mississippi to Gulf of Mexico",
+        "Colorado to Pacific direct",
+        "Hudson to Arctic",
+        "Delaware to Caribbean only"
+      ],
+      "correctAnswer": "Mississippi to Gulf of Mexico",
+      "hint": "Export logistics clue.",
+      "explanation": "Midwest grain often moves via the Mississippi to Gulf ports."
+    },
+    {
+      "id": "ustrn-q14",
+      "type": "multiple-choice",
+      "prompt": "Which state pair is linked by major commuter rail in the Northeast Corridor?",
+      "options": [
+        "New York and New Jersey",
+        "Montana and Idaho",
+        "Nevada and Utah",
+        "Alabama and Mississippi"
+      ],
+      "correctAnswer": "New York and New Jersey",
+      "hint": "Northeast corridor clue.",
+      "explanation": "NY-NJ are heavily linked by commuter rail systems."
+    },
+    {
+      "id": "ustrn-q15",
+      "type": "multiple-choice",
+      "prompt": "Which U.S. mode is most used for long-distance freight ton-miles overall?",
+      "options": [
+        "Trucking and rail (major combined share)",
+        "Only air freight",
+        "Only inland ferries",
+        "Only pipelines for all goods"
+      ],
+      "correctAnswer": "Trucking and rail (major combined share)",
+      "hint": "Logistics mix clue.",
+      "explanation": "Trucking and rail account for large shares of U.S. freight movement."
+    },
+    {
+      "id": "ustrn-q16",
+      "type": "multiple-choice",
+      "prompt": "Which canal within New York historically linked Hudson River to Great Lakes watershed?",
+      "options": [
+        "Erie Canal",
+        "Panama Canal",
+        "Suez Canal",
+        "Welland Canal"
+      ],
+      "correctAnswer": "Erie Canal",
+      "hint": "Historic U.S. infrastructure clue.",
+      "explanation": "The Erie Canal linked the Hudson corridor with Great Lakes watersheds."
+    }
+  ]
+}

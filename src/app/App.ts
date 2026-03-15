@@ -154,7 +154,8 @@ export class App {
       onKnowFromHud: () => this.handleLearnAction(true),
       onPracticeFromHud: () => this.handleLearnAction(false),
       onRepeatFromHud: () => this.handleLearnRepeat(),
-      onNext: () => void this.startRound(),
+      onPrev: () => this.handleLearnPrev(),
+      onNext: () => void this.startRound(this.currentEntity?.id),
       onShowLearnDetails: () => this.setLearnDetailsHidden(false),
       onEntitySearch: (query) => this.handleEntitySearch(query)
     });
@@ -259,7 +260,7 @@ export class App {
 
     if (this.mode === "learn") {
       this.matchRound = null;
-      this.currentEntity = this.pickNextGeographicEntity(items, excludeEntityId);
+      this.currentEntity = this.pickNextLearnEntity(items, excludeEntityId);
       this.hintLength = 2;
       this.hintTokenIndex = 0;
       this.mapView.setHighlightedEntity(this.currentEntity.id);
@@ -496,6 +497,27 @@ export class App {
     this.showLearnEntityInfo(selected);
   }
 
+  private handleLearnPrev(): void {
+    if (this.mode !== "learn" || !this.currentEntity || !this.mapView || !this.panel || !this.hud) {
+      return;
+    }
+    if (this.activePackEntities.length === 0) {
+      return;
+    }
+
+    const previous = this.pickPreviousLearnEntity(this.activePackEntities, this.currentEntity.id);
+    this.currentEntity = previous;
+    this.hintLength = 2;
+    this.hintTokenIndex = 0;
+    this.mapView.setHighlightedEntity(previous.id);
+    this.panel.setHeading("Learn Mode");
+    this.panel.setHeadingVisible(false);
+    this.panel.setLearnTargetTitle(this.learnTargetTitle(previous));
+    this.panel.setPromptVisible(false);
+    this.panel.setFeedbackVisible(false);
+    this.showLearnEntityInfo(previous);
+  }
+
   private handleHint(): void {
     if (!this.panel || !this.currentEntity || this.mode !== "quiz") {
       return;
@@ -574,6 +596,60 @@ export class App {
 
     const nextIndex = (anchorIndex + 1) % ordered.length;
     return ordered[nextIndex];
+  }
+
+  private pickNextLearnEntity(items: Entity[], excludeEntityId?: string): Entity {
+    const ranked = items
+      .filter((item) => typeof item.packMeta?.rank === "number")
+      .slice()
+      .sort((a, b) => (a.packMeta?.rank ?? Number.MAX_SAFE_INTEGER) - (b.packMeta?.rank ?? Number.MAX_SAFE_INTEGER));
+
+    if (ranked.length > 0) {
+      const anchorId = excludeEntityId ?? this.currentEntity?.id;
+      if (!anchorId) {
+        return ranked[0];
+      }
+      const anchorIndex = ranked.findIndex((item) => item.id === anchorId);
+      if (anchorIndex < 0) {
+        return ranked[0];
+      }
+      return ranked[(anchorIndex + 1) % ranked.length];
+    }
+
+    return this.pickNextGeographicEntity(items, excludeEntityId);
+  }
+
+  private pickPreviousLearnEntity(items: Entity[], anchorEntityId?: string): Entity {
+    const ranked = items
+      .filter((item) => typeof item.packMeta?.rank === "number")
+      .slice()
+      .sort((a, b) => (a.packMeta?.rank ?? Number.MAX_SAFE_INTEGER) - (b.packMeta?.rank ?? Number.MAX_SAFE_INTEGER));
+
+    if (ranked.length > 0) {
+      if (!anchorEntityId) {
+        return ranked[0];
+      }
+      const anchorIndex = ranked.findIndex((item) => item.id === anchorEntityId);
+      if (anchorIndex < 0) {
+        return ranked[0];
+      }
+      return ranked[(anchorIndex - 1 + ranked.length) % ranked.length];
+    }
+
+    const ordered = items
+      .slice()
+      .sort((a, b) => (b.labelPoint[1] - a.labelPoint[1]) || (a.labelPoint[0] - b.labelPoint[0]));
+    if (ordered.length === 0) {
+      return items[0];
+    }
+    if (!anchorEntityId) {
+      return ordered[0];
+    }
+    const anchorIndex = ordered.findIndex((item) => item.id === anchorEntityId);
+    if (anchorIndex < 0) {
+      return ordered[0];
+    }
+    return ordered[(anchorIndex - 1 + ordered.length) % ordered.length];
   }
 
   private setupMatchRound(items: Entity[]): void {

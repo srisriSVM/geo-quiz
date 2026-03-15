@@ -1,0 +1,37 @@
+{
+  "title": "Earthquake (Quick Test)",
+  "description": "A tiny quiz file to test importing from a .txt file.",
+  "questions": [
+    {
+      "id": "eq-q1",
+      "type": "multiple-choice",
+      "prompt": "The picture beside is what kind of earthquake?",
+      "options": [
+        "Volcanic Earthquake",
+        "Tectonic earthquake",
+        "Ruin Earthquake",
+        "All are correct"
+      ],
+      "correctAnswer": "Volcanic Earthquake",
+      "hint": "Think about lava and volcanoes.",
+      "explanation": "Volcanic earthquakes happen due to movement of magma in/near a volcano."
+    },
+    {
+      "id": "eq-q2",
+      "type": "true-false",
+      "prompt": "A stronger earthquake always causes more damage than a weaker one.",
+      "correctAnswer": false,
+      "hint": "Damage also depends on where it happens and building strength.",
+      "explanation": "Damage depends on distance, depth, soil, and building design—not only magnitude."
+    },
+    {
+      "id": "eq-q3",
+      "type": "short-answer",
+      "prompt": "What should you do during an earthquake? (One word)",
+      "correctAnswer": "duck",
+      "hint": "Duck, Cover, Hold.",
+      "explanation": "A common safety action is to duck (drop) down, cover, and hold on."
+    }
+  ]
+}
+

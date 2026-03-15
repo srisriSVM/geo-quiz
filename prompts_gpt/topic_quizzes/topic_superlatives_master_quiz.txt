@@ -1,0 +1,330 @@
+{
+  "title": "Superlatives Master Quiz (Geo Bee Mixed)",
+  "description": "One comprehensive multiple-choice quiz covering global geography superlatives and high-value rankings.",
+  "questions": [
+    {
+      "id": "sup-q01",
+      "type": "multiple-choice",
+      "prompt": "Which mountain is the highest above sea level in the world?",
+      "options": ["K2", "Mount Everest", "Denali", "Aconcagua"],
+      "correctAnswer": "Mount Everest",
+      "hint": "Himalaya superlative.",
+      "explanation": "Mount Everest is the highest mountain above sea level."
+    },
+    {
+      "id": "sup-q02",
+      "type": "multiple-choice",
+      "prompt": "What is the highest peak in South America?",
+      "options": ["Cotopaxi", "Aconcagua", "Ojos del Salado", "Huascaran"],
+      "correctAnswer": "Aconcagua",
+      "hint": "In the Andes.",
+      "explanation": "Aconcagua is the highest peak in South America."
+    },
+    {
+      "id": "sup-q03",
+      "type": "multiple-choice",
+      "prompt": "Which is the highest mountain in Africa?",
+      "options": ["Mount Kenya", "Kilimanjaro", "Ras Dashen", "Atlas Peak"],
+      "correctAnswer": "Kilimanjaro",
+      "hint": "Tanzania.",
+      "explanation": "Mount Kilimanjaro is Africa's highest mountain."
+    },
+    {
+      "id": "sup-q04",
+      "type": "multiple-choice",
+      "prompt": "Which is the world's largest island (excluding continents)?",
+      "options": ["Greenland", "New Guinea", "Borneo", "Madagascar"],
+      "correctAnswer": "Greenland",
+      "hint": "North Atlantic-Arctic region.",
+      "explanation": "Greenland is the world's largest island when continents are excluded."
+    },
+    {
+      "id": "sup-q05",
+      "type": "multiple-choice",
+      "prompt": "Which is the world's deepest freshwater lake by maximum depth?",
+      "options": ["Lake Superior", "Lake Tanganyika", "Lake Baikal", "Lake Victoria"],
+      "correctAnswer": "Lake Baikal",
+      "hint": "Siberia.",
+      "explanation": "Lake Baikal is the deepest freshwater lake by maximum depth."
+    },
+    {
+      "id": "sup-q06",
+      "type": "multiple-choice",
+      "prompt": "Which is Africa's largest lake by area?",
+      "options": ["Lake Victoria", "Lake Tanganyika", "Lake Malawi", "Lake Chad"],
+      "correctAnswer": "Lake Victoria",
+      "hint": "East Africa.",
+      "explanation": "Lake Victoria is the largest lake in Africa by area."
+    },
+    {
+      "id": "sup-q07",
+      "type": "multiple-choice",
+      "prompt": "Which country is currently the most populous in the world?",
+      "options": ["China", "India", "United States", "Indonesia"],
+      "correctAnswer": "India",
+      "hint": "Recent demographic milestone.",
+      "explanation": "India is currently recognized as the most populous country."
+    },
+    {
+      "id": "sup-q08",
+      "type": "multiple-choice",
+      "prompt": "Which country is the largest by land area?",
+      "options": ["Canada", "China", "United States", "Russia"],
+      "correctAnswer": "Russia",
+      "hint": "Transcontinental giant.",
+      "explanation": "Russia is the largest country by land area."
+    },
+    {
+      "id": "sup-q09",
+      "type": "multiple-choice",
+      "prompt": "Which ocean is the largest by area?",
+      "options": ["Atlantic Ocean", "Pacific Ocean", "Indian Ocean", "Southern Ocean"],
+      "correctAnswer": "Pacific Ocean",
+      "hint": "Covers the largest surface area.",
+      "explanation": "The Pacific is the largest ocean on Earth."
+    },
+    {
+      "id": "sup-q10",
+      "type": "multiple-choice",
+      "prompt": "Which is the largest hot desert in the world?",
+      "options": ["Arabian Desert", "Gobi Desert", "Sahara Desert", "Kalahari Desert"],
+      "correctAnswer": "Sahara Desert",
+      "hint": "North Africa.",
+      "explanation": "The Sahara is the world's largest hot desert."
+    },
+    {
+      "id": "sup-q11",
+      "type": "multiple-choice",
+      "prompt": "Which river is commonly listed among the world's longest and is linked to Egypt?",
+      "options": ["Amazon", "Nile", "Yangtze", "Congo"],
+      "correctAnswer": "Nile",
+      "hint": "Northeast Africa.",
+      "explanation": "The Nile is commonly ranked among the world's longest rivers."
+    },
+    {
+      "id": "sup-q12",
+      "type": "multiple-choice",
+      "prompt": "Which river is generally recognized as the largest by discharge?",
+      "options": ["Nile", "Mississippi", "Amazon", "Danube"],
+      "correctAnswer": "Amazon",
+      "hint": "South America rainforest basin.",
+      "explanation": "The Amazon has the greatest discharge of any river."
+    },
+    {
+      "id": "sup-q13",
+      "type": "multiple-choice",
+      "prompt": "Which city is widely recognized as one of the world's largest urban agglomerations?",
+      "options": ["Tokyo", "Oslo", "Wellington", "Lisbon"],
+      "correctAnswer": "Tokyo",
+      "hint": "Japan metro giant.",
+      "explanation": "Tokyo is among the world's largest urban agglomerations."
+    },
+    {
+      "id": "sup-q14",
+      "type": "multiple-choice",
+      "prompt": "Which country has the largest population in Africa?",
+      "options": ["Egypt", "Ethiopia", "Nigeria", "South Africa"],
+      "correctAnswer": "Nigeria",
+      "hint": "West Africa.",
+      "explanation": "Nigeria is Africa's most populous country."
+    },
+    {
+      "id": "sup-q15",
+      "type": "multiple-choice",
+      "prompt": "Which is the highest mountain in North America?",
+      "options": ["Mount Logan", "Denali", "Pico de Orizaba", "Mount Whitney"],
+      "correctAnswer": "Denali",
+      "hint": "Alaska.",
+      "explanation": "Denali is the highest peak in North America."
+    },
+    {
+      "id": "sup-q16",
+      "type": "multiple-choice",
+      "prompt": "Which is the highest mountain in Europe (common continental classification)?",
+      "options": ["Mont Blanc", "Elbrus", "Matterhorn", "Etna"],
+      "correctAnswer": "Elbrus",
+      "hint": "Caucasus region classification in many quizzes.",
+      "explanation": "Mount Elbrus is commonly listed as Europe's highest mountain."
+    },
+    {
+      "id": "sup-q17",
+      "type": "multiple-choice",
+      "prompt": "Which is the highest mountain in Oceania (traditional Seven Summits list)?",
+      "options": ["Puncak Jaya", "Mount Kosciuszko", "Aoraki/Mount Cook", "Mount Wilhelm"],
+      "correctAnswer": "Puncak Jaya",
+      "hint": "Also called Carstensz Pyramid.",
+      "explanation": "Puncak Jaya is used in the traditional Seven Summits list for Oceania/Australasia."
+    },
+    {
+      "id": "sup-q18",
+      "type": "multiple-choice",
+      "prompt": "Which waterfall is the tallest uninterrupted waterfall in the world?",
+      "options": ["Iguazu Falls", "Victoria Falls", "Niagara Falls", "Angel Falls"],
+      "correctAnswer": "Angel Falls",
+      "hint": "Venezuela.",
+      "explanation": "Angel Falls is recognized as the world's tallest uninterrupted waterfall."
+    },
+    {
+      "id": "sup-q19",
+      "type": "multiple-choice",
+      "prompt": "Which waterfall is on the border of Zambia and Zimbabwe?",
+      "options": ["Niagara Falls", "Victoria Falls", "Iguazu Falls", "Kaieteur Falls"],
+      "correctAnswer": "Victoria Falls",
+      "hint": "Zambezi River.",
+      "explanation": "Victoria Falls lies on the Zambia-Zimbabwe border."
+    },
+    {
+      "id": "sup-q20",
+      "type": "multiple-choice",
+      "prompt": "Which country has the longest coastline (commonly cited)?",
+      "options": ["Russia", "Australia", "Canada", "Indonesia"],
+      "correctAnswer": "Canada",
+      "hint": "Arctic + Atlantic + Pacific coasts.",
+      "explanation": "Canada is commonly cited as having the world's longest coastline."
+    },
+    {
+      "id": "sup-q21",
+      "type": "multiple-choice",
+      "prompt": "Which strait is a major chokepoint for Persian Gulf oil exports?",
+      "options": ["Bosporus", "Strait of Gibraltar", "Strait of Hormuz", "Strait of Dover"],
+      "correctAnswer": "Strait of Hormuz",
+      "hint": "Near Iran and Oman/UAE.",
+      "explanation": "The Strait of Hormuz is a key global oil chokepoint."
+    },
+    {
+      "id": "sup-q22",
+      "type": "multiple-choice",
+      "prompt": "Which strait is one of the most important sea routes between the Indian and Pacific Oceans?",
+      "options": ["Bering Strait", "Strait of Malacca", "Bab el-Mandeb", "Strait of Magellan"],
+      "correctAnswer": "Strait of Malacca",
+      "hint": "Southeast Asia chokepoint.",
+      "explanation": "The Strait of Malacca is one of the busiest global shipping chokepoints."
+    },
+    {
+      "id": "sup-q23",
+      "type": "multiple-choice",
+      "prompt": "Which sea is widely recognized as one of the busiest shipping regions in the world?",
+      "options": ["Aral Sea", "South China Sea", "Dead Sea", "Caspian Sea"],
+      "correctAnswer": "South China Sea",
+      "hint": "East/Southeast Asia maritime route.",
+      "explanation": "The South China Sea is one of the busiest global shipping regions."
+    },
+    {
+      "id": "sup-q24",
+      "type": "multiple-choice",
+      "prompt": "Which country contains the world's largest tropical rainforest area?",
+      "options": ["Democratic Republic of the Congo", "Indonesia", "Brazil", "Peru"],
+      "correctAnswer": "Brazil",
+      "hint": "Amazon core country.",
+      "explanation": "Brazil contains the largest share of the Amazon rainforest."
+    },
+    {
+      "id": "sup-q25",
+      "type": "multiple-choice",
+      "prompt": "Which lake is famous for very high salinity and very low elevation?",
+      "options": ["Lake Chad", "Dead Sea", "Lake Titicaca", "Lake Erie"],
+      "correctAnswer": "Dead Sea",
+      "hint": "Israel/Jordan region.",
+      "explanation": "The Dead Sea is known for high salinity and low elevation."
+    },
+    {
+      "id": "sup-q26",
+      "type": "multiple-choice",
+      "prompt": "Which delta is among the largest and most densely populated in the world?",
+      "options": ["Nile Delta", "Mississippi Delta", "Ganges-Brahmaputra Delta", "Po Delta"],
+      "correctAnswer": "Ganges-Brahmaputra Delta",
+      "hint": "Bangladesh/eastern India region.",
+      "explanation": "The Ganges-Brahmaputra Delta is one of the world's largest deltas."
+    },
+    {
+      "id": "sup-q27",
+      "type": "multiple-choice",
+      "prompt": "Which country is known for the largest number of islands in the world (commonly cited)?",
+      "options": ["Indonesia", "Philippines", "Norway", "Sweden"],
+      "correctAnswer": "Sweden",
+      "hint": "Scandinavian archipelago count clue.",
+      "explanation": "Sweden is commonly cited as having the highest number of islands."
+    },
+    {
+      "id": "sup-q28",
+      "type": "multiple-choice",
+      "prompt": "Which island is generally listed as the second-largest in the world (excluding continents)?",
+      "options": ["Borneo", "Madagascar", "New Guinea", "Baffin Island"],
+      "correctAnswer": "New Guinea",
+      "hint": "North of Australia.",
+      "explanation": "New Guinea is generally ranked second-largest island after Greenland."
+    },
+    {
+      "id": "sup-q29",
+      "type": "multiple-choice",
+      "prompt": "Which country has the largest economy by nominal GDP?",
+      "options": ["China", "United States", "Japan", "Germany"],
+      "correctAnswer": "United States",
+      "hint": "Nominal GDP ranking.",
+      "explanation": "The U.S. is the largest economy by nominal GDP."
+    },
+    {
+      "id": "sup-q30",
+      "type": "multiple-choice",
+      "prompt": "Which country is widely recognized as one of the top coffee producers globally?",
+      "options": ["Brazil", "Canada", "Norway", "Egypt"],
+      "correctAnswer": "Brazil",
+      "hint": "South America export giant.",
+      "explanation": "Brazil is one of the world's leading coffee producers."
+    },
+    {
+      "id": "sup-q31",
+      "type": "multiple-choice",
+      "prompt": "Which region is known as one of the wettest inhabited places on Earth?",
+      "options": ["Mawsynram/Meghalaya region", "Sahara interior", "Atacama core", "Antarctic Plateau"],
+      "correctAnswer": "Mawsynram/Meghalaya region",
+      "hint": "Northeast India.",
+      "explanation": "The Meghalaya region (including Mawsynram) is known for extreme rainfall."
+    },
+    {
+      "id": "sup-q32",
+      "type": "multiple-choice",
+      "prompt": "Which continent is the coldest and has the highest average elevation?",
+      "options": ["Europe", "Antarctica", "Asia", "North America"],
+      "correctAnswer": "Antarctica",
+      "hint": "Ice sheet elevation effect.",
+      "explanation": "Antarctica is both the coldest continent and highest on average elevation."
+    },
+    {
+      "id": "sup-q33",
+      "type": "multiple-choice",
+      "prompt": "Which city-river pair is correct?",
+      "options": ["Cairo - Nile", "Paris - Thames", "London - Seine", "Rome - Danube"],
+      "correctAnswer": "Cairo - Nile",
+      "hint": "Ancient civilization corridor.",
+      "explanation": "Cairo is strongly associated with the Nile."
+    },
+    {
+      "id": "sup-q34",
+      "type": "multiple-choice",
+      "prompt": "Which city-river pair is correct for India?",
+      "options": ["Delhi - Yamuna", "Delhi - Volga", "Delhi - Rhine", "Delhi - Amazon"],
+      "correctAnswer": "Delhi - Yamuna",
+      "hint": "North India river.",
+      "explanation": "Delhi is on the Yamuna River."
+    },
+    {
+      "id": "sup-q35",
+      "type": "multiple-choice",
+      "prompt": "Which UNESCO landmark is in Cambodia?",
+      "options": ["Taj Mahal", "Angkor Wat", "Acropolis", "Petra"],
+      "correctAnswer": "Angkor Wat",
+      "hint": "Khmer civilization site.",
+      "explanation": "Angkor Wat is in Cambodia."
+    },
+    {
+      "id": "sup-q36",
+      "type": "multiple-choice",
+      "prompt": "Which UNESCO marine site is in Australia?",
+      "options": ["Great Barrier Reef", "Dead Sea", "Lake Baikal", "Aral Sea"],
+      "correctAnswer": "Great Barrier Reef",
+      "hint": "Queensland coast.",
+      "explanation": "The Great Barrier Reef is a UNESCO marine site in Australia."
+    }
+  ]
+}
