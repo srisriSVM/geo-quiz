@@ -1,0 +1,233 @@
+{
+  "id": "mekong-journey",
+  "title": "Journey Along the Mekong",
+  "subtitle": "From highlands to delta",
+  "theme": "river-journey",
+  "ageBand": "9-12",
+  "difficulty": "easy",
+  "estimatedDurationSec": 150,
+  "heroEntityIds": ["river_mekong", "basin_mekong"],
+  "relatedPackIds": ["world_rivers", "world_river_basins", "world_countries"],
+  "intro": "Let us follow the Mekong River from its high beginnings to the sea.",
+  "screenplay": {
+    "version": "v1",
+    "defaultVoice": {
+      "provider": "browser",
+      "lang": "en-US",
+      "rate": 0.95,
+      "pitch": 1
+    },
+    "openingViewport": {
+      "center": [104, 16],
+      "zoom": 3.2
+    },
+    "scenes": [
+      {
+        "id": "scene_1_intro",
+        "title": "Meet the Mekong",
+        "steps": [
+          {
+            "type": "flyTo",
+            "viewport": { "center": [104, 16], "zoom": 3.2 },
+            "durationMs": 2500
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "river_mekong",
+            "style": { "glow": true, "pulse": true },
+            "durationMs": 1800
+          },
+          {
+            "type": "narrate",
+            "text": "The Mekong is one of Asia's great rivers. It travels through mainland Southeast Asia and helps millions of people live, farm, and fish."
+          }
+        ]
+      },
+      {
+        "id": "scene_2_basin",
+        "title": "A huge river basin",
+        "steps": [
+          {
+            "type": "highlightEntity",
+            "entityId": "basin_mekong",
+            "style": { "glow": true },
+            "durationMs": 1600
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "river_mekong",
+            "durationMs": 1200
+          },
+          {
+            "type": "showFactCard",
+            "title": "What is a basin?",
+            "value": "A river basin is the land area where rain and streams drain into one main river."
+          },
+          {
+            "type": "narrate",
+            "text": "All the rain and streams in this wide region help feed the Mekong."
+          }
+        ]
+      },
+      {
+        "id": "scene_3_countries",
+        "title": "Countries along the river",
+        "steps": [
+          {
+            "type": "flyTo",
+            "viewport": { "center": [101.5, 19.5], "zoom": 4.2 },
+            "durationMs": 1800
+          },
+          {
+            "type": "showCallout",
+            "at": [102.5, 18],
+            "title": "Southeast Asia",
+            "body": "The Mekong connects several countries."
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "country_chn",
+            "durationMs": 900
+          },
+          {
+            "type": "narrate",
+            "text": "The upper Mekong begins in China."
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "country_mmr",
+            "durationMs": 900
+          },
+          {
+            "type": "narrate",
+            "text": "Near Myanmar, the river helps shape border regions."
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "country_lao",
+            "durationMs": 900
+          },
+          {
+            "type": "narrate",
+            "text": "Laos has long stretches of the Mekong running through the country."
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "country_tha",
+            "durationMs": 900
+          },
+          {
+            "type": "narrate",
+            "text": "Parts of Thailand share the Mekong as a natural boundary."
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "country_khm",
+            "durationMs": 900
+          },
+          {
+            "type": "narrate",
+            "text": "In Cambodia, Mekong waters support fisheries and floodplain farming."
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "country_vnm",
+            "durationMs": 900
+          },
+          {
+            "type": "narrate",
+            "text": "In Vietnam, the river spreads into the famous Mekong Delta."
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "river_mekong",
+            "durationMs": 1200
+          },
+          {
+            "type": "narrate",
+            "text": "As the river moves south, it touches or passes through China, Myanmar, Laos, Thailand, Cambodia, and Vietnam."
+          }
+        ]
+      },
+      {
+        "id": "scene_4_life_on_the_river",
+        "title": "A river full of life",
+        "steps": [
+          {
+            "type": "flyTo",
+            "viewport": { "center": [104.8, 12.5], "zoom": 4.5 },
+            "durationMs": 2200
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "river_mekong",
+            "durationMs": 1200
+          },
+          {
+            "type": "narrate",
+            "text": "People use the Mekong for farming, transport, and fishing. In many places, the river is like a moving road and a source of food."
+          }
+        ]
+      },
+      {
+        "id": "scene_5_delta",
+        "title": "The Mekong Delta",
+        "steps": [
+          {
+            "type": "flyTo",
+            "viewport": { "center": [106.5, 10.2], "zoom": 6 },
+            "durationMs": 2400
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "river_mekong",
+            "durationMs": 1200
+          },
+          {
+            "type": "showCallout",
+            "at": [106.5, 10.2],
+            "title": "Mekong Delta",
+            "body": "Here the river spreads into many channels before reaching the sea."
+          },
+          {
+            "type": "narrate",
+            "text": "At the end of its journey, the Mekong fans out into a fertile delta in Vietnam before entering the South China Sea."
+          }
+        ]
+      },
+      {
+        "id": "scene_6_recap",
+        "title": "Recap",
+        "steps": [
+          {
+            "type": "flyTo",
+            "viewport": { "center": [104, 16], "zoom": 3.2 },
+            "durationMs": 1800
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "river_mekong",
+            "durationMs": 1200
+          },
+          {
+            "type": "narrate",
+            "text": "So remember the Mekong this way: a great river, a huge basin, many countries, and a rich delta at the end."
+          },
+          {
+            "type": "checkpoint",
+            "quizId": "quiz_mekong_recap"
+          }
+        ]
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "quiz_mekong_recap",
+      "question": "What forms at the end of the Mekong in Vietnam?",
+      "type": "multiple-choice",
+      "options": ["A canyon", "A delta", "A glacier", "A plateau"],
+      "answer": "A delta"
+    }
+  ]
+}

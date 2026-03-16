@@ -1,11 +1,15 @@
 import { loadPackEntities, loadPacks } from "../data/dataLoader";
 import type { Difficulty, Entity, Pack } from "../data/types";
+import type { Feature, Geometry } from "geojson";
 import { enrichEntity } from "../data/entityEnrichment";
 import { normalizeText } from "../utils/normalize";
 import { MapView, type TargetMarkerColor, type TargetMarkerShape } from "../map/MapView";
 import { Hud } from "../ui/Hud";
 import { QuizPanel } from "../ui/QuizPanel";
+import { StoryPanel } from "../ui/StoryPanel";
 import type { QuizType } from "../quiz/quizTypes";
+import { loadStoryIndex, loadStoryPack } from "../story/storyLoader";
+import type { StoryPack, StoryPackRef, StoryQuizCheckpoint, StoryScene, StoryStep } from "../story/types";
 import {
   clearProgress,
   loadProgress,
@@ -13,7 +17,7 @@ import {
   type ProgressItem
 } from "../storage/progressStore";
 
-type Mode = "learn" | "quiz";
+type Mode = "learn" | "quiz" | "story";
 type MapDetail =
   | "quiz_clean"
   | "reference_full"
@@ -25,6 +29,12 @@ type MapDetail =
   | "night_lights";
 type MasteryState = "not_learned" | "learning" | "mastered";
 type ChoiceStatus = "default" | "locked" | "wrong";
+type StoryTimelineEntry = {
+  sceneIndex: number;
+  stepIndex: number;
+  scene: StoryScene;
+  step: StoryStep;
+};
 
 const MAP_DETAIL_KEY = "geo-bee-map-detail";
 const LOW_DATA_MODE_KEY = "geo-bee-low-data-mode";
@@ -39,8 +49,10 @@ export class App {
   private mapView: MapView | null = null;
   private hud: Hud | null = null;
   private panel: QuizPanel | null = null;
+  private storyPanel: StoryPanel | null = null;
 
   private packs: Pack[] = [];
+  private storyRefs: StoryPackRef[] = [];
   private entitiesByPack: Record<string, Entity[]> = {};
   private activePackEntities: Entity[] = [];
   private progress: Record<string, ProgressItem> = {};
@@ -60,6 +72,16 @@ export class App {
   private learnEnrichmentToken = 0;
   private lastAutoPronouncedEntityId: string | null = null;
   private learnDetailsHidden = false;
+  private currentStoryId = "";
+  private currentStory: StoryPack | null = null;
+  private storyTimeline: StoryTimelineEntry[] = [];
+  private storyStepPointer = 0;
+  private lastStorySceneIndex = -1;
+  private storyOverlayById = new Map<string, Feature<Geometry>[]>();
+  private storyTimer: number | null = null;
+  private storySpeechToken = 0;
+  private storyPlaying = false;
+  private pendingStoryCheckpoint: StoryQuizCheckpoint | null = null;
 
   private score = 0;
   private streak = 0;
@@ -100,6 +122,7 @@ export class App {
     try {
       const packs = await loadPacks();
       this.packs = packs;
+      this.storyRefs = await loadStoryIndex();
     } catch (error) {
       loadingPanel.textContent = `Failed to load data: ${String(error)}`;
       return;
@@ -110,11 +133,20 @@ export class App {
     this.hud = new Hud(this.packs, {
       onModeChange: (mode) => {
         this.mode = mode;
-        void this.startRound();
+        this.hud?.setMode(mode);
+        if (mode === "story") {
+          void this.startStoryMode();
+        } else {
+          void this.startRound();
+        }
       },
       onPackChange: (packId) => {
         this.currentPackId = packId;
-        void this.startRound();
+        if (this.mode === "story") {
+          void this.startStoryMode();
+        } else {
+          void this.startRound();
+        }
       },
       onMapDetailChange: (mapDetail) => {
         this.mapDetail = mapDetail;
@@ -134,7 +166,11 @@ export class App {
       onDifficultyFilterChange: (difficulties) => {
         this.selectedDifficulties = difficulties;
         localStorage.setItem(DIFFICULTY_FILTER_KEY, JSON.stringify(difficulties));
-        void this.startRound();
+        if (this.mode === "story") {
+          void this.startStoryMode();
+        } else {
+          void this.startRound();
+        }
       },
       onTargetMarkerShapeChange: (shape) => {
         this.targetMarkerShape = shape;
@@ -175,8 +211,22 @@ export class App {
         void this.startRound();
       }
     });
+    this.storyPanel = new StoryPanel({
+      onPlayPause: () => this.handleStoryPlayPause(),
+      onPrev: () => this.handleStoryPrev(),
+      onNext: () => this.handleStoryNext(),
+      onRestart: () => this.handleStoryRestart(),
+      onStoryChange: (storyId) => {
+        this.currentStoryId = storyId;
+        if (this.mode === "story") {
+          void this.startStoryMode();
+        }
+      },
+      onCheckpointAnswer: (answer) => this.handleStoryCheckpointAnswer(answer)
+    });
 
-    app.append(this.hud.root, this.panel.root);
+    app.append(this.hud.root, this.panel.root, this.storyPanel.root);
+    this.storyPanel.setVisible(false);
 
     const defaultPack =
       this.packs.find((pack) => pack.id === "top10_longest_rivers") ??
@@ -189,6 +239,7 @@ export class App {
     }
 
     this.currentPackId = defaultPack.id;
+    this.currentStoryId = this.storyRefs[0]?.id ?? "";
     this.mapDetail = this.loadMapDetail();
     this.lowDataMode = this.loadLowDataMode();
     this.showPolygons = this.loadPolygonVisibility();
@@ -197,6 +248,7 @@ export class App {
     this.selectedDifficulties = this.loadDifficultyFilter();
     this.hud.setMode(this.mode);
     this.hud.setPack(this.currentPackId);
+    this.storyPanel.setStories(this.storyRefs, this.currentStoryId);
     this.hud.setQuizType(this.quizType);
     this.hud.setMapDetail(this.mapDetail);
     this.hud.setLowDataMode(this.lowDataMode);
@@ -210,13 +262,25 @@ export class App {
     this.mapView.setTargetMarkerStyle(this.targetMarkerShape, this.targetMarkerColor);
     this.mapView.setMapDetail(this.mapDetail);
 
-    await this.startRound();
+    if (this.mode === "story") {
+      await this.startStoryMode();
+    } else {
+      await this.startRound();
+    }
   }
 
   private async startRound(excludeEntityId?: string): Promise<void> {
     if (!this.mapView || !this.hud || !this.panel) {
       return;
     }
+    this.clearStoryTimer();
+    this.cancelStorySpeech();
+    this.storyOverlayById.clear();
+    this.mapView.clearStoryOverlays();
+    this.storyPlaying = false;
+    this.pendingStoryCheckpoint = null;
+    this.storyPanel?.setVisible(false);
+    this.panel.root.style.display = "block";
 
     const pack = this.packs.find((item) => item.id === this.currentPackId);
     if (!pack) {
@@ -516,6 +580,549 @@ export class App {
     this.panel.setPromptVisible(false);
     this.panel.setFeedbackVisible(false);
     this.showLearnEntityInfo(previous);
+  }
+
+  private async startStoryMode(): Promise<void> {
+    if (!this.mapView || !this.hud || !this.panel || !this.storyPanel) {
+      return;
+    }
+    try {
+      this.storyRefs = await loadStoryIndex();
+      if (!this.storyRefs.some((story) => story.id === this.currentStoryId)) {
+        this.currentStoryId = this.storyRefs[0]?.id ?? "";
+      }
+      this.storyPanel.setStories(this.storyRefs, this.currentStoryId);
+    } catch {
+      // Keep existing story list if refresh fails.
+    }
+    this.panel.root.style.display = "none";
+    this.storyPanel.setVisible(true);
+    this.clearStoryTimer();
+    this.cancelStorySpeech();
+    this.storyOverlayById.clear();
+    this.mapView.clearStoryOverlays();
+    this.storyPlaying = false;
+    this.pendingStoryCheckpoint = null;
+    this.storyPanel.setPlayState(false);
+    this.storyPanel.setFeedback("");
+
+    if (!this.currentStoryId) {
+      this.storyPanel.setStoryTitle("Story Mode", "No story packs found");
+      this.storyPanel.setSceneTitle("");
+      this.storyPanel.setCaption("No story data available.");
+      return;
+    }
+
+    try {
+      this.currentStory = await loadStoryPack(this.currentStoryId);
+    } catch (error) {
+      this.storyPanel.setStoryTitle("Story Mode", "Failed to load story");
+      this.storyPanel.setSceneTitle("");
+      this.storyPanel.setCaption(`Error: ${String(error)}`);
+      return;
+    }
+
+    this.storyPanel.setStoryTitle(this.currentStory.title, this.currentStory.subtitle);
+    this.storyPanel.setSelectedStory(this.currentStory.id);
+    const relatedPackIds = (this.currentStory.relatedPackIds ?? []).filter((id) =>
+      this.packs.some((pack) => pack.id === id)
+    );
+    const storyPackIds = relatedPackIds.length > 0 ? relatedPackIds : [this.currentPackId];
+    this.currentPackId = storyPackIds[0] ?? this.currentPackId;
+    this.hud.setPack(this.currentPackId);
+
+    await this.ensureStoryEntitiesLoaded(storyPackIds);
+    this.mapView.setEntities(this.activePackEntities);
+    this.mapView.setMode("story");
+    this.mapView.setMasteryById(this.buildMasteryMap(this.activePackEntities));
+
+    this.storyTimeline = [];
+    for (const [sceneIndex, scene] of this.currentStory.screenplay.scenes.entries()) {
+      for (const [stepIndex, step] of scene.steps.entries()) {
+        this.storyTimeline.push({ sceneIndex, stepIndex, scene, step });
+      }
+    }
+    this.storyStepPointer = 0;
+    this.lastStorySceneIndex = -1;
+    if (this.currentStory.screenplay.openingViewport) {
+      this.mapView.flyToViewport(this.currentStory.screenplay.openingViewport, 800);
+    }
+    this.storyPanel.setCheckpoint(null);
+    this.renderCurrentStoryStep();
+  }
+
+  private renderCurrentStoryStep(): void {
+    if (!this.storyPanel || this.storyTimeline.length === 0) {
+      return;
+    }
+    const safeIndex = Math.min(Math.max(0, this.storyStepPointer), this.storyTimeline.length - 1);
+    this.storyStepPointer = safeIndex;
+    const entry = this.storyTimeline[safeIndex];
+    if (entry.sceneIndex !== this.lastStorySceneIndex) {
+      this.mapView?.setHighlightedEntity(null);
+      this.lastStorySceneIndex = entry.sceneIndex;
+    }
+    this.storyPanel.setProgress(safeIndex, this.storyTimeline.length);
+    this.storyPanel.setSceneTitle(entry.scene.title);
+    this.applyStoryStep(entry.step);
+  }
+
+  private applyStoryStep(step: StoryStep): void {
+    if (!this.storyPanel || !this.mapView) {
+      return;
+    }
+
+    switch (step.type) {
+      case "flyTo":
+        this.mapView.flyToViewport(step.viewport, step.durationMs ?? 900);
+        this.storyPanel.setCaption("Moving to next story location...");
+        break;
+      case "highlightEntity": {
+        const entity = this.activePackEntities.find((item) => item.id === step.entityId);
+        this.mapView.setHighlightedEntity(step.entityId);
+        this.storyPanel.setCaption(entity ? `Highlighted: ${entity.name}` : `Highlighted: ${step.entityId}`);
+        break;
+      }
+      case "showEntityLabel": {
+        const entityId = step.entityId;
+        this.mapView.setHighlightedEntity(entityId);
+        const entity = this.activePackEntities.find((item) => item.id === entityId);
+        this.storyPanel.setCaption(step.label ?? entity?.name ?? entityId);
+        break;
+      }
+      case "drawGeometry": {
+        const entity = this.activePackEntities.find((item) => item.id === step.entityId);
+        this.mapView.setHighlightedEntity(step.entityId);
+        this.storyPanel.setCaption(entity ? `Tracing ${entity.name}` : "Tracing geometry");
+        break;
+      }
+      case "showCallout":
+        this.storyPanel.setCaption(step.body ? `${step.title}: ${step.body}` : step.title);
+        break;
+      case "showFactCard":
+        this.storyPanel.setCaption(`${step.title}: ${step.value}`);
+        break;
+      case "drawPath":
+      case "drawArrowPath": {
+        const isArrow = step.type === "drawArrowPath";
+        const coordinates = step.style?.curved ? this.curvePath(step.coordinates) : step.coordinates;
+        const features: Feature<Geometry>[] = [];
+        const feature: Feature<Geometry> = {
+          type: "Feature",
+          properties: {
+            id: step.id,
+            shapeType: "line",
+            color: step.style?.color ?? "#f59e0b",
+            width: step.style?.width ?? (isArrow ? 5 : 4),
+            opacity: step.style?.opacity ?? 0.95,
+            dashed: step.style?.dashed ? 1 : 0,
+            hasArrow: isArrow ? 1 : 0,
+            arrowSize: isArrow ? step.style?.arrowSize ?? 16 : 0,
+            arrowSpacing: isArrow ? step.style?.arrowSpacing ?? 90 : 0
+          },
+          geometry: {
+            type: "LineString",
+            coordinates
+          }
+        };
+        features.push(feature);
+        if (isArrow) {
+          const arrowHeads = this.buildArrowHeadFeatures(
+            `${step.id}__ah`,
+            coordinates,
+            step.style?.color ?? "#f59e0b",
+            Math.max(2, (step.style?.width ?? 5) - 1),
+            step.style?.opacity ?? 0.95,
+            step.style?.arrowSize ?? 1.4,
+            step.style?.arrowSpacing ?? 8.5
+          );
+          features.push(...arrowHeads);
+        }
+        this.storyOverlayById.set(step.id, features);
+        this.refreshStoryOverlays();
+        this.storyPanel.setCaption(isArrow ? "Drawing route with direction arrows." : "Drawing route.");
+        break;
+      }
+      case "drawArea": {
+        const ring = step.coordinates.length > 0 ? step.coordinates : [];
+        const closed =
+          ring.length > 2 &&
+          (ring[0][0] !== ring[ring.length - 1][0] || ring[0][1] !== ring[ring.length - 1][1])
+            ? [...ring, ring[0]]
+            : ring;
+        const feature: Feature<Geometry> = {
+          type: "Feature",
+          properties: {
+            id: step.id,
+            shapeType: "area",
+            fillColor: step.style?.fillColor ?? "#f59e0b",
+            fillOpacity: step.style?.fillOpacity ?? 0.22,
+            outlineColor: step.style?.outlineColor ?? "#f59e0b",
+            outlineWidth: step.style?.outlineWidth ?? 3,
+            opacity: 1
+          },
+          geometry: {
+            type: "Polygon",
+            coordinates: [closed]
+          }
+        };
+        this.storyOverlayById.set(step.id, [feature]);
+        this.refreshStoryOverlays();
+        this.storyPanel.setCaption("Drawing highlighted area.");
+        break;
+      }
+      case "clearOverlays":
+        if (step.ids && step.ids.length > 0) {
+          for (const id of step.ids) {
+            this.storyOverlayById.delete(id);
+          }
+        } else {
+          this.storyOverlayById.clear();
+        }
+        this.refreshStoryOverlays();
+        this.storyPanel.setCaption("Cleared temporary story overlays.");
+        break;
+      case "clearHighlight":
+        this.mapView.setHighlightedEntity(null);
+        this.storyPanel.setCaption("Cleared entity highlight.");
+        break;
+      case "compareEntities": {
+        const first = this.activePackEntities.find((item) => item.id === step.entityIds[0]);
+        if (first) {
+          this.mapView.setHighlightedEntity(first.id);
+          this.mapView.focusEntity(first);
+        }
+        this.storyPanel.setCaption(`Compare: ${step.entityIds.join(", ")}`);
+        break;
+      }
+      case "playAmbient":
+        this.storyPanel.setCaption("Ambient audio cue.");
+        break;
+      case "pause":
+        this.storyPanel.setCaption("Pause and observe.");
+        break;
+      case "narrate":
+        this.storyPanel.setCaption(step.caption ?? step.text);
+        {
+          const activeToken = this.storySpeechToken + 1;
+          const started = this.speakStoryText(
+            step.text,
+            step.tts?.rate ?? this.currentStory?.screenplay.defaultVoice?.rate,
+            () => {
+              if (!this.storyPlaying || this.mode !== "story") {
+                return;
+              }
+              if (activeToken !== this.storySpeechToken) {
+                return;
+              }
+              this.advanceStoryPointer(1, true);
+            }
+          );
+          if (!started && this.storyPlaying) {
+            this.clearStoryTimer();
+            const waitMs = this.storyStepDuration(step);
+            this.storyTimer = window.setTimeout(() => {
+              this.storyTimer = null;
+              if (!this.storyPlaying || this.mode !== "story") {
+                return;
+              }
+              if (activeToken !== this.storySpeechToken) {
+                return;
+              }
+              this.advanceStoryPointer(1, true);
+            }, waitMs);
+          }
+        }
+        break;
+      case "checkpoint": {
+        const checkpoint = this.currentStory?.quiz?.find((item) => item.id === step.quizId) ?? null;
+        this.pendingStoryCheckpoint = checkpoint;
+        this.storyPanel.setCheckpoint(checkpoint);
+        this.storyPanel.setFeedback(checkpoint ? "Answer checkpoint to continue." : "Checkpoint missing data.");
+        this.storyPlaying = false;
+        this.storyPanel.setPlayState(false);
+        this.clearStoryTimer();
+        this.cancelStorySpeech();
+        break;
+      }
+      default:
+        this.storyPanel.setCaption("Story step.");
+        break;
+    }
+  }
+
+  private scheduleStoryAutoAdvance(): void {
+    this.clearStoryTimer();
+    if (!this.storyPlaying || !this.storyPanel || this.storyTimeline.length === 0) {
+      return;
+    }
+    const step = this.storyTimeline[this.storyStepPointer]?.step;
+    if (!step || step.type === "checkpoint" || step.type === "narrate") {
+      return;
+    }
+    const waitMs = this.storyStepDuration(step);
+    this.storyTimer = window.setTimeout(() => {
+      this.storyTimer = null;
+      this.advanceStoryPointer(1, true);
+    }, waitMs);
+  }
+
+  private storyStepDuration(step: StoryStep): number {
+    switch (step.type) {
+      case "pause":
+        return Math.max(350, step.durationMs);
+      case "flyTo":
+      case "highlightEntity":
+      case "showEntityLabel":
+      case "drawGeometry":
+      case "showCallout":
+      case "showFactCard":
+      case "drawPath":
+      case "drawArrowPath":
+      case "drawArea":
+      case "clearOverlays":
+      case "clearHighlight":
+        return Math.max(900, step.durationMs ?? 1300);
+      case "narrate":
+        return Math.max(1300, Math.min(6500, Math.round(step.text.length * 36)));
+      case "compareEntities":
+      case "playAmbient":
+        return 1400;
+      case "checkpoint":
+        return 0;
+      default:
+        return 1200;
+    }
+  }
+
+  private advanceStoryPointer(delta: number, fromAuto = false): void {
+    if (!this.storyPanel || this.storyTimeline.length === 0) {
+      return;
+    }
+    const next = this.storyStepPointer + delta;
+    if (next < 0 || next >= this.storyTimeline.length) {
+      this.clearStoryTimer();
+      this.storyPlaying = false;
+      this.storyPanel.setPlayState(false);
+      this.storyPanel.setFeedback("Story complete.");
+      return;
+    }
+    this.storyStepPointer = next;
+    this.storyPanel.setCheckpoint(null);
+    this.pendingStoryCheckpoint = null;
+    this.renderCurrentStoryStep();
+    if (this.storyPlaying || fromAuto) {
+      this.scheduleStoryAutoAdvance();
+    }
+  }
+
+  private handleStoryPlayPause(): void {
+    if (!this.storyPanel || this.mode !== "story") {
+      return;
+    }
+    this.storyPlaying = !this.storyPlaying;
+    this.storyPanel.setPlayState(this.storyPlaying);
+    if (this.storyPlaying) {
+      this.storyPanel.setFeedback("Playing...");
+      const step = this.storyTimeline[this.storyStepPointer]?.step;
+      if (step?.type === "narrate") {
+        this.applyStoryStep(step);
+        return;
+      }
+      this.scheduleStoryAutoAdvance();
+    } else {
+      this.storyPanel.setFeedback("Paused.");
+      this.clearStoryTimer();
+      this.cancelStorySpeech();
+    }
+  }
+
+  private handleStoryPrev(): void {
+    if (this.mode !== "story") {
+      return;
+    }
+    this.clearStoryTimer();
+    this.cancelStorySpeech();
+    this.advanceStoryPointer(-1);
+  }
+
+  private handleStoryNext(): void {
+    if (this.mode !== "story") {
+      return;
+    }
+    if (this.pendingStoryCheckpoint) {
+      this.storyPanel?.setFeedback("Answer checkpoint first.");
+      return;
+    }
+    this.clearStoryTimer();
+    this.cancelStorySpeech();
+    this.advanceStoryPointer(1);
+  }
+
+  private handleStoryRestart(): void {
+    if (this.mode !== "story") {
+      return;
+    }
+    this.clearStoryTimer();
+    this.cancelStorySpeech();
+    this.storyPlaying = false;
+    this.storyPanel?.setPlayState(false);
+    this.pendingStoryCheckpoint = null;
+    this.storyPanel?.setCheckpoint(null);
+    this.storyStepPointer = 0;
+    this.lastStorySceneIndex = -1;
+    this.renderCurrentStoryStep();
+    this.storyPanel?.setFeedback("Restarted.");
+  }
+
+  private handleStoryCheckpointAnswer(answer: string): void {
+    if (!this.pendingStoryCheckpoint || this.mode !== "story") {
+      return;
+    }
+    const isCorrect = answer.trim() === this.pendingStoryCheckpoint.answer;
+    if (!isCorrect) {
+      this.storyPanel?.setFeedback(`Not quite. Try again.`);
+      return;
+    }
+    this.storyPanel?.setFeedback("Correct. Continuing story.");
+    this.storyPanel?.setCheckpoint(null);
+    this.pendingStoryCheckpoint = null;
+    this.advanceStoryPointer(1);
+  }
+
+  private speakStoryText(text: string, rate = 0.95, onDone?: () => void): boolean {
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) {
+      return false;
+    }
+    const speech = window.speechSynthesis;
+    const token = ++this.storySpeechToken;
+    speech.cancel();
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.rate = Math.max(0.7, Math.min(1.1, rate));
+    utterance.pitch = 1;
+    utterance.onend = () => {
+      if (token !== this.storySpeechToken) {
+        return;
+      }
+      onDone?.();
+    };
+    utterance.onerror = () => {
+      if (token !== this.storySpeechToken) {
+        return;
+      }
+      onDone?.();
+    };
+    speech.speak(utterance);
+    return true;
+  }
+
+  private clearStoryTimer(): void {
+    if (this.storyTimer !== null) {
+      window.clearTimeout(this.storyTimer);
+      this.storyTimer = null;
+    }
+  }
+
+  private cancelStorySpeech(): void {
+    this.storySpeechToken += 1;
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+    }
+  }
+
+  private refreshStoryOverlays(): void {
+    if (!this.mapView) {
+      return;
+    }
+    this.mapView.setStoryOverlays([...this.storyOverlayById.values()].flat());
+  }
+
+  private curvePath(points: [number, number][], segments = 8): [number, number][] {
+    if (points.length < 3) {
+      return points;
+    }
+    const out: [number, number][] = [points[0]];
+    for (let i = 0; i < points.length - 1; i += 1) {
+      const p0 = points[Math.max(i - 1, 0)];
+      const p1 = points[i];
+      const p2 = points[i + 1];
+      const p3 = points[Math.min(i + 2, points.length - 1)];
+      for (let j = 1; j <= segments; j += 1) {
+        const t = j / segments;
+        const t2 = t * t;
+        const t3 = t2 * t;
+        const lon =
+          0.5 *
+          ((2 * p1[0]) +
+            (-p0[0] + p2[0]) * t +
+            (2 * p0[0] - 5 * p1[0] + 4 * p2[0] - p3[0]) * t2 +
+            (-p0[0] + 3 * p1[0] - 3 * p2[0] + p3[0]) * t3);
+        const lat =
+          0.5 *
+          ((2 * p1[1]) +
+            (-p0[1] + p2[1]) * t +
+            (2 * p0[1] - 5 * p1[1] + 4 * p2[1] - p3[1]) * t2 +
+            (-p0[1] + 3 * p1[1] - 3 * p2[1] + p3[1]) * t3);
+        out.push([lon, lat]);
+      }
+    }
+    return out;
+  }
+
+  private buildArrowHeadFeatures(
+    idPrefix: string,
+    points: [number, number][],
+    color: string,
+    width: number,
+    opacity: number,
+    sizeDeg: number,
+    spacingDeg: number
+  ): Feature<Geometry>[] {
+    if (points.length < 2) {
+      return [];
+    }
+    const heads: Feature<Geometry>[] = [];
+    let distanceAccumulator = 0;
+    for (let i = 1; i < points.length; i += 1) {
+      const a = points[i - 1];
+      const b = points[i];
+      const dx = b[0] - a[0];
+      const dy = b[1] - a[1];
+      const segmentLen = Math.hypot(dx, dy);
+      if (segmentLen <= 0.0001) {
+        continue;
+      }
+      let cursor = spacingDeg - distanceAccumulator;
+      while (cursor <= segmentLen) {
+        const t = cursor / segmentLen;
+        const tip: [number, number] = [a[0] + dx * t, a[1] + dy * t];
+        const angle = Math.atan2(dy, dx);
+        const branch = sizeDeg;
+        const spread = Math.PI / 7;
+        const left: [number, number] = [
+          tip[0] - branch * Math.cos(angle - spread),
+          tip[1] - branch * Math.sin(angle - spread)
+        ];
+        const right: [number, number] = [
+          tip[0] - branch * Math.cos(angle + spread),
+          tip[1] - branch * Math.sin(angle + spread)
+        ];
+        heads.push({
+          type: "Feature",
+          properties: {
+            id: `${idPrefix}_${heads.length + 1}`,
+            shapeType: "arrowhead",
+            color,
+            width,
+            opacity
+          },
+          geometry: { type: "LineString", coordinates: [left, tip, right] }
+        });
+        cursor += spacingDeg;
+      }
+      distanceAccumulator = Math.max(0, distanceAccumulator + segmentLen - Math.floor((distanceAccumulator + segmentLen) / spacingDeg) * spacingDeg);
+    }
+    return heads;
   }
 
   private handleHint(): void {
@@ -950,6 +1557,25 @@ export class App {
           .slice()
           .sort((a, b) => (a.packMeta?.rank ?? Number.MAX_SAFE_INTEGER) - (b.packMeta?.rank ?? Number.MAX_SAFE_INTEGER))
       : filtered;
+  }
+
+  private async ensureStoryEntitiesLoaded(packIds: string[]): Promise<void> {
+    const validPackIds = packIds.filter(Boolean);
+    for (const packId of validPackIds) {
+      if (!this.entitiesByPack[packId]) {
+        this.entitiesByPack[packId] = await loadPackEntities(packId);
+      }
+    }
+    const byId = new Map<string, Entity>();
+    for (const packId of validPackIds) {
+      const entities = this.entitiesByPack[packId] ?? [];
+      for (const entity of entities) {
+        if (!byId.has(entity.id)) {
+          byId.set(entity.id, entity);
+        }
+      }
+    }
+    this.activePackEntities = [...byId.values()];
   }
 
   private effectiveDifficulty(entity: Entity): Difficulty {

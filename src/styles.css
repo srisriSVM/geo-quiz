@@ -1133,3 +1133,20 @@ body,
   }
 
 }
+.story-select-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 8px 0 10px;
+  font-size: 0.9rem;
+  color: #334155;
+}
+
+.story-select-wrap select {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-size: 0.95rem;
+  background: #fff;
+  color: #0f172a;
+}

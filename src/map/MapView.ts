@@ -1,5 +1,5 @@
 import type { Feature, FeatureCollection, Geometry } from "geojson";
-import maplibregl, { type Map as MapLibreMap } from "maplibre-gl";
+import maplibregl, { type FlyToOptions, type Map as MapLibreMap, type PaddingOptions } from "maplibre-gl";
 import type { Entity, Pack } from "../data/types";
 import {
   getDarkQuizStyle,
@@ -17,6 +17,7 @@ const SOURCE_POINTS = "entities-points-source";
 const SOURCE_RANK_POINTS = "entities-rank-points-source";
 const SOURCE_TARGET_LINE = "entities-target-line-source";
 const SOURCE_USA_STATE_BORDERS = "usa-state-borders-source";
+const SOURCE_STORY_OVERLAYS = "story-overlays-source";
 
 const LAYER_POLYGONS = "entities-polygons";
 const LAYER_POLYGON_OUTLINE = "entities-polygon-outline";
@@ -35,8 +36,13 @@ const LAYER_HIGHLIGHT_POINT = "entities-highlight-point";
 const LAYER_HIGHLIGHT_LABEL = "entities-highlight-label";
 const LAYER_USA_STATE_FILL = "usa-state-fill";
 const LAYER_USA_STATE_BORDERS = "usa-state-borders";
+const LAYER_STORY_OVERLAY_LINE = "story-overlay-line";
+const LAYER_STORY_OVERLAY_AREA = "story-overlay-area";
+const LAYER_STORY_OVERLAY_AREA_OUTLINE = "story-overlay-area-outline";
+const LAYER_STORY_OVERLAY_ARROWS = "story-overlay-arrows";
+const LAYER_STORY_OVERLAY_ARROWHEADS = "story-overlay-arrowheads";
 
-type Mode = "learn" | "quiz";
+type Mode = "learn" | "quiz" | "story";
 type MapDetail =
   | "quiz_clean"
   | "reference_full"
@@ -78,6 +84,7 @@ export class MapView {
   private pendingLowDataMode = true;
   private pendingMasteryById: Record<string, "not_learned" | "learning" | "mastered"> = {};
   private pendingShowPolygons = true;
+  private pendingStoryOverlays: FeatureCollection = { type: "FeatureCollection", features: [] };
   private pendingTargetMarkerShape: TargetMarkerShape = "star";
   private pendingTargetMarkerColor: TargetMarkerColor = "cyan";
   private pendingFocusEntity: Entity | null = null;
@@ -148,6 +155,28 @@ export class MapView {
       return;
     }
 
+    if (mode === "story") {
+      this.setLayerVisibility(LAYER_POLYGONS, "none");
+      this.setLayerVisibility(LAYER_POLYGON_OUTLINE, "none");
+      this.setLayerVisibility(LAYER_LINES_CASING, "none");
+      this.setLayerVisibility(LAYER_LINES, "none");
+      this.setLayerVisibility(LAYER_TARGET_LINE_CASING, "visible");
+      this.setLayerVisibility(LAYER_TARGET_LINE, "visible");
+      this.setLayerVisibility(LAYER_POINTS, "none");
+      this.setLayerVisibility(LAYER_MASTERED_BADGE, "none");
+      this.setLayerVisibility(LAYER_RANK_BADGE, "none");
+      this.setLayerVisibility(LAYER_RANK_TEXT, "none");
+      this.setLayerVisibility(LAYER_HIGHLIGHT_LABEL, "visible");
+      this.setLayerVisibility(LAYER_STORY_OVERLAY_AREA, "visible");
+      this.setLayerVisibility(LAYER_STORY_OVERLAY_AREA_OUTLINE, "visible");
+      this.setLayerVisibility(LAYER_STORY_OVERLAY_LINE, "visible");
+      this.setLayerVisibility(LAYER_STORY_OVERLAY_ARROWS, "visible");
+      this.setLayerVisibility(LAYER_STORY_OVERLAY_ARROWHEADS, "visible");
+      this.renderPointStatusMarkers();
+      this.renderHighlightedMarkers();
+      return;
+    }
+
     const showAll = mode === "learn";
     const hasPolygonEntities = this.pendingEntities.some((entity) => entity.geometryType === "polygon");
     const showPolygonContext = this.pendingShowPolygons && (showAll || hasPolygonEntities);
@@ -164,9 +193,40 @@ export class MapView {
     this.setLayerVisibility(LAYER_MASTERED_BADGE, showAll ? "visible" : "none");
     this.setLayerVisibility(LAYER_RANK_BADGE, "none");
     this.setLayerVisibility(LAYER_RANK_TEXT, "none");
-    this.setLayerVisibility(LAYER_HIGHLIGHT_LABEL, showAll ? "visible" : "none");
+    this.setLayerVisibility(LAYER_HIGHLIGHT_LABEL, mode === "learn" ? "visible" : "none");
+    this.setLayerVisibility(LAYER_STORY_OVERLAY_AREA, "none");
+    this.setLayerVisibility(LAYER_STORY_OVERLAY_AREA_OUTLINE, "none");
+    this.setLayerVisibility(LAYER_STORY_OVERLAY_LINE, "none");
+    this.setLayerVisibility(LAYER_STORY_OVERLAY_ARROWS, "none");
+    this.setLayerVisibility(LAYER_STORY_OVERLAY_ARROWHEADS, "none");
     this.renderPointStatusMarkers();
     this.renderHighlightedMarkers();
+  }
+
+  flyToViewport(
+    viewport: {
+      center: [number, number];
+      zoom: number;
+      bearing?: number;
+      pitch?: number;
+      padding?: Partial<PaddingOptions>;
+    },
+    durationMs = 800
+  ): void {
+    if (!this.map || !this.mapLoaded) {
+      return;
+    }
+    const flyToOptions: FlyToOptions = {
+      center: viewport.center,
+      zoom: viewport.zoom,
+      bearing: viewport.bearing ?? this.map.getBearing(),
+      pitch: viewport.pitch ?? this.map.getPitch(),
+      duration: durationMs
+    };
+    if (viewport.padding) {
+      flyToOptions.padding = viewport.padding as PaddingOptions;
+    }
+    this.map.flyTo(flyToOptions);
   }
 
   setPolygonVisibility(enabled: boolean): void {
@@ -234,6 +294,16 @@ export class MapView {
     this.pendingMasteryById = masteryById;
     this.setEntities(this.pendingEntities);
     this.renderPointStatusMarkers();
+  }
+
+  setStoryOverlays(features: Feature[]): void {
+    this.pendingStoryOverlays = { type: "FeatureCollection", features };
+    this.updateStoryOverlaySource();
+  }
+
+  clearStoryOverlays(): void {
+    this.pendingStoryOverlays = { type: "FeatureCollection", features: [] };
+    this.updateStoryOverlaySource();
   }
 
   setEntities(entities: Entity[]): void {
@@ -331,6 +401,7 @@ export class MapView {
     }
 
     this.syncUsaStateOverlaySource();
+    this.updateStoryOverlaySource();
     this.setEntities(this.pendingEntities);
     this.setMode(this.pendingMode);
     this.applyBaseDetailVisibility();
@@ -475,10 +546,6 @@ export class MapView {
   }
 
   private addEntityLayers(map: MapLibreMap): void {
-    if (map.getLayer(LAYER_HIGHLIGHT_LABEL)) {
-      return;
-    }
-
     const emptyData: FeatureCollection = { type: "FeatureCollection", features: [] };
 
     if (!map.getSource(SOURCE_POLYGONS)) {
@@ -501,6 +568,9 @@ export class MapView {
         type: "geojson",
         data: this.usaStatesGeoJson ?? emptyData
       });
+    }
+    if (!map.getSource(SOURCE_STORY_OVERLAYS)) {
+      map.addSource(SOURCE_STORY_OVERLAYS, { type: "geojson", data: emptyData });
     }
     void this.ensureUsaStateOverlayData();
 
@@ -754,6 +824,79 @@ export class MapView {
       }
     });
 
+    this.addLayerSafe({
+      id: LAYER_STORY_OVERLAY_AREA,
+      type: "fill",
+      source: SOURCE_STORY_OVERLAYS,
+      filter: ["==", ["get", "shapeType"], "area"],
+      paint: {
+        "fill-color": ["coalesce", ["get", "fillColor"], "#f59e0b"],
+        "fill-opacity": ["coalesce", ["get", "fillOpacity"], 0.22]
+      },
+      layout: { visibility: "none" }
+    });
+
+    this.addLayerSafe({
+      id: LAYER_STORY_OVERLAY_AREA_OUTLINE,
+      type: "line",
+      source: SOURCE_STORY_OVERLAYS,
+      filter: ["==", ["get", "shapeType"], "area"],
+      paint: {
+        "line-color": ["coalesce", ["get", "outlineColor"], "#f59e0b"],
+        "line-width": ["coalesce", ["get", "outlineWidth"], 3],
+        "line-opacity": ["coalesce", ["get", "opacity"], 1]
+      },
+      layout: { visibility: "none" }
+    });
+
+    this.addLayerSafe({
+      id: LAYER_STORY_OVERLAY_LINE,
+      type: "line",
+      source: SOURCE_STORY_OVERLAYS,
+      filter: ["==", ["get", "shapeType"], "line"],
+      paint: {
+        "line-color": ["coalesce", ["get", "color"], "#f59e0b"],
+        "line-width": ["coalesce", ["get", "width"], 5],
+        "line-opacity": ["coalesce", ["get", "opacity"], 1]
+      },
+      layout: { "line-cap": "round", "line-join": "round", visibility: "none" }
+    });
+
+    this.addLayerSafe({
+      id: LAYER_STORY_OVERLAY_ARROWHEADS,
+      type: "line",
+      source: SOURCE_STORY_OVERLAYS,
+      filter: ["==", ["get", "shapeType"], "arrowhead"],
+      paint: {
+        "line-color": ["coalesce", ["get", "color"], "#f59e0b"],
+        "line-width": ["coalesce", ["get", "width"], 3],
+        "line-opacity": ["coalesce", ["get", "opacity"], 1]
+      },
+      layout: { "line-cap": "round", "line-join": "round", visibility: "none" }
+    });
+
+    if (this.canUseTextLayers()) {
+      this.addLayerSafe({
+        id: LAYER_STORY_OVERLAY_ARROWS,
+        type: "symbol",
+        source: SOURCE_STORY_OVERLAYS,
+        filter: ["all", ["==", ["get", "shapeType"], "line"], ["==", ["get", "hasArrow"], 1]],
+        layout: {
+          "text-field": "➤",
+          "text-size": ["coalesce", ["get", "arrowSize"], 16],
+          "symbol-placement": "line",
+          "symbol-spacing": ["coalesce", ["get", "arrowSpacing"], 90],
+          "text-allow-overlap": true,
+          "text-ignore-placement": true
+        },
+        paint: {
+          "text-color": ["coalesce", ["get", "color"], "#f59e0b"],
+          "text-halo-color": "rgba(255,255,255,0.75)",
+          "text-halo-width": 1.1
+        }
+      });
+    }
+
     if (this.canUseTextLayers()) {
       this.addLayerSafe({
         id: LAYER_HIGHLIGHT_LABEL,
@@ -805,6 +948,21 @@ export class MapView {
     }
     map.moveLayer(LAYER_TARGET_LINE_CASING);
     map.moveLayer(LAYER_TARGET_LINE);
+    map.moveLayer(LAYER_STORY_OVERLAY_AREA);
+    map.moveLayer(LAYER_STORY_OVERLAY_AREA_OUTLINE);
+    map.moveLayer(LAYER_STORY_OVERLAY_LINE);
+    map.moveLayer(LAYER_STORY_OVERLAY_ARROWHEADS);
+    if (map.getLayer(LAYER_STORY_OVERLAY_ARROWS)) {
+      map.moveLayer(LAYER_STORY_OVERLAY_ARROWS);
+    }
+  }
+
+  private updateStoryOverlaySource(): void {
+    if (!this.map || !this.mapLoaded) {
+      return;
+    }
+    const source = this.map.getSource(SOURCE_STORY_OVERLAYS) as maplibregl.GeoJSONSource | undefined;
+    source?.setData(this.pendingStoryOverlays);
   }
 
   private applyUsStateOverlayVisibility(): void {
@@ -1035,6 +1193,9 @@ export class MapView {
     this.pointStatusMarkers = [];
     this.pointStatusMarkerByEntityId.clear();
     if (!this.map || !this.mapLoaded) {
+      return;
+    }
+    if (this.pendingMode !== "learn") {
       return;
     }
     for (const entity of this.pendingEntities) {

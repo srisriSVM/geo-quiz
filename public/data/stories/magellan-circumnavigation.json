@@ -1,0 +1,366 @@
+{
+  "id": "magellan-circumnavigation",
+  "title": "Magellan and the First Circumnavigation",
+  "subtitle": "A dangerous voyage that changed world geography",
+  "theme": "history-route",
+  "ageBand": "9-12",
+  "difficulty": "medium",
+  "estimatedDurationSec": 220,
+  "heroEntityIds": ["country_spain", "sea_pacific", "sea_indian", "strait_gibraltar", "strait_malacca"],
+  "relatedPackIds": ["world_countries", "world_seas_gulfs_bays", "world_straits_canals"],
+  "intro": "In 1519, Ferdinand Magellan began a voyage to reach Asia by sailing west. The expedition proved Earth could be circled by sea.",
+  "screenplay": {
+    "version": "v1",
+    "defaultVoice": {
+      "provider": "browser",
+      "lang": "en-US",
+      "rate": 0.94,
+      "pitch": 1
+    },
+    "openingViewport": {
+      "center": [-5, 20],
+      "zoom": 1.55
+    },
+    "scenes": [
+      {
+        "id": "scene_1_start_spain",
+        "title": "Departure from Spain (1519)",
+        "steps": [
+          {
+            "type": "clearOverlays"
+          },
+          {
+            "type": "flyTo",
+            "viewport": { "center": [-8, 38], "zoom": 4.2 },
+            "durationMs": 2000
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "country_spain",
+            "durationMs": 1200
+          },
+          {
+            "type": "drawArrowPath",
+            "id": "magellan_leg_1_iberia_to_cape_verde",
+            "coordinates": [[-6.2, 36.7], [-9.5, 31.5], [-14.0, 25.0], [-18.0, 18.0], [-23.5, 15.0]],
+            "style": {
+              "color": "#f59e0b",
+              "width": 4.5,
+              "curved": true,
+              "arrowSize": 0.22,
+              "arrowSpacing": 1.2
+            },
+            "durationMs": 1500
+          },
+          {
+            "type": "narrate",
+            "text": "Magellan sailed under the Spanish crown in 1519 with five ships. The goal was to reach the Spice Islands by sailing west, not east around Africa."
+          }
+        ]
+      },
+      {
+        "id": "scene_2_atlantic_crossing",
+        "title": "Across the Atlantic",
+        "steps": [
+          {
+            "type": "flyTo",
+            "viewport": { "center": [-30, 10], "zoom": 2.2 },
+            "durationMs": 2200
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "sea_atlantic",
+            "durationMs": 1200
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "country_cpv",
+            "durationMs": 1100
+          },
+          {
+            "type": "drawArrowPath",
+            "id": "magellan_leg_2_atlantic_to_patagonia",
+            "coordinates": [[-23.5, 15.0], [-30.0, 5.0], [-36.0, -7.0], [-43.0, -20.0], [-50.0, -34.0], [-58.0, -47.0]],
+            "style": {
+              "color": "#f59e0b",
+              "width": 4.5,
+              "curved": true,
+              "arrowSize": 0.22,
+              "arrowSpacing": 1.4
+            },
+            "durationMs": 1700
+          },
+          {
+            "type": "narrate",
+            "text": "The fleet crossed the Atlantic and stopped near Cape Verde before heading toward South America. Ocean winds and currents were crucial for navigation."
+          }
+        ]
+      },
+      {
+        "id": "scene_3_south_america_search",
+        "title": "Searching South America",
+        "steps": [
+          {
+            "type": "clearOverlays"
+          },
+          {
+            "type": "flyTo",
+            "viewport": { "center": [-63, -38], "zoom": 3.2 },
+            "durationMs": 2200
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "country_arg",
+            "durationMs": 1100
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "country_chl",
+            "durationMs": 1100
+          },
+          {
+            "type": "clearHighlight",
+            "durationMs": 500
+          },
+          {
+            "type": "showCallout",
+            "at": [-72.5, -53.5],
+            "title": "Strait of Magellan",
+            "body": "This narrow passage at South America's tip linked the Atlantic to the Pacific."
+          },
+          {
+            "type": "drawArrowPath",
+            "id": "magellan_strait_route",
+            "coordinates": [[-74.2, -52.5], [-73.4, -53.1], [-72.4, -53.5], [-71.3, -53.2], [-70.5, -52.9]],
+            "style": {
+              "color": "#f59e0b",
+              "width": 5,
+              "curved": true,
+              "arrowSize": 0.2,
+              "arrowSpacing": 0.8
+            },
+            "durationMs": 1700
+          },
+          {
+            "type": "narrate",
+            "text": "After months of searching, the expedition found a winding passage now called the Strait of Magellan. This was the key gateway to a new ocean."
+          }
+        ]
+      },
+      {
+        "id": "scene_4_pacific_crossing",
+        "title": "The Vast Pacific",
+        "steps": [
+          {
+            "type": "clearOverlays"
+          },
+          {
+            "type": "flyTo",
+            "viewport": { "center": [-130, 5], "zoom": 1.85 },
+            "durationMs": 2500
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "sea_pacific",
+            "durationMs": 1300
+          },
+          {
+            "type": "drawArrowPath",
+            "id": "magellan_leg_4a_pacific_crossing",
+            "coordinates": [[-70.5, -52.9], [-86.0, -41.0], [-105.0, -29.0], [-124.0, -16.0], [-143.0, -2.0], [-160.0, 7.0], [-172.0, 11.0]],
+            "style": {
+              "color": "#38bdf8",
+              "width": 4.8,
+              "curved": true,
+              "arrowSize": 0.22,
+              "arrowSpacing": 2.2
+            },
+            "durationMs": 1400
+          },
+          {
+            "type": "drawArrowPath",
+            "id": "magellan_leg_4b_pacific_crossing",
+            "coordinates": [[178.0, 12.0], [166.0, 12.0], [154.0, 11.0], [142.0, 10.0], [130.0, 10.0], [126.0, 10.0]],
+            "style": {
+              "color": "#38bdf8",
+              "width": 4.8,
+              "curved": true,
+              "arrowSize": 0.22,
+              "arrowSpacing": 2.2
+            },
+            "durationMs": 1400
+          },
+          {
+            "type": "narrate",
+            "text": "Magellan named this ocean the Pacific because waters first seemed calm. But the crossing was brutal: months at sea brought starvation and scurvy."
+          }
+        ]
+      },
+      {
+        "id": "scene_5_philippines",
+        "title": "The Philippines and Magellan's Death",
+        "steps": [
+          {
+            "type": "clearOverlays"
+          },
+          {
+            "type": "flyTo",
+            "viewport": { "center": [123, 10], "zoom": 4.4 },
+            "durationMs": 2200
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "country_phl",
+            "durationMs": 1200
+          },
+          {
+            "type": "drawArrowPath",
+            "id": "magellan_leg_5_philippines_to_moluccas",
+            "coordinates": [[126.0, 10.0], [129.0, 6.0], [132.0, 2.0], [129.0, -1.5], [126.0, -3.0]],
+            "style": {
+              "color": "#f59e0b",
+              "width": 4.5,
+              "curved": true,
+              "arrowSize": 0.2,
+              "arrowSpacing": 0.9
+            },
+            "durationMs": 1400
+          },
+          {
+            "type": "narrate",
+            "text": "In 1521, the expedition reached the Philippines. Magellan was killed at the Battle of Mactan, so he did not personally complete the full circle."
+          }
+        ]
+      },
+      {
+        "id": "scene_6_spice_islands_indian",
+        "title": "Spice Islands to Indian Ocean",
+        "steps": [
+          {
+            "type": "clearOverlays"
+          },
+          {
+            "type": "flyTo",
+            "viewport": { "center": [110, -5], "zoom": 3.6 },
+            "durationMs": 2200
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "country_idn",
+            "durationMs": 1100
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "sea_indian",
+            "durationMs": 1200
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "strait_malacca",
+            "durationMs": 1000
+          },
+          {
+            "type": "drawArrowPath",
+            "id": "magellan_leg_6_indian_ocean",
+            "coordinates": [[126.0, -3.0], [112.0, -6.0], [99.0, -7.5], [84.0, -10.0], [66.0, -15.0], [48.0, -22.0], [33.0, -28.0], [22.0, -33.0]],
+            "style": {
+              "color": "#f59e0b",
+              "width": 4.7,
+              "curved": true,
+              "arrowSize": 0.22,
+              "arrowSpacing": 1.7
+            },
+            "durationMs": 1800
+          },
+          {
+            "type": "narrate",
+            "text": "The survivors loaded valuable spices in island Southeast Asia and sailed west across the Indian Ocean. Dangerous monsoon winds and storms threatened the return."
+          }
+        ]
+      },
+      {
+        "id": "scene_7_around_africa_home",
+        "title": "Around Africa and Back to Spain",
+        "steps": [
+          {
+            "type": "clearOverlays"
+          },
+          {
+            "type": "flyTo",
+            "viewport": { "center": [10, -25], "zoom": 2.5 },
+            "durationMs": 2200
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "country_zaf",
+            "durationMs": 1100
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "sea_indian",
+            "durationMs": 1100
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "sea_atlantic",
+            "durationMs": 1100
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "country_spain",
+            "durationMs": 1200
+          },
+          {
+            "type": "drawArrowPath",
+            "id": "magellan_leg_7_return_to_spain",
+            "coordinates": [[22.0, -33.0], [12.0, -29.0], [2.0, -18.0], [-6.0, -6.0], [-8.0, 10.0], [-7.0, 24.0], [-6.2, 36.7]],
+            "style": {
+              "color": "#22c55e",
+              "width": 4.8,
+              "curved": true,
+              "arrowSize": 0.22,
+              "arrowSpacing": 1.3
+            },
+            "durationMs": 1700
+          },
+          {
+            "type": "narrate",
+            "text": "Only one ship, the Victoria, reached Spain in 1522 under Juan Sebastian Elcano. This completed the first successful circumnavigation of Earth."
+          }
+        ]
+      },
+      {
+        "id": "scene_8_recap",
+        "title": "Why This Voyage Matters",
+        "steps": [
+          {
+            "type": "clearOverlays"
+          },
+          {
+            "type": "flyTo",
+            "viewport": { "center": [0, 12], "zoom": 1.45 },
+            "durationMs": 1800
+          },
+          {
+            "type": "narrate",
+            "text": "The voyage connected Atlantic, Pacific, and Indian routes in one continuous journey. It changed maps, trade geography, and how people understood the scale of the planet."
+          },
+          {
+            "type": "checkpoint",
+            "quizId": "quiz_magellan_recap"
+          }
+        ]
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "quiz_magellan_recap",
+      "question": "Who led the final return to Spain in 1522 after Magellan died?",
+      "type": "multiple-choice",
+      "options": ["Francis Drake", "Juan Sebastian Elcano", "Vasco da Gama", "Christopher Columbus"],
+      "answer": "Juan Sebastian Elcano"
+    }
+  ],
+  "tags": ["circumnavigation", "age-of-exploration", "world-routes", "history"]
+}

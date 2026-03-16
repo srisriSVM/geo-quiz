@@ -7,7 +7,7 @@ const HUD_MINIMIZED_KEY = "geo-bee-hud-minimized";
 const ALL_REGIONS_VALUE = "__all_regions__";
 
 type HudActions = {
-  onModeChange: (mode: "learn" | "quiz") => void;
+  onModeChange: (mode: "learn" | "quiz" | "story") => void;
   onPackChange: (packId: string) => void;
   onMapDetailChange: (
     mapDetail:
@@ -51,6 +51,8 @@ export class Hud {
   private readonly modeSelect: HTMLSelectElement;
   private readonly regionSelect: HTMLSelectElement;
   private readonly packSelect: HTMLSelectElement;
+  private readonly regionLabelEl: HTMLElement;
+  private readonly packLabelEl: HTMLElement;
   private readonly mapDetailSelect: HTMLSelectElement;
   private readonly lowDataCheckbox: HTMLInputElement;
   private readonly polygonCheckbox: HTMLInputElement;
@@ -80,7 +82,7 @@ export class Hud {
   private readonly settingsDragHandleEl: HTMLElement;
   private readonly packs: Pack[];
   private selectedRegion = ALL_REGIONS_VALUE;
-  private mode: "learn" | "quiz" = "learn";
+  private mode: "learn" | "quiz" | "story" = "learn";
   private dragging = false;
   private dragOffsetX = 0;
   private dragOffsetY = 0;
@@ -98,11 +100,11 @@ export class Hud {
     this.root.innerHTML = `
       <div class="hud-pill" data-role="hud-pill">
         <div class="hud-primary-controls" data-role="primary-controls">
-          <label>
+          <label data-role="region-wrap">
             Region
             <select aria-label="Region" data-role="region"></select>
           </label>
-          <label>
+          <label data-role="pack-wrap">
             Pack
             <select aria-label="Pack" data-role="pack"></select>
           </label>
@@ -124,6 +126,7 @@ export class Hud {
           <select aria-label="Mode" data-role="mode">
             <option value="learn">Learn</option>
             <option value="quiz">Quiz</option>
+            <option value="story">Story</option>
           </select>
         </label>
         <span data-role="summary" class="hud-summary">Progress: 0 / 0</span>
@@ -207,6 +210,8 @@ export class Hud {
     this.modeSelect = this.query<HTMLSelectElement>("[data-role='mode']");
     this.regionSelect = this.query<HTMLSelectElement>("[data-role='region']");
     this.packSelect = this.query<HTMLSelectElement>("[data-role='pack']");
+    this.regionLabelEl = this.query<HTMLElement>("[data-role='region-wrap']");
+    this.packLabelEl = this.query<HTMLElement>("[data-role='pack-wrap']");
     this.mapDetailSelect = this.query<HTMLSelectElement>("[data-role='map-detail']");
     this.lowDataCheckbox = this.query<HTMLInputElement>("[data-role='low-data']");
     this.polygonCheckbox = this.query<HTMLInputElement>("[data-role='show-polygons']");
@@ -243,7 +248,13 @@ export class Hud {
     this.rebuildPackOptions(this.packs[0]?.id);
 
     this.modeSelect.addEventListener("change", () => {
-      actions.onModeChange(this.modeSelect.value === "quiz" ? "quiz" : "learn");
+      if (this.modeSelect.value === "quiz") {
+        actions.onModeChange("quiz");
+      } else if (this.modeSelect.value === "story") {
+        actions.onModeChange("story");
+      } else {
+        actions.onModeChange("learn");
+      }
     });
 
     this.regionSelect.addEventListener("change", () => {
@@ -471,19 +482,22 @@ export class Hud {
     });
   }
 
-  setMode(mode: "learn" | "quiz"): void {
+  setMode(mode: "learn" | "quiz" | "story"): void {
     this.mode = mode;
     this.modeSelect.value = mode;
     const inQuiz = mode === "quiz";
+    const inStory = mode === "story";
+    this.regionLabelEl.style.display = inStory ? "none" : "";
+    this.packLabelEl.style.display = inStory ? "none" : "";
     this.hintButton.style.display = inQuiz ? "inline-block" : "none";
     this.revealButton.style.display = inQuiz ? "inline-block" : "none";
-    this.learnKnownButton.style.display = inQuiz ? "none" : "inline-block";
-    this.learnPracticeButton.style.display = inQuiz ? "none" : "inline-block";
-    this.learnRepeatButton.style.display = inQuiz ? "none" : "inline-block";
+    this.learnKnownButton.style.display = inQuiz || inStory ? "none" : "inline-block";
+    this.learnPracticeButton.style.display = inQuiz || inStory ? "none" : "inline-block";
+    this.learnRepeatButton.style.display = inQuiz || inStory ? "none" : "inline-block";
     this.learnPrevButton.style.display = inQuiz ? "none" : "inline-block";
     this.learnNextButton.style.display = inQuiz ? "none" : "inline-block";
-    this.quickSearchButton.style.display = inQuiz ? "none" : "inline-block";
-    this.detailToggleButton.style.display = "none";
+    this.quickSearchButton.style.display = inQuiz || inStory ? "none" : "inline-block";
+    this.detailToggleButton.style.display = inStory ? "none" : "none";
   }
 
   setPack(packId: string): void {

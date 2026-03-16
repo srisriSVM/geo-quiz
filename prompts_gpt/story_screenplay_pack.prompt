@@ -1,0 +1,473 @@
+Yes — for story mode, you want a separate screenplay JSON. I would not overload Entity too much.
+
+Your current repo already has a solid base for this:
+	•	Entity already carries geographic identity, geometry, label point, facts, media, and packIds, which is great for quiz/discovery mode.  ￼
+	•	The app is already organized into app, data, map, quiz, storage, ui, and utils, and the data layout is pack/entity-oriented, which is a strong starting point for adding story playback cleanly.  ￼
+
+My recommendation:
+
+1. Keep Entity mostly as-is
+
+Use Entity for:
+	•	what a place/feature is
+	•	where it is
+	•	quick facts/media
+	•	quiz membership
+
+Do not put scene timing, narration lines, camera moves, or TTS sequencing into Entity.
+
+That belongs in a Story / Screenplay layer.
+
+⸻
+
+2. Add a new concept: StoryPack
+
+Today Pack is basically a content grouping plus default viewport. That is perfect for quizzes, but story lessons need more structure than that.  ￼
+
+So I’d keep:
+	•	Pack = quiz/discovery grouping
+	•	StoryPack = guided animated lesson
+
+Example idea:
+
+type StoryPack = {
+  id: string;
+  title: string;
+  subtitle?: string;
+  theme?: "river-journey" | "continent-tour" | "history-route" | "concept-explainer";
+  ageBand?: AgeBand;
+  difficulty?: Difficulty;
+  estimatedDurationSec?: number;
+  heroEntityIds: string[];       // main entities featured
+  relatedPackIds?: string[];     // connect back to quiz packs
+  coverImageUrl?: string;
+  intro?: string;
+  screenplay: Screenplay;
+  quiz?: StoryQuizCheckpoint[];
+  tags?: string[];
+};
+
+
+⸻
+
+3. Add a Screenplay model
+
+Yes — this is the right abstraction.
+
+type Screenplay = {
+  version: "v1";
+  defaultVoice?: {
+    provider?: "browser";
+    lang?: string;
+    rate?: number;
+    pitch?: number;
+  };
+  openingViewport?: Viewport;
+  scenes: StoryScene[];
+};
+
+type Viewport = {
+  center: [number, number];
+  zoom: number;
+  bearing?: number;
+  pitch?: number;
+  padding?: { top?: number; right?: number; bottom?: number; left?: number };
+};
+
+
+⸻
+
+4. Scene-based animation is the key
+
+Each scene should say:
+	•	what appears on map
+	•	what camera does
+	•	what narration says
+	•	what gets highlighted
+	•	when to pause
+
+type StoryScene = {
+  id: string;
+  title: string;
+  objective?: string;
+  durationSec?: number;
+  viewport?: Viewport;
+  steps: StoryStep[];
+  checkpointQuizId?: string;
+};
+
+
+⸻
+
+5. Step-level actions
+
+This is where the magic happens.
+
+type StoryStep =
+  | { type: "narrate"; text: string; tts?: TtsSpec; caption?: string }
+  | { type: "flyTo"; viewport: Viewport; durationMs?: number }
+  | { type: "highlightEntity"; entityId: string; style?: HighlightStyle; durationMs?: number }
+  | { type: "showEntityLabel"; entityId: string; label?: string; durationMs?: number }
+  | { type: "drawGeometry"; entityId: string; animation?: "trace" | "fadeIn"; durationMs?: number }
+  | { type: "showCallout"; at: [number, number]; title: string; body?: string; durationMs?: number }
+  | { type: "showFactCard"; entityId?: string; title: string; value: string; icon?: string; durationMs?: number }
+  | { type: "compareEntities"; entityIds: string[]; mode?: "bounds" | "labels" }
+  | { type: "pause"; durationMs: number }
+  | { type: "playAmbient"; audioUrl: string }
+  | { type: "checkpoint"; quizId: string };
+
+type TtsSpec = {
+  voice?: string;
+  lang?: string;
+  rate?: number;
+  pitch?: number;
+  autoPlay?: boolean;
+};
+
+type HighlightStyle = {
+  colorToken?: string;
+  lineWidth?: number;
+  glow?: boolean;
+  pulse?: boolean;
+};
+
+
+⸻
+
+6. Changes I would make to Entity
+
+Only a few.
+
+Add storyHooks
+
+Very useful for AI and manual storytelling.
+
+storyHooks?: string[];
+
+Example for Mekong:
+	•	“A river that starts near the Tibetan Plateau and ends in a giant delta.”
+	•	“A river connecting six countries in Southeast Asia.”
+
+Add relatedEntityIds
+
+Helps build scenes and quiz links.
+
+relatedEntityIds?: string[];
+
+For Mekong:
+	•	Tibet/Qinghai source region
+	•	China
+	•	Laos
+	•	Thailand
+	•	Cambodia
+	•	Vietnam
+	•	Mekong Delta
+	•	Tonlé Sap
+
+Add viewportHint
+
+Useful when an entity’s bbox is not ideal for camera framing.
+
+viewportHint?: {
+  center: [number, number];
+  zoom: number;
+  bearing?: number;
+  pitch?: number;
+};
+
+Optional: add storyPriority
+
+Helpful when many entities exist in a pack.
+
+storyPriority?: number;
+
+I would not add narration text directly to Entity.
+
+⸻
+
+7. Keep packIds, but don’t use them as story structure
+
+packIds should remain “membership.”
+Story flow should live entirely in StoryPack.screenplay.
+
+That keeps quizzes reusable:
+	•	Mekong can belong to world_rivers
+	•	also appear in southeast_asia_rivers
+	•	also be the hero in story_mekong_journey
+
+⸻
+
+8. Suggested pack split
+
+I’d structure it like this:
+
+type Pack = {
+  id: string;
+  name: string;
+  group?: string;
+  types: EntityType[];
+  defaultViewport: Viewport;
+};
+
+type StoryPackRef = {
+  id: string;
+  title: string;
+  heroEntityIds: string[];
+  coverEntityId?: string;
+  estimatedDurationSec?: number;
+};
+
+Then maybe a registry:
+
+type StoryPackIndex = StoryPackRef[];
+
+So the home screen can show:
+	•	Quiz Packs
+	•	Story Packs
+
+⸻
+
+9. Mekong River story example
+
+Here is a good V1 screenplay.
+
+{
+  "id": "story_mekong_journey",
+  "title": "Journey Along the Mekong",
+  "subtitle": "From highlands to delta",
+  "theme": "river-journey",
+  "ageBand": "9-12",
+  "difficulty": "easy",
+  "estimatedDurationSec": 150,
+  "heroEntityIds": [
+    "river_mekong",
+    "basin_mekong"
+  ],
+  "relatedPackIds": ["world_rivers"],
+  "intro": "Let us follow the Mekong River from its high beginnings to the sea.",
+  "screenplay": {
+    "version": "v1",
+    "defaultVoice": {
+      "provider": "browser",
+      "lang": "en-US",
+      "rate": 0.95,
+      "pitch": 1
+    },
+    "openingViewport": {
+      "center": [104, 16],
+      "zoom": 3.2
+    },
+    "scenes": [
+      {
+        "id": "scene_1_intro",
+        "title": "Meet the Mekong",
+        "steps": [
+          {
+            "type": "flyTo",
+            "viewport": { "center": [104, 16], "zoom": 3.2 },
+            "durationMs": 2500
+          },
+          {
+            "type": "highlightEntity",
+            "entityId": "river_mekong",
+            "style": { "glow": true, "pulse": true },
+            "durationMs": 1800
+          },
+          {
+            "type": "narrate",
+            "text": "The Mekong is one of Asia's great rivers. It travels through mainland Southeast Asia and helps millions of people live, farm, and fish."
+          }
+        ]
+      },
+      {
+        "id": "scene_2_basin",
+        "title": "A huge river basin",
+        "steps": [
+          {
+            "type": "highlightEntity",
+            "entityId": "basin_mekong",
+            "style": { "glow": true },
+            "durationMs": 1600
+          },
+          {
+            "type": "showFactCard",
+            "title": "What is a basin?",
+            "value": "A river basin is the land area where rain and streams drain into one main river."
+          },
+          {
+            "type": "narrate",
+            "text": "All the rain and streams in this wide region help feed the Mekong."
+          }
+        ]
+      },
+      {
+        "id": "scene_3_countries",
+        "title": "Countries along the river",
+        "steps": [
+          {
+            "type": "showCallout",
+            "at": [102.5, 18],
+            "title": "Southeast Asia",
+            "body": "The Mekong connects several countries."
+          },
+          {
+            "type": "narrate",
+            "text": "As the river moves south, it touches or passes through China, Myanmar, Laos, Thailand, Cambodia, and Vietnam."
+          }
+        ]
+      },
+      {
+        "id": "scene_4_life_on_the_river",
+        "title": "A river full of life",
+        "steps": [
+          {
+            "type": "flyTo",
+            "viewport": { "center": [104.8, 12.5], "zoom": 4.5 },
+            "durationMs": 2200
+          },
+          {
+            "type": "narrate",
+            "text": "People use the Mekong for farming, transport, and fishing. In many places, the river is like a moving road and a source of food."
+          }
+        ]
+      },
+      {
+        "id": "scene_5_delta",
+        "title": "The Mekong Delta",
+        "steps": [
+          {
+            "type": "flyTo",
+            "viewport": { "center": [106.5, 10.2], "zoom": 6 },
+            "durationMs": 2400
+          },
+          {
+            "type": "showCallout",
+            "at": [106.5, 10.2],
+            "title": "Mekong Delta",
+            "body": "Here the river spreads into many channels before reaching the sea."
+          },
+          {
+            "type": "narrate",
+            "text": "At the end of its journey, the Mekong fans out into a fertile delta in Vietnam before entering the South China Sea."
+          }
+        ]
+      },
+      {
+        "id": "scene_6_recap",
+        "title": "Recap",
+        "steps": [
+          {
+            "type": "flyTo",
+            "viewport": { "center": [104, 16], "zoom": 3.2 },
+            "durationMs": 1800
+          },
+          {
+            "type": "narrate",
+            "text": "So remember the Mekong this way: a great river, a huge basin, many countries, and a rich delta at the end."
+          },
+          {
+            "type": "checkpoint",
+            "quizId": "quiz_mekong_recap"
+          }
+        ]
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "quiz_mekong_recap",
+      "question": "What forms at the end of the Mekong in Vietnam?",
+      "type": "multiple-choice",
+      "options": [
+        "A canyon",
+        "A delta",
+        "A glacier",
+        "A plateau"
+      ],
+      "answer": "A delta"
+    }
+  ]
+}
+
+
+⸻
+
+10. What is missing in your current Mekong entity
+
+Your current sample river_mekong is usable, but for story mode it is still a bit thin:
+	•	the line geometry is very coarse
+	•	there are no country-by-country waypoints
+	•	there is no explicit source / mouth / downstream progression
+	•	there are no linked supporting entities like the delta or Tonlé Sap
+
+So I’d add a story helper object, either inside entity or in separate story data:
+
+riverStoryMeta?: {
+  sourcePoint?: [number, number];
+  mouthPoint?: [number, number];
+  waypointPoints?: [number, number][];
+  downstreamEntityIds?: string[];
+};
+
+For rivers specifically, this helps a lot.
+
+⸻
+
+11. Best design decision
+
+My strongest recommendation:
+
+Separate 3 layers
+
+Entities
+	•	canonical geography objects
+
+Packs
+	•	quiz / browse grouping
+
+StoryPacks
+	•	cinematic guided lessons
+
+That separation will keep your code clean.
+
+⸻
+
+12. V1 UI flow
+
+For Story Packs:
+
+Home
+	•	Quiz Packs
+	•	Story Packs
+
+Story Pack page
+	•	cover
+	•	duration
+	•	age band
+	•	start story
+
+Player
+	•	map canvas
+	•	captions/subtitles
+	•	play/pause
+	•	scene timeline
+	•	“next”
+	•	“quiz checkpoint”
+
+⸻
+
+13. Practical next step
+
+I’d do this next:
+	1.	create src/story/types.ts
+	2.	create public/data/stories/mekong-journey.json
+	3.	add a tiny story player that supports only:
+	•	flyTo
+	•	highlightEntity
+	•	narrate
+	•	showCallout
+	•	checkpoint
+
+That is enough to make the first magical demo.
+
+If you want, next I can draft the exact TypeScript interfaces for StoryPack and StoryScene to fit your repo style.
