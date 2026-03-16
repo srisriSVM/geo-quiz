@@ -1,0 +1,80 @@
+{
+  "id": "story-overlay-arrows-demo",
+  "title": "Story Overlay Arrows Demo",
+  "subtitle": "Testing curved route arrows",
+  "theme": "concept-explainer",
+  "ageBand": "9-12",
+  "difficulty": "easy",
+  "estimatedDurationSec": 60,
+  "heroEntityIds": ["country_chl", "country_arg"],
+  "relatedPackIds": ["world_countries"],
+  "intro": "A tiny story to verify custom story overlays and arrow paths.",
+  "screenplay": {
+    "version": "v1",
+    "defaultVoice": {
+      "provider": "browser",
+      "lang": "en-US",
+      "rate": 0.94,
+      "pitch": 1
+    },
+    "openingViewport": {
+      "center": [-71.8, -53.2],
+      "zoom": 5.1
+    },
+    "scenes": [
+      {
+        "id": "scene_1_setup",
+        "title": "Route Near the Strait",
+        "steps": [
+          { "type": "clearOverlays" },
+          {
+            "type": "flyTo",
+            "viewport": { "center": [-71.8, -53.2], "zoom": 5.2 },
+            "durationMs": 1400
+          },
+          {
+            "type": "drawArrowPath",
+            "id": "demo_magellan_route",
+            "coordinates": [[-74.2, -52.5], [-73.4, -53.1], [-72.4, -53.5], [-71.3, -53.2], [-70.5, -52.9]],
+            "style": {
+              "color": "#f59e0b",
+              "width": 5,
+              "curved": true,
+              "arrowSize": 0.18,
+              "arrowSpacing": 0.75
+            },
+            "durationMs": 1200
+          },
+          {
+            "type": "narrate",
+            "text": "This is a custom curved route with directional arrows. It does not depend on an existing entity geometry."
+          }
+        ]
+      },
+      {
+        "id": "scene_2_cleanup",
+        "title": "Clear Overlay",
+        "steps": [
+          {
+            "type": "clearOverlays",
+            "ids": ["demo_magellan_route"]
+          },
+          {
+            "type": "narrate",
+            "text": "Overlay cleared. This confirms we can add and remove custom story geometry from JSON."
+          }
+        ]
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "quiz_overlay_demo",
+      "question": "What did we draw in scene one?",
+      "type": "multiple-choice",
+      "options": ["A custom curved arrow route", "A river entity only", "A country polygon only", "Nothing"],
+      "answer": "A custom curved arrow route"
+    }
+  ],
+  "tags": ["story-overlays", "arrows", "debug"]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "mekong-journey",
+    "title": "Journey Along the Mekong",
+    "heroEntityIds": ["river_mekong", "basin_mekong"],
+    "coverEntityId": "river_mekong",
+    "estimatedDurationSec": 150
+  },
+  {
+    "id": "magellan-circumnavigation",
+    "title": "Magellan and the First Circumnavigation",
+    "heroEntityIds": ["country_spain", "sea_pacific", "sea_indian"],
+    "coverEntityId": "sea_pacific",
+    "estimatedDurationSec": 220
+  },
+  {
+    "id": "story-overlay-arrows-demo",
+    "title": "Story Overlay Arrows Demo",
+    "heroEntityIds": ["country_chl", "country_arg"],
+    "coverEntityId": "country_chl",
+    "estimatedDurationSec": 60
+  }
+]
